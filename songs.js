@@ -432,7 +432,7 @@ const SONGS_DATA = [
         title: "Rajan Davidooril pandu",
         subtitle: "54",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=1",
+        pdfPath: "pdfs/hymns/h54.pdf",
         isFavorite: false
     }
     ,
@@ -441,7 +441,7 @@ const SONGS_DATA = [
         title: "Goshale Jathanayone",
         subtitle: "55",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=2",
+        pdfPath: "pdfs/hymns/h55.pdf",
         isFavorite: false
     }
     ,
@@ -450,7 +450,7 @@ const SONGS_DATA = [
         title: "Padin Embageetham",
         subtitle: "56",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=3",
+        pdfPath: "pdfs/hymns/h56.pdf",
         isFavorite: false
     }
     ,
@@ -459,7 +459,7 @@ const SONGS_DATA = [
         title: "Christhavare Vandhanekunarin",
         subtitle: "57",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=6",
+        pdfPath: "pdfs/hymns/h57.pdf",
         isFavorite: false
     }
     ,
@@ -468,7 +468,7 @@ const SONGS_DATA = [
         title: "Adyandamillatha Nadhan",
         subtitle: "58",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=7",
+        pdfPath: "pdfs/hymns/h58.pdf",
         isFavorite: false
     }
     ,
@@ -477,7 +477,7 @@ const SONGS_DATA = [
         title: "Doorekanum Vellideepam",
         subtitle: "59",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=9",
+        pdfPath: "pdfs/hymns/h59.pdf",
         isFavorite: false
     }
     ,
@@ -486,7 +486,7 @@ const SONGS_DATA = [
         title: "Aatidayer Rathrikale",
         subtitle: "60",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=10",
+        pdfPath: "pdfs/hymns/h60.pdf",
         isFavorite: false
     }
     ,
@@ -495,7 +495,7 @@ const SONGS_DATA = [
         title: "Innum Theerum Varshathil",
         subtitle: "61",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=11",
+        pdfPath: "pdfs/hymns/h61.pdf",
         isFavorite: false
     }
     ,
@@ -504,7 +504,7 @@ const SONGS_DATA = [
         title: "Orandu Koode Kazhinju",
         subtitle: "62",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=12",
+        pdfPath: "pdfs/hymns/h62.pdf",
         isFavorite: false
     }
     ,
@@ -513,7 +513,7 @@ const SONGS_DATA = [
         title: "Anadyanam Daivame",
         subtitle: "63",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=13",
+        pdfPath: "pdfs/hymns/h63.pdf",
         isFavorite: false
     }
     ,
@@ -522,7 +522,7 @@ const SONGS_DATA = [
         title: "Puthuvalsharathin",
         subtitle: "64",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=16",
+        pdfPath: "pdfs/hymns/h64.pdf",
         isFavorite: false
     }
     ,
@@ -531,7 +531,7 @@ const SONGS_DATA = [
         title: "Daivame Ee Andine",
         subtitle: "65",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=17",
+        pdfPath: "pdfs/hymns/h65.pdf",
         isFavorite: false
     }
     ,
@@ -540,7 +540,7 @@ const SONGS_DATA = [
         title: "Rakshithavin Rakthamadyam",
         subtitle: "66",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=18",
+        pdfPath: "pdfs/hymns/h66.pdf",
         isFavorite: false
     }
     ,
@@ -549,7 +549,7 @@ const SONGS_DATA = [
         title: "Raksha Nalkum Namathinayi",
         subtitle: "67",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=19",
+        pdfPath: "pdfs/hymns/h67.pdf",
         isFavorite: false
     }
     ,
@@ -558,7 +558,7 @@ const SONGS_DATA = [
         title: "Yeshu Thante Ganagalku",
         subtitle: "68",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=21",
+        pdfPath: "pdfs/hymns/h68.pdf",
         isFavorite: false
     }
     ,
@@ -567,7 +567,7 @@ const SONGS_DATA = [
         title: "Unathathil Mahathyam",
         subtitle: "69",
         category: "hymns",
-        pdfPath: "Hymns_54_69.pdf#page=23",
+        pdfPath: "pdfs/hymns/h69.pdf",
         isFavorite: false
     }
     ,
@@ -576,7 +576,7 @@ const SONGS_DATA = [
         title: "Param Andandathone",
         subtitle: "70",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=1",
+        pdfPath: "pdfs/hymns/h70.pdf",
         isFavorite: false
     }
     ,
@@ -585,7 +585,7 @@ const SONGS_DATA = [
         title: "Utharahimadrikal",
         subtitle: "71",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=2",
+        pdfPath: "pdfs/hymns/h71.pdf",
         isFavorite: false
     }
     ,
@@ -594,7 +594,7 @@ const SONGS_DATA = [
         title: "Boovil Engum",
         subtitle: "72",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=5",
+        pdfPath: "pdfs/hymns/h72.pdf",
         isFavorite: false
     }
     ,
@@ -603,7 +603,7 @@ const SONGS_DATA = [
         title: "Nashapapikale Rakshipan",
         subtitle: "73",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=6",
+        pdfPath: "pdfs/hymns/h73.pdf",
         isFavorite: false
     }
     ,
@@ -612,7 +612,7 @@ const SONGS_DATA = [
         title: "Nalkuka Daivame",
         subtitle: "74",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=9",
+        pdfPath: "pdfs/hymns/h74.pdf",
         isFavorite: false
     }
     ,
@@ -621,7 +621,7 @@ const SONGS_DATA = [
         title: "Adithyan Udicheedunnu",
         subtitle: "75",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=12",
+        pdfPath: "pdfs/hymns/h75.pdf",
         isFavorite: false
     }
     ,
@@ -630,7 +630,7 @@ const SONGS_DATA = [
         title: "Enn Nimitham Pokuka",
         subtitle: "76",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=15",
+        pdfPath: "pdfs/hymns/h76.pdf",
         isFavorite: false
     }
     ,
@@ -639,7 +639,7 @@ const SONGS_DATA = [
         title: "Lokare Rakshipathinu",
         subtitle: "77",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=16",
+        pdfPath: "pdfs/hymns/h77.pdf",
         isFavorite: false
     }
     ,
@@ -648,7 +648,7 @@ const SONGS_DATA = [
         title: "Nin Swanthanamathinu",
         subtitle: "78",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=18",
+        pdfPath: "pdfs/hymns/h78.pdf",
         isFavorite: false
     }
     ,
@@ -657,7 +657,7 @@ const SONGS_DATA = [
         title: "Agnjanam Lokathe",
         subtitle: "79",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=20",
+        pdfPath: "pdfs/hymns/h79.pdf",
         isFavorite: false
     }
     ,
@@ -666,7 +666,7 @@ const SONGS_DATA = [
         title: "Seeyon Rajan Geyaliyaye",
         subtitle: "80",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=21",
+        pdfPath: "pdfs/hymns/h80.pdf",
         isFavorite: false
     }
     ,
@@ -675,7 +675,7 @@ const SONGS_DATA = [
         title: "Karthave Enne Kopamayi",
         subtitle: "81",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=23",
+        pdfPath: "pdfs/hymns/h81.pdf",
         isFavorite: false
     }
     ,
@@ -684,7 +684,7 @@ const SONGS_DATA = [
         title: "Annyanaya Enne Yeshu",
         subtitle: "82",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=25",
+        pdfPath: "pdfs/hymns/h82.pdf",
         isFavorite: false
     }
     ,
@@ -693,7 +693,7 @@ const SONGS_DATA = [
         title: "Yenikayi Cheenthi Nin Raktham",
         subtitle: "83",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=27",
+        pdfPath: "pdfs/hymns/h83.pdf",
         isFavorite: false
     }
     ,
@@ -702,7 +702,7 @@ const SONGS_DATA = [
         title: "Pilarnoru Paraye",
         subtitle: "84",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=30",
+        pdfPath: "pdfs/hymns/h84.pdf",
         isFavorite: false
     }
     ,
@@ -711,7 +711,7 @@ const SONGS_DATA = [
         title: "Pisahcu Gadam Lokavum",
         subtitle: "85",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=33",
+        pdfPath: "pdfs/hymns/h85.pdf",
         isFavorite: false
     }
     ,
@@ -720,7 +720,7 @@ const SONGS_DATA = [
         title: "Yeshu Enn Athmasache",
         subtitle: "86",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=35",
+        pdfPath: "pdfs/hymns/h86.pdf",
         isFavorite: false
     }
     ,
@@ -729,7 +729,7 @@ const SONGS_DATA = [
         title: "Swargasthapithave",
         subtitle: "87",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=41",
+        pdfPath: "pdfs/hymns/h87.pdf",
         isFavorite: false
     }
     ,
@@ -738,7 +738,7 @@ const SONGS_DATA = [
         title: "Veshudadaivakalpana",
         subtitle: "88",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=43",
+        pdfPath: "pdfs/hymns/h88.pdf",
         isFavorite: false
     }
     ,
@@ -747,7 +747,7 @@ const SONGS_DATA = [
         title: "Nee Sheenicho Nee Valanjo",
         subtitle: "89",
         category: "hymns",
-        pdfPath: "Hymns_70_89.pdf#page=44",
+        pdfPath: "pdfs/hymns/h89.pdf",
         isFavorite: false
     }
     ,
@@ -756,7 +756,7 @@ const SONGS_DATA = [
         title: "Daivame Mahapapiyam",
         subtitle: "90",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=1",
+        pdfPath: "pdfs/hymns/h90.pdf",
         isFavorite: false
     }
     ,
@@ -765,7 +765,7 @@ const SONGS_DATA = [
         title: "Takarna Hridayathingal",
         subtitle: "91",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=3",
+        pdfPath: "pdfs/hymns/h91.pdf",
         isFavorite: false
     }
     ,
@@ -774,7 +774,7 @@ const SONGS_DATA = [
         title: "Papapashathal Badhan",
         subtitle: "92",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=5",
+        pdfPath: "pdfs/hymns/h92.pdf",
         isFavorite: false
     }
     ,
@@ -783,7 +783,7 @@ const SONGS_DATA = [
         title: "Njan Varunu Krooshingal",
         subtitle: "93",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=7",
+        pdfPath: "pdfs/hymns/h93.pdf",
         isFavorite: false
     }
     ,
@@ -792,7 +792,7 @@ const SONGS_DATA = [
         title: "Kaderiyadu Njan",
         subtitle: "94",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=9",
+        pdfPath: "pdfs/hymns/h94.pdf",
         isFavorite: false
     }
     ,
@@ -801,7 +801,7 @@ const SONGS_DATA = [
         title: "Yeshu Kartha Karayunnen",
         subtitle: "95",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=13",
+        pdfPath: "pdfs/hymns/h95.pdf",
         isFavorite: false
     }
     ,
@@ -810,7 +810,7 @@ const SONGS_DATA = [
         title: "Enn Rakshaka Marakale",
         subtitle: "96",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=14",
+        pdfPath: "pdfs/hymns/h96.pdf",
         isFavorite: false
     }
     ,
@@ -819,7 +819,7 @@ const SONGS_DATA = [
         title: "Deenayalo Daivame",
         subtitle: "97",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=15",
+        pdfPath: "pdfs/hymns/h97.pdf",
         isFavorite: false
     }
     ,
@@ -828,7 +828,7 @@ const SONGS_DATA = [
         title: "Shamipan Nilathin Daham",
         subtitle: "98",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=16",
+        pdfPath: "pdfs/hymns/h98.pdf",
         isFavorite: false
     }
     ,
@@ -837,7 +837,7 @@ const SONGS_DATA = [
         title: "Lokarakshakaranakum",
         subtitle: "99",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=18",
+        pdfPath: "pdfs/hymns/h99.pdf",
         isFavorite: false
     }
     ,
@@ -846,7 +846,7 @@ const SONGS_DATA = [
         title: "Seeyonileku Yeshu",
         subtitle: "100",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=19",
+        pdfPath: "pdfs/hymns/h100.pdf",
         isFavorite: false
     }
     ,
@@ -855,7 +855,7 @@ const SONGS_DATA = [
         title: "Papikeka Ashayam",
         subtitle: "101",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=23",
+        pdfPath: "pdfs/hymns/h101.pdf",
         isFavorite: false
     }
     ,
@@ -864,7 +864,7 @@ const SONGS_DATA = [
         title: "Manam Mahathvam Sthothram",
         subtitle: "102",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=24",
+        pdfPath: "pdfs/hymns/h102.pdf",
         isFavorite: false
     }
     ,
@@ -873,7 +873,7 @@ const SONGS_DATA = [
         title: "Odikoodin Yeshuvodu",
         subtitle: "103",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=25",
+        pdfPath: "pdfs/hymns/h103.pdf",
         isFavorite: false
     }
     ,
@@ -882,7 +882,7 @@ const SONGS_DATA = [
         title: "Gathshamane Chennu",
         subtitle: "104",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=27",
+        pdfPath: "pdfs/hymns/h104.pdf",
         isFavorite: false
     }
     ,
@@ -891,7 +891,7 @@ const SONGS_DATA = [
         title: "Seeyonin Kumari Nee",
         subtitle: "105",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=30",
+        pdfPath: "pdfs/hymns/h105.pdf",
         isFavorite: false
     }
     ,
@@ -900,7 +900,7 @@ const SONGS_DATA = [
         title: "Namude Karthavam Yeshu",
         subtitle: "106",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=32",
+        pdfPath: "pdfs/hymns/h106.pdf",
         isFavorite: false
     }
     ,
@@ -909,7 +909,7 @@ const SONGS_DATA = [
         title: "Kalvarimel Maricheshu",
         subtitle: "107",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=33",
+        pdfPath: "pdfs/hymns/h107.pdf",
         isFavorite: false
     }
     ,
@@ -918,7 +918,7 @@ const SONGS_DATA = [
         title: "Mahathwaprabhu Maricha",
         subtitle: "108",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=35",
+        pdfPath: "pdfs/hymns/h108.pdf",
         isFavorite: false
     }
     ,
@@ -927,7 +927,7 @@ const SONGS_DATA = [
         title: "Kalvarimudi Muzhangum",
         subtitle: "109",
         category: "hymns",
-        pdfPath: "Hymns_90_109.pdf#page=37",
+        pdfPath: "pdfs/hymns/h109.pdf",
         isFavorite: false
     },
     {
@@ -935,7 +935,7 @@ const SONGS_DATA = [
         title: "Daivakunjaditha",
         subtitle: "110",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=1",
+        pdfPath: "pdfs/hymns/h110.pdf",
         isFavorite: false
     },
     {
@@ -943,7 +943,7 @@ const SONGS_DATA = [
         title: "En Papabharam Chumannu",
         subtitle: "111",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=4",
+        pdfPath: "pdfs/hymns/h111.pdf",
         isFavorite: false
     },
     {
@@ -951,7 +951,7 @@ const SONGS_DATA = [
         title: "Yeshu Yeshu Rakshithave",
         subtitle: "112",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=6",
+        pdfPath: "pdfs/hymns/h112.pdf",
         isFavorite: false
     },
     {
@@ -959,7 +959,7 @@ const SONGS_DATA = [
         title: "Snehamameshu Kroosheri",
         subtitle: "113",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=7",
+        pdfPath: "pdfs/hymns/h113.pdf",
         isFavorite: false
     },
     {
@@ -967,7 +967,7 @@ const SONGS_DATA = [
         title: "Than Anki Charthiyum",
         subtitle: "114",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=9",
+        pdfPath: "pdfs/hymns/h114.pdf",
         isFavorite: false
     },
     {
@@ -975,7 +975,7 @@ const SONGS_DATA = [
         title: "Kalvariyolavum",
         subtitle: "115",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=9",
+        pdfPath: "pdfs/hymns/h115.pdf",
         isFavorite: false
     },
     {
@@ -983,7 +983,7 @@ const SONGS_DATA = [
         title: "Krooshodu Pokunna",
         subtitle: "116",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=10",
+        pdfPath: "pdfs/hymns/h116.pdf",
         isFavorite: false
     },
     {
@@ -991,7 +991,7 @@ const SONGS_DATA = [
         title: "En Snehamoolam Njan",
         subtitle: "117",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=11",
+        pdfPath: "pdfs/hymns/h117.pdf",
         isFavorite: false
     },
     {
@@ -999,7 +999,7 @@ const SONGS_DATA = [
         title: "En Athmatharake",
         subtitle: "118",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=12",
+        pdfPath: "pdfs/hymns/h118.pdf",
         isFavorite: false
     },
     {
@@ -1007,7 +1007,7 @@ const SONGS_DATA = [
         title: "Marvilengal Namamenthi",
         subtitle: "119",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=13",
+        pdfPath: "pdfs/hymns/h119.pdf",
         isFavorite: false
     },
     {
@@ -1015,7 +1015,7 @@ const SONGS_DATA = [
         title: "Christhuyeshu Evide?",
         subtitle: "120",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=16",
+        pdfPath: "pdfs/hymns/h120.pdf",
         isFavorite: false
     },
     {
@@ -1023,7 +1023,7 @@ const SONGS_DATA = [
         title: "Shankayenye Ravile",
         subtitle: "121",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=18",
+        pdfPath: "pdfs/hymns/h121.pdf",
         isFavorite: false
     },
     {
@@ -1031,7 +1031,7 @@ const SONGS_DATA = [
         title: "Christhu Veendum Jeevichu",
         subtitle: "122",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=19",
+        pdfPath: "pdfs/hymns/h122.pdf",
         isFavorite: false
     },
     {
@@ -1039,7 +1039,7 @@ const SONGS_DATA = [
         title: "Yeshunathan Uyirthu",
         subtitle: "123",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=21",
+        pdfPath: "pdfs/hymns/h123.pdf",
         isFavorite: false
     },
     {
@@ -1047,7 +1047,7 @@ const SONGS_DATA = [
         title: "Daivathin Kunjadu",
         subtitle: "124",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=23",
+        pdfPath: "pdfs/hymns/h124.pdf",
         isFavorite: false
     },
     {
@@ -1055,7 +1055,7 @@ const SONGS_DATA = [
         title: "Prethakkallaraye",
         subtitle: "125",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=25",
+        pdfPath: "pdfs/hymns/h125.pdf",
         isFavorite: false
     },
     {
@@ -1063,7 +1063,7 @@ const SONGS_DATA = [
         title: "Halleluyya Uyirtheshu",
         subtitle: "126",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=26",
+        pdfPath: "pdfs/hymns/h126.pdf",
         isFavorite: false
     },
     {
@@ -1071,7 +1071,7 @@ const SONGS_DATA = [
         title: "Kalashichu Kathorapor",
         subtitle: "127",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=27",
+        pdfPath: "pdfs/hymns/h127.pdf",
         isFavorite: false
     },
     {
@@ -1079,7 +1079,7 @@ const SONGS_DATA = [
         title: "Yehova Swasthanaline",
         subtitle: "128",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=30",
+        pdfPath: "pdfs/hymns/h128.pdf",
         isFavorite: false
     },
     {
@@ -1087,7 +1087,7 @@ const SONGS_DATA = [
         title: "Karthrunalakum Shabatha",
         subtitle: "129",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=32",
+        pdfPath: "pdfs/hymns/h129.pdf",
         isFavorite: false
     },
     {
@@ -1095,7 +1095,7 @@ const SONGS_DATA = [
         title: "Shabatha Ennathmavinnu",
         subtitle: "130",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=33",
+        pdfPath: "pdfs/hymns/h130.pdf",
         isFavorite: false
     },
     {
@@ -1103,7 +1103,7 @@ const SONGS_DATA = [
         title: "Halleluyya! Swargashobha",
         subtitle: "131",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=34",
+        pdfPath: "pdfs/hymns/h131.pdf",
         isFavorite: false
     },
     {
@@ -1111,7 +1111,7 @@ const SONGS_DATA = [
         title: "Modamathum Vishranthi",
         subtitle: "132",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=36",
+        pdfPath: "pdfs/hymns/h132.pdf",
         isFavorite: false
     },
     {
@@ -1119,7 +1119,7 @@ const SONGS_DATA = [
         title: "Anpolum Yeshudevane",
         subtitle: "133",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=39",
+        pdfPath: "pdfs/hymns/h133.pdf",
         isFavorite: false
     },
     {
@@ -1127,7 +1127,7 @@ const SONGS_DATA = [
         title: "Nin Krupayale Daivame",
         subtitle: "134",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=41",
+        pdfPath: "pdfs/hymns/h134.pdf",
         isFavorite: false
     },
     {
@@ -1135,7 +1135,7 @@ const SONGS_DATA = [
         title: "Karthave Ninte Alayam",
         subtitle: "135",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=43",
+        pdfPath: "pdfs/hymns/h135.pdf",
         isFavorite: false
     },
     {
@@ -1143,7 +1143,7 @@ const SONGS_DATA = [
         title: "Karthavinnalayam",
         subtitle: "136",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=45",
+        pdfPath: "pdfs/hymns/h136.pdf",
         isFavorite: false
     },
     {
@@ -1151,7 +1151,7 @@ const SONGS_DATA = [
         title: "Yehovethanne Vandikka",
         subtitle: "137",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=47",
+        pdfPath: "pdfs/hymns/h137.pdf",
         isFavorite: false
     },
     {
@@ -1159,7 +1159,7 @@ const SONGS_DATA = [
         title: "Rando Munnoper Ekamay",
         subtitle: "138",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=49",
+        pdfPath: "pdfs/hymns/h138.pdf",
         isFavorite: false
     },
     {
@@ -1167,7 +1167,7 @@ const SONGS_DATA = [
         title: "Christhumoolam Nam Prarthichal",
         subtitle: "139",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=51",
+        pdfPath: "pdfs/hymns/h139.pdf",
         isFavorite: false
     },
     {
@@ -1175,7 +1175,7 @@ const SONGS_DATA = [
         title: "Nithyanampithave",
         subtitle: "140",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=53",
+        pdfPath: "pdfs/hymns/h140.pdf",
         isFavorite: false
     },
     {
@@ -1183,7 +1183,7 @@ const SONGS_DATA = [
         title: "Bhoovasikal Sarvarume",
         subtitle: "141",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=55",
+        pdfPath: "pdfs/hymns/h141.pdf",
         isFavorite: false
     },
     {
@@ -1191,7 +1191,7 @@ const SONGS_DATA = [
         title: "Prarthana Kelkkunnavane",
         subtitle: "142",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=56",
+        pdfPath: "pdfs/hymns/h142.pdf",
         isFavorite: false
     },
     {
@@ -1199,7 +1199,7 @@ const SONGS_DATA = [
         title: "Seeyone Thurakkenikkay",
         subtitle: "143",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=57",
+        pdfPath: "pdfs/hymns/h143.pdf",
         isFavorite: false
     },
     {
@@ -1207,7 +1207,7 @@ const SONGS_DATA = [
         title: "Karerippoyen Rakshakan",
         subtitle: "144",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=59",
+        pdfPath: "pdfs/hymns/h144.pdf",
         isFavorite: false
     },
     {
@@ -1215,7 +1215,7 @@ const SONGS_DATA = [
         title: "Mahathwadaivadoothare",
         subtitle: "145",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=60",
+        pdfPath: "pdfs/hymns/h145.pdf",
         isFavorite: false
     },
     {
@@ -1223,7 +1223,7 @@ const SONGS_DATA = [
         title: "Swarge Praveshicha Kartha",
         subtitle: "146",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=61",
+        pdfPath: "pdfs/hymns/h146.pdf",
         isFavorite: false
     },
     {
@@ -1231,7 +1231,7 @@ const SONGS_DATA = [
         title: "Thazhe Sabha Melil Sainyam",
         subtitle: "147",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=62",
+        pdfPath: "pdfs/hymns/h147.pdf",
         isFavorite: false
     },
     {
@@ -1239,7 +1239,7 @@ const SONGS_DATA = [
         title: "Bahumanam Mahathwam",
         subtitle: "148",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=63",
+        pdfPath: "pdfs/hymns/h148.pdf",
         isFavorite: false
     },
     {
@@ -1247,7 +1247,7 @@ const SONGS_DATA = [
         title: "Swargayerushalem",
         subtitle: "149",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_110_149_b35de509.pdf#page=66",
+        pdfPath: "pdfs/hymns/h149.pdf",
         isFavorite: false
     },
     {
@@ -1255,7 +1255,7 @@ const SONGS_DATA = [
         title: "Rathriyilla Swarge",
         subtitle: "150",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=1",
+        pdfPath: "pdfs/hymns/h150.pdf",
         isFavorite: false
     },
     {
@@ -1263,7 +1263,7 @@ const SONGS_DATA = [
         title: "Yerushalem En Bhavanam",
         subtitle: "151",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=2",
+        pdfPath: "pdfs/hymns/h151.pdf",
         isFavorite: false
     },
     {
@@ -1271,7 +1271,7 @@ const SONGS_DATA = [
         title: "Ivide Nam Dukkhichu",
         subtitle: "152",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=4",
+        pdfPath: "pdfs/hymns/h152.pdf",
         isFavorite: false
     },
     {
@@ -1279,7 +1279,7 @@ const SONGS_DATA = [
         title: "Santhoshakireedam Enikkayundu",
         subtitle: "153",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=5",
+        pdfPath: "pdfs/hymns/h153.pdf",
         isFavorite: false
     },
     {
@@ -1287,7 +1287,7 @@ const SONGS_DATA = [
         title: "En Bharathapangal Neengidumpol",
         subtitle: "154",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=6",
+        pdfPath: "pdfs/hymns/h154.pdf",
         isFavorite: false
     },
     {
@@ -1295,7 +1295,7 @@ const SONGS_DATA = [
         title: "Mrithyuvillaho Swarpure",
         subtitle: "155",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=7",
+        pdfPath: "pdfs/hymns/h155.pdf",
         isFavorite: false
     },
     {
@@ -1303,7 +1303,7 @@ const SONGS_DATA = [
         title: "Karthave En Anthyanalil",
         subtitle: "156",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=8",
+        pdfPath: "pdfs/hymns/h156.pdf",
         isFavorite: false
     },
     {
@@ -1311,7 +1311,7 @@ const SONGS_DATA = [
         title: "Shobhayerum Nadonnundathu",
         subtitle: "157",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=9",
+        pdfPath: "pdfs/hymns/h157.pdf",
         isFavorite: false
     },
     {
@@ -1319,7 +1319,7 @@ const SONGS_DATA = [
         title: "O Chinthikka Melmandiram",
         subtitle: "158",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=11",
+        pdfPath: "pdfs/hymns/h158.pdf",
         isFavorite: false
     },
     {
@@ -1327,7 +1327,7 @@ const SONGS_DATA = [
         title: "Ee Lokathil Nam",
         subtitle: "159",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=13",
+        pdfPath: "pdfs/hymns/h159.pdf",
         isFavorite: false
     },
     {
@@ -1335,7 +1335,7 @@ const SONGS_DATA = [
         title: "En Athmave Kelkka Nee",
         subtitle: "160",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=14",
+        pdfPath: "pdfs/hymns/h160.pdf",
         isFavorite: false
     },
     {
@@ -1343,7 +1343,7 @@ const SONGS_DATA = [
         title: "Nalbhagyarajyam Kan",
         subtitle: "161",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=16",
+        pdfPath: "pdfs/hymns/h161.pdf",
         isFavorite: false
     },
     {
@@ -1351,7 +1351,7 @@ const SONGS_DATA = [
         title: "Bhagyarajyamonnundathil",
         subtitle: "162",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=17",
+        pdfPath: "pdfs/hymns/h162.pdf",
         isFavorite: false
     },
     {
@@ -1359,7 +1359,7 @@ const SONGS_DATA = [
         title: "Nithyaveedonnundathu",
         subtitle: "163",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=19",
+        pdfPath: "pdfs/hymns/h163.pdf",
         isFavorite: false
     },
     {
@@ -1367,7 +1367,7 @@ const SONGS_DATA = [
         title: "Shuddhathmaveyenne",
         subtitle: "164",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=21",
+        pdfPath: "pdfs/hymns/h164.pdf",
         isFavorite: false
     },
     {
@@ -1375,7 +1375,7 @@ const SONGS_DATA = [
         title: "Ashwasapradane",
         subtitle: "165",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=23",
+        pdfPath: "pdfs/hymns/h165.pdf",
         isFavorite: false
     },
     {
@@ -1383,7 +1383,7 @@ const SONGS_DATA = [
         title: "Srashtavakunnorathmave",
         subtitle: "166",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=24",
+        pdfPath: "pdfs/hymns/h166.pdf",
         isFavorite: false
     },
     {
@@ -1391,7 +1391,7 @@ const SONGS_DATA = [
         title: "Athmavakunna Daivame",
         subtitle: "167",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=27",
+        pdfPath: "pdfs/hymns/h167.pdf",
         isFavorite: false
     },
     {
@@ -1399,7 +1399,7 @@ const SONGS_DATA = [
         title: "Rakshakan Yathra Chollum Mun",
         subtitle: "168",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=28",
+        pdfPath: "pdfs/hymns/h168.pdf",
         isFavorite: false
     },
     {
@@ -1407,7 +1407,7 @@ const SONGS_DATA = [
         title: "Parishuddhathmave Ninnal",
         subtitle: "169",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=30",
+        pdfPath: "pdfs/hymns/h169.pdf",
         isFavorite: false
     },
     {
@@ -1415,7 +1415,7 @@ const SONGS_DATA = [
         title: "Athmave Vannu Njangale",
         subtitle: "170",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=31",
+        pdfPath: "pdfs/hymns/h170.pdf",
         isFavorite: false
     },
     {
@@ -1423,7 +1423,7 @@ const SONGS_DATA = [
         title: "Shuddha Shuddha Kartha Deva",
         subtitle: "171",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=33",
+        pdfPath: "pdfs/hymns/h171.pdf",
         isFavorite: false
     },
     {
@@ -1431,7 +1431,7 @@ const SONGS_DATA = [
         title: "Swargeeyapravam Athmave",
         subtitle: "172",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=35",
+        pdfPath: "pdfs/hymns/h172.pdf",
         isFavorite: false
     },
     {
@@ -1439,7 +1439,7 @@ const SONGS_DATA = [
         title: "Shuddha Shuddha Shuddha",
         subtitle: "173",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=37",
+        pdfPath: "pdfs/hymns/h173.pdf",
         isFavorite: false
     },
     {
@@ -1447,7 +1447,7 @@ const SONGS_DATA = [
         title: "Pithave Sneham Njangalil",
         subtitle: "174",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=38",
+        pdfPath: "pdfs/hymns/h174.pdf",
         isFavorite: false
     },
     {
@@ -1455,7 +1455,7 @@ const SONGS_DATA = [
         title: "Pithave Ninte Shakthiyum",
         subtitle: "175",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=40",
+        pdfPath: "pdfs/hymns/h175.pdf",
         isFavorite: false
     },
     {
@@ -1463,7 +1463,7 @@ const SONGS_DATA = [
         title: "Mahathwam Athyunnathannu",
         subtitle: "176",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=41",
+        pdfPath: "pdfs/hymns/h176.pdf",
         isFavorite: false
     },
     {
@@ -1471,7 +1471,7 @@ const SONGS_DATA = [
         title: "Karthave Nee Innerathil",
         subtitle: "177",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=43",
+        pdfPath: "pdfs/hymns/h177.pdf",
         isFavorite: false
     },
     {
@@ -1479,7 +1479,7 @@ const SONGS_DATA = [
         title: "Karthave Nee Innerathil",
         subtitle: "178",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=44",
+        pdfPath: "pdfs/hymns/h178.pdf",
         isFavorite: false
     },
     {
@@ -1487,7 +1487,7 @@ const SONGS_DATA = [
         title: "Ma Parishuddhathmavinal",
         subtitle: "179",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=45",
+        pdfPath: "pdfs/hymns/h179.pdf",
         isFavorite: false
     },
     {
@@ -1495,7 +1495,7 @@ const SONGS_DATA = [
         title: "Daivame Nin Snehathode",
         subtitle: "180",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=46",
+        pdfPath: "pdfs/hymns/h180.pdf",
         isFavorite: false
     },
     {
@@ -1503,7 +1503,7 @@ const SONGS_DATA = [
         title: "Karthave Ninte Vachanam",
         subtitle: "181",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=49",
+        pdfPath: "pdfs/hymns/h181.pdf",
         isFavorite: false
     },
     {
@@ -1511,7 +1511,7 @@ const SONGS_DATA = [
         title: "Daivame Thiruvachanam",
         subtitle: "182",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=50",
+        pdfPath: "pdfs/hymns/h182.pdf",
         isFavorite: false
     },
     {
@@ -1519,7 +1519,7 @@ const SONGS_DATA = [
         title: "Christhuvinte Suvishesham",
         subtitle: "183",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=51",
+        pdfPath: "pdfs/hymns/h183.pdf",
         isFavorite: false
     },
     {
@@ -1527,7 +1527,7 @@ const SONGS_DATA = [
         title: "Daivathinte Suvishesham",
         subtitle: "184",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=53",
+        pdfPath: "pdfs/hymns/h184.pdf",
         isFavorite: false
     },
     {
@@ -1535,7 +1535,7 @@ const SONGS_DATA = [
         title: "Daivame Vishuddhamam",
         subtitle: "185",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=55",
+        pdfPath: "pdfs/hymns/h185.pdf",
         isFavorite: false
     },
     {
@@ -1543,7 +1543,7 @@ const SONGS_DATA = [
         title: "Yeshuvin Thiruppadathil",
         subtitle: "186",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=57",
+        pdfPath: "pdfs/hymns/h186.pdf",
         isFavorite: false
     },
     {
@@ -1551,7 +1551,7 @@ const SONGS_DATA = [
         title: "Shuddhadivyagranthame",
         subtitle: "187",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=58",
+        pdfPath: "pdfs/hymns/h187.pdf",
         isFavorite: false
     },
     {
@@ -1559,7 +1559,7 @@ const SONGS_DATA = [
         title: "Ponvellikalekkal Ettam",
         subtitle: "188",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=59",
+        pdfPath: "pdfs/hymns/h188.pdf",
         isFavorite: false
     },
     {
@@ -1567,7 +1567,7 @@ const SONGS_DATA = [
         title: "Nin Vedam En Kalinnu",
         subtitle: "189",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=61",
+        pdfPath: "pdfs/hymns/h189.pdf",
         isFavorite: false
     },
     {
@@ -1575,7 +1575,7 @@ const SONGS_DATA = [
         title: "Vazhthappettayeshuve",
         subtitle: "190",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=62",
+        pdfPath: "pdfs/hymns/h190.pdf",
         isFavorite: false
     },
     {
@@ -1583,7 +1583,7 @@ const SONGS_DATA = [
         title: "Daivame Nin Arivale",
         subtitle: "191",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=63",
+        pdfPath: "pdfs/hymns/h191.pdf",
         isFavorite: false
     },
     {
@@ -1591,7 +1591,7 @@ const SONGS_DATA = [
         title: "Bhoolokamam Vanantharathiloode",
         subtitle: "192",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=64",
+        pdfPath: "pdfs/hymns/h192.pdf",
         isFavorite: false
     },
     {
@@ -1599,7 +1599,7 @@ const SONGS_DATA = [
         title: "Daivathin Paithale Ninte",
         subtitle: "193",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=66",
+        pdfPath: "pdfs/hymns/h193.pdf",
         isFavorite: false
     },
     {
@@ -1607,7 +1607,7 @@ const SONGS_DATA = [
         title: "Athimahathay Vila Eriya",
         subtitle: "194",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=67",
+        pdfPath: "pdfs/hymns/h194.pdf",
         isFavorite: false
     },
     {
@@ -1615,7 +1615,7 @@ const SONGS_DATA = [
         title: "Athmavilninnu Janicha",
         subtitle: "195",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=68",
+        pdfPath: "pdfs/hymns/h195.pdf",
         isFavorite: false
     },
     {
@@ -1623,7 +1623,7 @@ const SONGS_DATA = [
         title: "Yeshunatha Nin Mukham",
         subtitle: "196",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=69",
+        pdfPath: "pdfs/hymns/h196.pdf",
         isFavorite: false
     },
     {
@@ -1631,7 +1631,7 @@ const SONGS_DATA = [
         title: "Sathyavanam Daivathinte",
         subtitle: "197",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=71",
+        pdfPath: "pdfs/hymns/h197.pdf",
         isFavorite: false
     },
     {
@@ -1639,7 +1639,7 @@ const SONGS_DATA = [
         title: "Onnum Bhayappedenda",
         subtitle: "198",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=73",
+        pdfPath: "pdfs/hymns/h198.pdf",
         isFavorite: false
     },
     {
@@ -1647,7 +1647,7 @@ const SONGS_DATA = [
         title: "En Asha Yeshuvil Thanne",
         subtitle: "199",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/150_199_946c9011.pdf#page=75",
+        pdfPath: "pdfs/hymns/h199.pdf",
         isFavorite: false
     },
     {
@@ -1655,7 +1655,7 @@ const SONGS_DATA = [
         title: "Ninnoden Daivame",
         subtitle: "200",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=1",
+        pdfPath: "pdfs/hymns/h200.pdf",
         isFavorite: false
     },
     {
@@ -1663,7 +1663,7 @@ const SONGS_DATA = [
         title: "Daivam Than Marmamoronnum",
         subtitle: "201",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=5",
+        pdfPath: "pdfs/hymns/h201.pdf",
         isFavorite: false
     },
     {
@@ -1671,7 +1671,7 @@ const SONGS_DATA = [
         title: "Christhuvinte Danam",
         subtitle: "202",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=7",
+        pdfPath: "pdfs/hymns/h202.pdf",
         isFavorite: false
     },
     {
@@ -1679,7 +1679,7 @@ const SONGS_DATA = [
         title: "Yehova Ente Idayan",
         subtitle: "203",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=9",
+        pdfPath: "pdfs/hymns/h203.pdf",
         isFavorite: false
     },
     {
@@ -1687,7 +1687,7 @@ const SONGS_DATA = [
         title: "Nintethennum Daivame",
         subtitle: "204",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=11",
+        pdfPath: "pdfs/hymns/h204.pdf",
         isFavorite: false
     },
     {
@@ -1695,7 +1695,7 @@ const SONGS_DATA = [
         title: "Rakshakante Divyasnehal",
         subtitle: "205",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=14",
+        pdfPath: "pdfs/hymns/h205.pdf",
         isFavorite: false
     },
     {
@@ -1703,7 +1703,7 @@ const SONGS_DATA = [
         title: "Papakkadam Theerkkuvan",
         subtitle: "206",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=18",
+        pdfPath: "pdfs/hymns/h206.pdf",
         isFavorite: false
     },
     {
@@ -1711,7 +1711,7 @@ const SONGS_DATA = [
         title: "Sabhaykkekadisthanam",
         subtitle: "207",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=19",
+        pdfPath: "pdfs/hymns/h207.pdf",
         isFavorite: false
     },
     {
@@ -1719,7 +1719,7 @@ const SONGS_DATA = [
         title: "Immanuel Than Chankathil",
         subtitle: "208",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=21",
+        pdfPath: "pdfs/hymns/h208.pdf",
         isFavorite: false
     },
     {
@@ -1727,7 +1727,7 @@ const SONGS_DATA = [
         title: "Inneyolam Thunachone",
         subtitle: "209",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=24",
+        pdfPath: "pdfs/hymns/h209.pdf",
         isFavorite: false
     },
     {
@@ -1735,7 +1735,7 @@ const SONGS_DATA = [
         title: "En Athmave Nee Dukkhathil",
         subtitle: "210",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=25",
+        pdfPath: "pdfs/hymns/h210.pdf",
         isFavorite: false
     },
     {
@@ -1743,7 +1743,7 @@ const SONGS_DATA = [
         title: "Yeshuvin Divyasneham",
         subtitle: "211",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=27",
+        pdfPath: "pdfs/hymns/h211.pdf",
         isFavorite: false
     },
     {
@@ -1751,7 +1751,7 @@ const SONGS_DATA = [
         title: "Lokare Rakshippanay",
         subtitle: "212",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=29",
+        pdfPath: "pdfs/hymns/h212.pdf",
         isFavorite: false
     },
     {
@@ -1759,7 +1759,7 @@ const SONGS_DATA = [
         title: "Sneham Akunna Pithave",
         subtitle: "213",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=31",
+        pdfPath: "pdfs/hymns/h213.pdf",
         isFavorite: false
     },
     {
@@ -1767,7 +1767,7 @@ const SONGS_DATA = [
         title: "En Priyan Enikkullavan",
         subtitle: "214",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=33",
+        pdfPath: "pdfs/hymns/h214.pdf",
         isFavorite: false
     },
     {
@@ -1775,7 +1775,7 @@ const SONGS_DATA = [
         title: "En Priyante Swaram",
         subtitle: "215",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=35",
+        pdfPath: "pdfs/hymns/h215.pdf",
         isFavorite: false
     },
     {
@@ -1783,7 +1783,7 @@ const SONGS_DATA = [
         title: "Kelkka Ente Athmave",
         subtitle: "216",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=37",
+        pdfPath: "pdfs/hymns/h216.pdf",
         isFavorite: false
     },
     {
@@ -1791,7 +1791,7 @@ const SONGS_DATA = [
         title: "Yeshusneham Ortharthupadam",
         subtitle: "217",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=39",
+        pdfPath: "pdfs/hymns/h217.pdf",
         isFavorite: false
     },
     {
@@ -1799,7 +1799,7 @@ const SONGS_DATA = [
         title: "Ha Ethramodam En",
         subtitle: "218",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=41",
+        pdfPath: "pdfs/hymns/h218.pdf",
         isFavorite: false
     },
     {
@@ -1807,7 +1807,7 @@ const SONGS_DATA = [
         title: "Enneshu Than Vilatheerasneham",
         subtitle: "219",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=43",
+        pdfPath: "pdfs/hymns/h219.pdf",
         isFavorite: false
     },
     {
@@ -1815,7 +1815,7 @@ const SONGS_DATA = [
         title: "Enneshuvin Sneham",
         subtitle: "220",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=44",
+        pdfPath: "pdfs/hymns/h220.pdf",
         isFavorite: false
     },
     {
@@ -1823,7 +1823,7 @@ const SONGS_DATA = [
         title: "Swargonnathe Namukkulla",
         subtitle: "221",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=46",
+        pdfPath: "pdfs/hymns/h221.pdf",
         isFavorite: false
     },
     {
@@ -1831,7 +1831,7 @@ const SONGS_DATA = [
         title: "Christhu Ennodu Kshamichathupol",
         subtitle: "222",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=47",
+        pdfPath: "pdfs/hymns/h222.pdf",
         isFavorite: false
     },
     {
@@ -1839,7 +1839,7 @@ const SONGS_DATA = [
         title: "Papikkayullorurava",
         subtitle: "223",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=49",
+        pdfPath: "pdfs/hymns/h223.pdf",
         isFavorite: false
     },
     {
@@ -1847,7 +1847,7 @@ const SONGS_DATA = [
         title: "Shuddhikkay Nee Yeshusamipe",
         subtitle: "224",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=51",
+        pdfPath: "pdfs/hymns/h224.pdf",
         isFavorite: false
     },
     {
@@ -1855,7 +1855,7 @@ const SONGS_DATA = [
         title: "Shuddhadhikyam Nalka",
         subtitle: "225",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=52",
+        pdfPath: "pdfs/hymns/h225.pdf",
         isFavorite: false
     },
     {
@@ -1863,7 +1863,7 @@ const SONGS_DATA = [
         title: "En Athmasnehitha",
         subtitle: "226",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=53",
+        pdfPath: "pdfs/hymns/h226.pdf",
         isFavorite: false
     },
     {
@@ -1871,7 +1871,7 @@ const SONGS_DATA = [
         title: "Nam Daivakrupayil",
         subtitle: "227",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=55",
+        pdfPath: "pdfs/hymns/h227.pdf",
         isFavorite: false
     },
     {
@@ -1879,7 +1879,7 @@ const SONGS_DATA = [
         title: "Daivathinte Snehamoolam",
         subtitle: "228",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=57",
+        pdfPath: "pdfs/hymns/h228.pdf",
         isFavorite: false
     },
     {
@@ -1887,7 +1887,7 @@ const SONGS_DATA = [
         title: "Krupa Manoharam",
         subtitle: "229",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=59",
+        pdfPath: "pdfs/hymns/h229.pdf",
         isFavorite: false
     },
     {
@@ -1895,7 +1895,7 @@ const SONGS_DATA = [
         title: "Sweekarikken Jeevane",
         subtitle: "230",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=61",
+        pdfPath: "pdfs/hymns/h230.pdf",
         isFavorite: false
     },
     {
@@ -1903,7 +1903,7 @@ const SONGS_DATA = [
         title: "Athmadehidehathe",
         subtitle: "231",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=64",
+        pdfPath: "pdfs/hymns/h231.pdf",
         isFavorite: false
     },
     {
@@ -1911,7 +1911,7 @@ const SONGS_DATA = [
         title: "Mediniyil Shubhamay",
         subtitle: "232",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=66",
+        pdfPath: "pdfs/hymns/h232.pdf",
         isFavorite: false
     },
     {
@@ -1919,7 +1919,7 @@ const SONGS_DATA = [
         title: "Eppozhum Njan Santhoshikkum",
         subtitle: "233",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=70",
+        pdfPath: "pdfs/hymns/h233.pdf",
         isFavorite: false
     },
     {
@@ -1927,7 +1927,7 @@ const SONGS_DATA = [
         title: "En Rakshaka En Daivame",
         subtitle: "234",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=71",
+        pdfPath: "pdfs/hymns/h234.pdf",
         isFavorite: false
     },
     {
@@ -1935,7 +1935,7 @@ const SONGS_DATA = [
         title: "Yeshu En Swantham Halleluyya",
         subtitle: "235",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=72",
+        pdfPath: "pdfs/hymns/h235.pdf",
         isFavorite: false
     },
     {
@@ -1943,7 +1943,7 @@ const SONGS_DATA = [
         title: "Yeshuve Njan Kandethiye",
         subtitle: "236",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=73",
+        pdfPath: "pdfs/hymns/h236.pdf",
         isFavorite: false
     },
     {
@@ -1951,7 +1951,7 @@ const SONGS_DATA = [
         title: "Karthanil Arthusanthoshikka",
         subtitle: "237",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=75",
+        pdfPath: "pdfs/hymns/h237.pdf",
         isFavorite: false
     },
     {
@@ -1959,7 +1959,7 @@ const SONGS_DATA = [
         title: "Swargathil Santhosham",
         subtitle: "238",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=76",
+        pdfPath: "pdfs/hymns/h238.pdf",
         isFavorite: false
     },
     {
@@ -1967,7 +1967,7 @@ const SONGS_DATA = [
         title: "Arude Chintha Daivathil",
         subtitle: "239",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=77",
+        pdfPath: "pdfs/hymns/h239.pdf",
         isFavorite: false
     },
     {
@@ -1975,7 +1975,7 @@ const SONGS_DATA = [
         title: "Samadhanam Undakkunnor",
         subtitle: "240",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=78",
+        pdfPath: "pdfs/hymns/h240.pdf",
         isFavorite: false
     },
     {
@@ -1983,7 +1983,7 @@ const SONGS_DATA = [
         title: "Samadhanam Poornasamadhanam",
         subtitle: "241",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=79",
+        pdfPath: "pdfs/hymns/h241.pdf",
         isFavorite: false
     },
     {
@@ -1991,7 +1991,7 @@ const SONGS_DATA = [
         title: "Kartha Kodunkattadichu",
         subtitle: "242",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=81",
+        pdfPath: "pdfs/hymns/h242.pdf",
         isFavorite: false
     },
     {
@@ -1999,7 +1999,7 @@ const SONGS_DATA = [
         title: "Ennathmarakshakan",
         subtitle: "243",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=83",
+        pdfPath: "pdfs/hymns/h243.pdf",
         isFavorite: false
     },
     {
@@ -2007,7 +2007,7 @@ const SONGS_DATA = [
         title: "Njan Dinamthorum En",
         subtitle: "244",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=85",
+        pdfPath: "pdfs/hymns/h244.pdf",
         isFavorite: false
     },
     {
@@ -2015,7 +2015,7 @@ const SONGS_DATA = [
         title: "Nin Thiruraktham Chinthi",
         subtitle: "245",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=87",
+        pdfPath: "pdfs/hymns/h245.pdf",
         isFavorite: false
     },
     {
@@ -2023,7 +2023,7 @@ const SONGS_DATA = [
         title: "Swagruham Vittu Doorath",
         subtitle: "246",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=89",
+        pdfPath: "pdfs/hymns/h246.pdf",
         isFavorite: false
     },
     {
@@ -2031,7 +2031,7 @@ const SONGS_DATA = [
         title: "En Yeshu En Priyan",
         subtitle: "247",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=91",
+        pdfPath: "pdfs/hymns/h247.pdf",
         isFavorite: false
     },
     {
@@ -2039,7 +2039,7 @@ const SONGS_DATA = [
         title: "Daivathin Hitham Anusarippathu",
         subtitle: "248",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=93",
+        pdfPath: "pdfs/hymns/h248.pdf",
         isFavorite: false
     },
     {
@@ -2047,7 +2047,7 @@ const SONGS_DATA = [
         title: "Cherumeshuvil Dinam",
         subtitle: "249",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_200_249_5ae76b3e.pdf#page=95",
+        pdfPath: "pdfs/hymns/h249.pdf",
         isFavorite: false
     },
     {
@@ -2055,7 +2055,7 @@ const SONGS_DATA = [
         title: "Athyunnathadaivasuthan",
         subtitle: "250",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=1",
+        pdfPath: "pdfs/hymns/h250.pdf",
         isFavorite: false
     },
     {
@@ -2063,7 +2063,7 @@ const SONGS_DATA = [
         title: "En Daivame Nadathukenne Nee",
         subtitle: "251",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=3",
+        pdfPath: "pdfs/hymns/h251.pdf",
         isFavorite: false
     },
     {
@@ -2071,7 +2071,7 @@ const SONGS_DATA = [
         title: "Daivathin Hitham Sada",
         subtitle: "252",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=4",
+        pdfPath: "pdfs/hymns/h252.pdf",
         isFavorite: false
     },
     {
@@ -2079,7 +2079,7 @@ const SONGS_DATA = [
         title: "Nithyanaya Yahovaye",
         subtitle: "253",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=5",
+        pdfPath: "pdfs/hymns/h253.pdf",
         isFavorite: false
     },
     {
@@ -2087,7 +2087,7 @@ const SONGS_DATA = [
         title: "Nallidayanam Yeshurakshakan",
         subtitle: "256",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=10",
+        pdfPath: "pdfs/hymns/h256.pdf",
         isFavorite: false
     },
     {
@@ -2095,7 +2095,7 @@ const SONGS_DATA = [
         title: "Ennidayan Yeshuve",
         subtitle: "257",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=13",
+        pdfPath: "pdfs/hymns/h257.pdf",
         isFavorite: false
     },
     {
@@ -2103,7 +2103,7 @@ const SONGS_DATA = [
         title: "Nin Karunakal Karthave",
         subtitle: "258",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=14",
+        pdfPath: "pdfs/hymns/h258.pdf",
         isFavorite: false
     },
     {
@@ -2111,7 +2111,7 @@ const SONGS_DATA = [
         title: "Karthan Thanna Nalvagdanam",
         subtitle: "259",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=16",
+        pdfPath: "pdfs/hymns/h259.pdf",
         isFavorite: false
     },
     {
@@ -2119,7 +2119,7 @@ const SONGS_DATA = [
         title: "Karthan Enne Nadathunnu",
         subtitle: "260",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=17",
+        pdfPath: "pdfs/hymns/h260.pdf",
         isFavorite: false
     },
     {
@@ -2127,7 +2127,7 @@ const SONGS_DATA = [
         title: "Athmavam Vazhikatti",
         subtitle: "261",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=20",
+        pdfPath: "pdfs/hymns/h261.pdf",
         isFavorite: false
     },
     {
@@ -2135,7 +2135,7 @@ const SONGS_DATA = [
         title: "Snehathin Idayanam",
         subtitle: "262",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=21",
+        pdfPath: "pdfs/hymns/h262.pdf",
         isFavorite: false
     },
     {
@@ -2143,7 +2143,7 @@ const SONGS_DATA = [
         title: "Modavartha Kettu Nam",
         subtitle: "263",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=23",
+        pdfPath: "pdfs/hymns/h263.pdf",
         isFavorite: false
     },
     {
@@ -2151,7 +2151,7 @@ const SONGS_DATA = [
         title: "Krooshin Padayalikal",
         subtitle: "264",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=24",
+        pdfPath: "pdfs/hymns/h264.pdf",
         isFavorite: false
     },
     {
@@ -2159,7 +2159,7 @@ const SONGS_DATA = [
         title: "Christhusainyame Va",
         subtitle: "265",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=25",
+        pdfPath: "pdfs/hymns/h265.pdf",
         isFavorite: false
     },
     {
@@ -2167,7 +2167,7 @@ const SONGS_DATA = [
         title: "Nallapor Cheyka Dhairyamay",
         subtitle: "266",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=29",
+        pdfPath: "pdfs/hymns/h266.pdf",
         isFavorite: false
     },
     {
@@ -2175,7 +2175,7 @@ const SONGS_DATA = [
         title: "Enne Nithyanashamargam",
         subtitle: "267",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=31",
+        pdfPath: "pdfs/hymns/h267.pdf",
         isFavorite: false
     },
     {
@@ -2183,7 +2183,7 @@ const SONGS_DATA = [
         title: "Shodhanayil Veezhalle",
         subtitle: "268",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=32",
+        pdfPath: "pdfs/hymns/h268.pdf",
         isFavorite: false
     },
     {
@@ -2191,7 +2191,7 @@ const SONGS_DATA = [
         title: "Ayudhavahi Mathram",
         subtitle: "269",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=33",
+        pdfPath: "pdfs/hymns/h269.pdf",
         isFavorite: false
     },
     {
@@ -2199,7 +2199,7 @@ const SONGS_DATA = [
         title: "Ninneedin Yeshuvinnay",
         subtitle: "270",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=35",
+        pdfPath: "pdfs/hymns/h270.pdf",
         isFavorite: false
     },
     {
@@ -2207,7 +2207,7 @@ const SONGS_DATA = [
         title: "Apalkhedakalathil",
         subtitle: "271",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=39",
+        pdfPath: "pdfs/hymns/h271.pdf",
         isFavorite: false
     },
     {
@@ -2215,7 +2215,7 @@ const SONGS_DATA = [
         title: "Ente Thozhare Kodi Kan",
         subtitle: "272",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=42",
+        pdfPath: "pdfs/hymns/h272.pdf",
         isFavorite: false
     },
     {
@@ -2223,7 +2223,7 @@ const SONGS_DATA = [
         title: "Rakshavallabhan Christhan",
         subtitle: "273",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=43",
+        pdfPath: "pdfs/hymns/h273.pdf",
         isFavorite: false
     },
     {
@@ -2231,7 +2231,7 @@ const SONGS_DATA = [
         title: "Pareekshanal Yeshu",
         subtitle: "274",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=45",
+        pdfPath: "pdfs/hymns/h274.pdf",
         isFavorite: false
     },
     {
@@ -2239,7 +2239,7 @@ const SONGS_DATA = [
         title: "Senapathiyin Shabdam Kelkkuvin",
         subtitle: "275",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=47",
+        pdfPath: "pdfs/hymns/h275.pdf",
         isFavorite: false
     },
     {
@@ -2247,7 +2247,7 @@ const SONGS_DATA = [
         title: "En Yeshuve Mathram Njan",
         subtitle: "276",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=48",
+        pdfPath: "pdfs/hymns/h276.pdf",
         isFavorite: false
     },
     {
@@ -2255,7 +2255,7 @@ const SONGS_DATA = [
         title: "Edukka Ninte Krooshine",
         subtitle: "277",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=49",
+        pdfPath: "pdfs/hymns/h277.pdf",
         isFavorite: false
     },
     {
@@ -2263,7 +2263,7 @@ const SONGS_DATA = [
         title: "En Jeevan Njan Thannu",
         subtitle: "278",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=51",
+        pdfPath: "pdfs/hymns/h278.pdf",
         isFavorite: false
     },
     {
@@ -2271,7 +2271,7 @@ const SONGS_DATA = [
         title: "Than Jeevaneyum Thannenne",
         subtitle: "279",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=54",
+        pdfPath: "pdfs/hymns/h279.pdf",
         isFavorite: false
     },
     {
@@ -2279,7 +2279,7 @@ const SONGS_DATA = [
         title: "Daivathe Nam Snehikkanam",
         subtitle: "280",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=55",
+        pdfPath: "pdfs/hymns/h280.pdf",
         isFavorite: false
     },
     {
@@ -2287,7 +2287,7 @@ const SONGS_DATA = [
         title: "Yeshuve Ninne Njan",
         subtitle: "281",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=57",
+        pdfPath: "pdfs/hymns/h281.pdf",
         isFavorite: false
     },
     {
@@ -2295,7 +2295,7 @@ const SONGS_DATA = [
         title: "Verumkayyay Njan Chellumo",
         subtitle: "282",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=59",
+        pdfPath: "pdfs/hymns/h282.pdf",
         isFavorite: false
     },
     {
@@ -2303,7 +2303,7 @@ const SONGS_DATA = [
         title: "Rathriyitha Varunnu",
         subtitle: "283",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=60",
+        pdfPath: "pdfs/hymns/h283.pdf",
         isFavorite: false
     },
     {
@@ -2311,7 +2311,7 @@ const SONGS_DATA = [
         title: "Sthalam Undiniyum",
         subtitle: "284",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=61",
+        pdfPath: "pdfs/hymns/h284.pdf",
         isFavorite: false
     },
     {
@@ -2319,7 +2319,7 @@ const SONGS_DATA = [
         title: "Sthiravasam Illa Loke",
         subtitle: "285",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=63",
+        pdfPath: "pdfs/hymns/h285.pdf",
         isFavorite: false
     },
     {
@@ -2327,7 +2327,7 @@ const SONGS_DATA = [
         title: "Daivathinte Ishtathinum",
         subtitle: "286",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=64",
+        pdfPath: "pdfs/hymns/h286.pdf",
         isFavorite: false
     },
     {
@@ -2335,7 +2335,7 @@ const SONGS_DATA = [
         title: "Papikale Kettukolvin",
         subtitle: "287",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=67",
+        pdfPath: "pdfs/hymns/h287.pdf",
         isFavorite: false
     },
     {
@@ -2343,7 +2343,7 @@ const SONGS_DATA = [
         title: "Yeshu Karunyavan Vilikkunnu",
         subtitle: "288",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=71",
+        pdfPath: "pdfs/hymns/h288.pdf",
         isFavorite: false
     },
     {
@@ -2351,7 +2351,7 @@ const SONGS_DATA = [
         title: "Adhwanikkunna Bharavahikale",
         subtitle: "289",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=72",
+        pdfPath: "pdfs/hymns/h289.pdf",
         isFavorite: false
     },
     {
@@ -2359,7 +2359,7 @@ const SONGS_DATA = [
         title: "Jeevanundam Ekanottathal",
         subtitle: "290",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=73",
+        pdfPath: "pdfs/hymns/h290.pdf",
         isFavorite: false
     },
     {
@@ -2367,7 +2367,7 @@ const SONGS_DATA = [
         title: "Papikale Rakshichiduvan",
         subtitle: "291",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=74",
+        pdfPath: "pdfs/hymns/h291.pdf",
         isFavorite: false
     },
     {
@@ -2375,7 +2375,7 @@ const SONGS_DATA = [
         title: "Njan Yeshuvil Vittellam",
         subtitle: "292",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=75",
+        pdfPath: "pdfs/hymns/h292.pdf",
         isFavorite: false
     },
     {
@@ -2383,7 +2383,7 @@ const SONGS_DATA = [
         title: "Jhaduthiyay Pokunna Ee",
         subtitle: "293",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=77",
+        pdfPath: "pdfs/hymns/h293.pdf",
         isFavorite: false
     },
     {
@@ -2391,7 +2391,7 @@ const SONGS_DATA = [
         title: "Mahavaidyan Sameepathu",
         subtitle: "294",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=78",
+        pdfPath: "pdfs/hymns/h294.pdf",
         isFavorite: false
     },
     {
@@ -2399,7 +2399,7 @@ const SONGS_DATA = [
         title: "Njan Vathukkal Muttunnitha",
         subtitle: "295",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=79",
+        pdfPath: "pdfs/hymns/h295.pdf",
         isFavorite: false
     },
     {
@@ -2407,7 +2407,7 @@ const SONGS_DATA = [
         title: "Yeshu Ennapol",
         subtitle: "296",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=81",
+        pdfPath: "pdfs/hymns/h296.pdf",
         isFavorite: false
     },
     {
@@ -2415,7 +2415,7 @@ const SONGS_DATA = [
         title: "Papam Lokathil Vannathal",
         subtitle: "297",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=83",
+        pdfPath: "pdfs/hymns/h297.pdf",
         isFavorite: false
     },
     {
@@ -2423,7 +2423,7 @@ const SONGS_DATA = [
         title: "Papabharam Chumannonam",
         subtitle: "298",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=84",
+        pdfPath: "pdfs/hymns/h298.pdf",
         isFavorite: false
     },
     {
@@ -2431,7 +2431,7 @@ const SONGS_DATA = [
         title: "Mutti Mutti Nilppathar?",
         subtitle: "299",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_250_299_6969c40e.pdf#page=87",
+        pdfPath: "pdfs/hymns/h299.pdf",
         isFavorite: false
     },
     {
@@ -2439,7 +2439,7 @@ const SONGS_DATA = [
         title: "Papam Cheythathinalulavam",
         subtitle: "300",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=1",
+        pdfPath: "pdfs/hymns/h300.pdf",
         isFavorite: false
     },
     {
@@ -2447,7 +2447,7 @@ const SONGS_DATA = [
         title: "Lokarakshakanameshu",
         subtitle: "301",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=2",
+        pdfPath: "pdfs/hymns/h301.pdf",
         isFavorite: false
     },
     {
@@ -2455,7 +2455,7 @@ const SONGS_DATA = [
         title: "Vaikathe Aduthu Va",
         subtitle: "302",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=3",
+        pdfPath: "pdfs/hymns/h302.pdf",
         isFavorite: false
     },
     {
@@ -2463,7 +2463,7 @@ const SONGS_DATA = [
         title: "Enthunallor Sakhiyeshu",
         subtitle: "303",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=4",
+        pdfPath: "pdfs/hymns/h303.pdf",
         isFavorite: false
     },
     {
@@ -2471,7 +2471,7 @@ const SONGS_DATA = [
         title: "Prarthanayil Nalnerame",
         subtitle: "304",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=7",
+        pdfPath: "pdfs/hymns/h304.pdf",
         isFavorite: false
     },
     {
@@ -2479,7 +2479,7 @@ const SONGS_DATA = [
         title: "Vettayalodi Ushnicha",
         subtitle: "305",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=8",
+        pdfPath: "pdfs/hymns/h305.pdf",
         isFavorite: false
     },
     {
@@ -2487,7 +2487,7 @@ const SONGS_DATA = [
         title: "Yeshukaiyyil Ma Swairam",
         subtitle: "306",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=11",
+        pdfPath: "pdfs/hymns/h306.pdf",
         isFavorite: false
     },
     {
@@ -2495,7 +2495,7 @@ const SONGS_DATA = [
         title: "Prarthippan Padippikkenamenne",
         subtitle: "307",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=12",
+        pdfPath: "pdfs/hymns/h307.pdf",
         isFavorite: false
     },
     {
@@ -2503,7 +2503,7 @@ const SONGS_DATA = [
         title: "Nanmakkellam Karanane",
         subtitle: "308",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=15",
+        pdfPath: "pdfs/hymns/h308.pdf",
         isFavorite: false
     },
     {
@@ -2511,7 +2511,7 @@ const SONGS_DATA = [
         title: "Daivathinte Puthranmar",
         subtitle: "309",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=17",
+        pdfPath: "pdfs/hymns/h309.pdf",
         isFavorite: false
     },
     {
@@ -2519,7 +2519,7 @@ const SONGS_DATA = [
         title: "Paril Ninakku Sakshi",
         subtitle: "310",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=19",
+        pdfPath: "pdfs/hymns/h310.pdf",
         isFavorite: false
     },
     {
@@ -2527,7 +2527,7 @@ const SONGS_DATA = [
         title: "Parishuddhar Padunnu Kel",
         subtitle: "311",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=21",
+        pdfPath: "pdfs/hymns/h311.pdf",
         isFavorite: false
     },
     {
@@ -2535,7 +2535,7 @@ const SONGS_DATA = [
         title: "Kel! Athmave! Dootharin",
         subtitle: "312",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=23",
+        pdfPath: "pdfs/hymns/h312.pdf",
         isFavorite: false
     },
     {
@@ -2543,7 +2543,7 @@ const SONGS_DATA = [
         title: "Bhakthanmar Okke Jagathil",
         subtitle: "313",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=26",
+        pdfPath: "pdfs/hymns/h313.pdf",
         isFavorite: false
     },
     {
@@ -2551,7 +2551,7 @@ const SONGS_DATA = [
         title: "Krupayulla Rakshithave",
         subtitle: "314",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=27",
+        pdfPath: "pdfs/hymns/h314.pdf",
         isFavorite: false
     },
     {
@@ -2559,7 +2559,7 @@ const SONGS_DATA = [
         title: "Krooshin Poraliyay Nilkka",
         subtitle: "315",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=28",
+        pdfPath: "pdfs/hymns/h315.pdf",
         isFavorite: false
     },
     {
@@ -2567,7 +2567,7 @@ const SONGS_DATA = [
         title: "Paithangale Varuvin",
         subtitle: "316",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=29",
+        pdfPath: "pdfs/hymns/h316.pdf",
         isFavorite: false
     },
     {
@@ -2575,7 +2575,7 @@ const SONGS_DATA = [
         title: "Yeshu Snehikkunnenne",
         subtitle: "317",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=30",
+        pdfPath: "pdfs/hymns/h317.pdf",
         isFavorite: false
     },
     {
@@ -2583,7 +2583,7 @@ const SONGS_DATA = [
         title: "Yeshu Saumyavane",
         subtitle: "318",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=31",
+        pdfPath: "pdfs/hymns/h318.pdf",
         isFavorite: false
     },
     {
@@ -2591,7 +2591,7 @@ const SONGS_DATA = [
         title: "Shobhithapattanam",
         subtitle: "319",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=33",
+        pdfPath: "pdfs/hymns/h319.pdf",
         isFavorite: false
     },
     {
@@ -2599,7 +2599,7 @@ const SONGS_DATA = [
         title: "Ma Daivame Neeyen Sakhi",
         subtitle: "320",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=34",
+        pdfPath: "pdfs/hymns/h320.pdf",
         isFavorite: false
     },
     {
@@ -2607,7 +2607,7 @@ const SONGS_DATA = [
         title: "Yeshu En Rakshakan",
         subtitle: "321",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=36",
+        pdfPath: "pdfs/hymns/h321.pdf",
         isFavorite: false
     },
     {
@@ -2615,7 +2615,7 @@ const SONGS_DATA = [
         title: "Swarge Simhasanam Chutti",
         subtitle: "322",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=39",
+        pdfPath: "pdfs/hymns/h322.pdf",
         isFavorite: false
     },
     {
@@ -2623,7 +2623,7 @@ const SONGS_DATA = [
         title: "Yeshuvodu Yeshuvodu",
         subtitle: "323",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=41",
+        pdfPath: "pdfs/hymns/h323.pdf",
         isFavorite: false
     },
     {
@@ -2631,7 +2631,7 @@ const SONGS_DATA = [
         title: "Christhu Namukkorukkum",
         subtitle: "324",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=43",
+        pdfPath: "pdfs/hymns/h324.pdf",
         isFavorite: false
     },
     {
@@ -2639,7 +2639,7 @@ const SONGS_DATA = [
         title: "Yeshu Chollunnu",
         subtitle: "325",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=44",
+        pdfPath: "pdfs/hymns/h325.pdf",
         isFavorite: false
     },
     {
@@ -2647,7 +2647,7 @@ const SONGS_DATA = [
         title: "Yeshu Nin Thrippade",
         subtitle: "326",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=46",
+        pdfPath: "pdfs/hymns/h326.pdf",
         isFavorite: false
     },
     {
@@ -2655,7 +2655,7 @@ const SONGS_DATA = [
         title: "Karthave Ninte Namathe",
         subtitle: "327",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=48",
+        pdfPath: "pdfs/hymns/h327.pdf",
         isFavorite: false
     },
     {
@@ -2663,7 +2663,7 @@ const SONGS_DATA = [
         title: "Karthave Swargathilninnu",
         subtitle: "328",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=49",
+        pdfPath: "pdfs/hymns/h328.pdf",
         isFavorite: false
     },
     {
@@ -2671,7 +2671,7 @@ const SONGS_DATA = [
         title: "En Prathijna Karthave",
         subtitle: "329",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=50",
+        pdfPath: "pdfs/hymns/h329.pdf",
         isFavorite: false
     },
     {
@@ -2679,7 +2679,7 @@ const SONGS_DATA = [
         title: "Karthave Doothasevitha",
         subtitle: "330",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=53",
+        pdfPath: "pdfs/hymns/h330.pdf",
         isFavorite: false
     },
     {
@@ -2687,7 +2687,7 @@ const SONGS_DATA = [
         title: "Yeshu Thante Divyasneham",
         subtitle: "331",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=55",
+        pdfPath: "pdfs/hymns/h331.pdf",
         isFavorite: false
     },
     {
@@ -2695,7 +2695,7 @@ const SONGS_DATA = [
         title: "He Dahikkunnor",
         subtitle: "332",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=57",
+        pdfPath: "pdfs/hymns/h332.pdf",
         isFavorite: false
     },
     {
@@ -2703,7 +2703,7 @@ const SONGS_DATA = [
         title: "Njanayogyan",
         subtitle: "333",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=58",
+        pdfPath: "pdfs/hymns/h333.pdf",
         isFavorite: false
     },
     {
@@ -2711,7 +2711,7 @@ const SONGS_DATA = [
         title: "Swargeeyappame Nee Than",
         subtitle: "334",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=59",
+        pdfPath: "pdfs/hymns/h334.pdf",
         isFavorite: false
     },
     {
@@ -2719,7 +2719,7 @@ const SONGS_DATA = [
         title: "En Daivame Nin Meshamel",
         subtitle: "335",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=61",
+        pdfPath: "pdfs/hymns/h335.pdf",
         isFavorite: false
     },
     {
@@ -2727,7 +2727,7 @@ const SONGS_DATA = [
         title: "Ponneshuve Jeevanatha",
         subtitle: "336",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=63",
+        pdfPath: "pdfs/hymns/h336.pdf",
         isFavorite: false
     },
     {
@@ -2735,7 +2735,7 @@ const SONGS_DATA = [
         title: "Adyavivahanalil",
         subtitle: "337",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=65",
+        pdfPath: "pdfs/hymns/h337.pdf",
         isFavorite: false
     },
     {
@@ -2743,7 +2743,7 @@ const SONGS_DATA = [
         title: "Anandichu Ghoshippin",
         subtitle: "338",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=67",
+        pdfPath: "pdfs/hymns/h338.pdf",
         isFavorite: false
     },
     {
@@ -2751,7 +2751,7 @@ const SONGS_DATA = [
         title: "Swargamanavalane",
         subtitle: "339",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=68",
+        pdfPath: "pdfs/hymns/h339.pdf",
         isFavorite: false
     },
     {
@@ -2759,7 +2759,7 @@ const SONGS_DATA = [
         title: "Krupayulla Thriyekane",
         subtitle: "340",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=70",
+        pdfPath: "pdfs/hymns/h340.pdf",
         isFavorite: false
     },
     {
@@ -2767,7 +2767,7 @@ const SONGS_DATA = [
         title: "Imbamodashissukal",
         subtitle: "341",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=71",
+        pdfPath: "pdfs/hymns/h341.pdf",
         isFavorite: false
     },
     {
@@ -2775,7 +2775,7 @@ const SONGS_DATA = [
         title: "Ha! Yeshu Athmavaidyane",
         subtitle: "342",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=73",
+        pdfPath: "pdfs/hymns/h342.pdf",
         isFavorite: false
     },
     {
@@ -2783,7 +2783,7 @@ const SONGS_DATA = [
         title: "Khedikkenda Athmave",
         subtitle: "343",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=74",
+        pdfPath: "pdfs/hymns/h343.pdf",
         isFavorite: false
     },
     {
@@ -2791,7 +2791,7 @@ const SONGS_DATA = [
         title: "Bhayappedayka Nee",
         subtitle: "344",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=76",
+        pdfPath: "pdfs/hymns/h344.pdf",
         isFavorite: false
     },
     {
@@ -2799,7 +2799,7 @@ const SONGS_DATA = [
         title: "Dukkhamulla Athmave",
         subtitle: "345",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=78",
+        pdfPath: "pdfs/hymns/h345.pdf",
         isFavorite: false
     },
     {
@@ -2807,7 +2807,7 @@ const SONGS_DATA = [
         title: "Akashathin Meethe",
         subtitle: "346",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=80",
+        pdfPath: "pdfs/hymns/h346.pdf",
         isFavorite: false
     },
     {
@@ -2815,7 +2815,7 @@ const SONGS_DATA = [
         title: "Yeshu Mathram Sharanam",
         subtitle: "347",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=83",
+        pdfPath: "pdfs/hymns/h347.pdf",
         isFavorite: false
     },
     {
@@ -2823,7 +2823,7 @@ const SONGS_DATA = [
         title: "Enne Rakshippan Unnatham Vittu",
         subtitle: "348",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=84",
+        pdfPath: "pdfs/hymns/h348.pdf",
         isFavorite: false
     },
     {
@@ -2831,7 +2831,7 @@ const SONGS_DATA = [
         title: "Nithyamay Snehichu",
         subtitle: "349",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns300_349_2a0af3c2.pdf#page=85",
+        pdfPath: "pdfs/hymns/h349.pdf",
         isFavorite: false
     },
     {
@@ -2839,7 +2839,7 @@ const SONGS_DATA = [
         title: "Vedanayil Aho!",
         subtitle: "350",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=1",
+        pdfPath: "pdfs/hymns/h350.pdf",
         isFavorite: false
     },
     {
@@ -2847,7 +2847,7 @@ const SONGS_DATA = [
         title: "He Mruthyuve, Bhayankarangalin",
         subtitle: "351",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=2",
+        pdfPath: "pdfs/hymns/h351.pdf",
         isFavorite: false
     },
     {
@@ -2855,7 +2855,7 @@ const SONGS_DATA = [
         title: "Karthante Koodennum",
         subtitle: "352",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=3",
+        pdfPath: "pdfs/hymns/h352.pdf",
         isFavorite: false
     },
     {
@@ -2863,7 +2863,7 @@ const SONGS_DATA = [
         title: "Alpam Nalukoode",
         subtitle: "353",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=5",
+        pdfPath: "pdfs/hymns/h353.pdf",
         isFavorite: false
     },
     {
@@ -2871,7 +2871,7 @@ const SONGS_DATA = [
         title: "Christhanmel Chari Than",
         subtitle: "354",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=6",
+        pdfPath: "pdfs/hymns/h354.pdf",
         isFavorite: false
     },
     {
@@ -2879,7 +2879,7 @@ const SONGS_DATA = [
         title: "Mumbe Pokunno Bhrathavu",
         subtitle: "355",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=8",
+        pdfPath: "pdfs/hymns/h355.pdf",
         isFavorite: false
     },
     {
@@ -2887,7 +2887,7 @@ const SONGS_DATA = [
         title: "Vela Ippol Theernnallo",
         subtitle: "356",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=9",
+        pdfPath: "pdfs/hymns/h356.pdf",
         isFavorite: false
     },
     {
@@ -2895,7 +2895,7 @@ const SONGS_DATA = [
         title: "Pakarenam Ninnathmave",
         subtitle: "357",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=12",
+        pdfPath: "pdfs/hymns/h357.pdf",
         isFavorite: false
     },
     {
@@ -2903,7 +2903,7 @@ const SONGS_DATA = [
         title: "Adiyil Divyadasare",
         subtitle: "358",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=14",
+        pdfPath: "pdfs/hymns/h358.pdf",
         isFavorite: false
     },
     {
@@ -2911,7 +2911,7 @@ const SONGS_DATA = [
         title: "Yahova Ninte Paripalakan",
         subtitle: "359",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=15",
+        pdfPath: "pdfs/hymns/h359.pdf",
         isFavorite: false
     },
     {
@@ -2919,7 +2919,7 @@ const SONGS_DATA = [
         title: "Njangal Madhye Vannu Kartha",
         subtitle: "360",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=17",
+        pdfPath: "pdfs/hymns/h360.pdf",
         isFavorite: false
     },
     {
@@ -2927,7 +2927,7 @@ const SONGS_DATA = [
         title: "Ashrayikkunnitha Asheervadikka",
         subtitle: "361",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=18",
+        pdfPath: "pdfs/hymns/h361.pdf",
         isFavorite: false
     },
     {
@@ -2935,7 +2935,7 @@ const SONGS_DATA = [
         title: "Kanumvare Ini Nam Thammil",
         subtitle: "362",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=19",
+        pdfPath: "pdfs/hymns/h362.pdf",
         isFavorite: false
     },
     {
@@ -2943,7 +2943,7 @@ const SONGS_DATA = [
         title: "Christhuvin Snehathil",
         subtitle: "363",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=20",
+        pdfPath: "pdfs/hymns/h363.pdf",
         isFavorite: false
     },
     {
@@ -2951,7 +2951,7 @@ const SONGS_DATA = [
         title: "Ee Alayathe Kartha, Nin",
         subtitle: "364",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=22",
+        pdfPath: "pdfs/hymns/h364.pdf",
         isFavorite: false
     },
     {
@@ -2959,7 +2959,7 @@ const SONGS_DATA = [
         title: "Karthave Varename",
         subtitle: "365",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=23",
+        pdfPath: "pdfs/hymns/h365.pdf",
         isFavorite: false
     },
     {
@@ -2967,7 +2967,7 @@ const SONGS_DATA = [
         title: "Ninnishtam Deva Ayidatte",
         subtitle: "366",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=24",
+        pdfPath: "pdfs/hymns/h366.pdf",
         isFavorite: false
     },
     {
@@ -2975,7 +2975,7 @@ const SONGS_DATA = [
         title: "Modal Aradhana Cheyvu",
         subtitle: "367",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=25",
+        pdfPath: "pdfs/hymns/h367.pdf",
         isFavorite: false
     },
     {
@@ -2983,7 +2983,7 @@ const SONGS_DATA = [
         title: "Sarvarajya Deshakkarkkay",
         subtitle: "368",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=26",
+        pdfPath: "pdfs/hymns/h368.pdf",
         isFavorite: false
     },
     {
@@ -2991,7 +2991,7 @@ const SONGS_DATA = [
         title: "Daivam Nanmaye Cheyyu",
         subtitle: "369",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=28",
+        pdfPath: "pdfs/hymns/h369.pdf",
         isFavorite: false
     },
     {
@@ -2999,7 +2999,7 @@ const SONGS_DATA = [
         title: "Snehardranakum Thathane",
         subtitle: "370",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=30",
+        pdfPath: "pdfs/hymns/h370.pdf",
         isFavorite: false
     },
     {
@@ -3007,7 +3007,7 @@ const SONGS_DATA = [
         title: "Sthuthichidin Ghoshamarnnu",
         subtitle: "371",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=31",
+        pdfPath: "pdfs/hymns/h371.pdf",
         isFavorite: false
     },
     {
@@ -3015,7 +3015,7 @@ const SONGS_DATA = [
         title: "Ennathmakashtarishtangalilellam",
         subtitle: "372",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=34",
+        pdfPath: "pdfs/hymns/h372.pdf",
         isFavorite: false
     },
     {
@@ -3023,7 +3023,7 @@ const SONGS_DATA = [
         title: "Avasikka Manuvelane Nee",
         subtitle: "373",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=35",
+        pdfPath: "pdfs/hymns/h373.pdf",
         isFavorite: false
     },
     {
@@ -3031,7 +3031,7 @@ const SONGS_DATA = [
         title: "En Jeevanam En Daivame",
         subtitle: "374",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=36",
+        pdfPath: "pdfs/hymns/h374.pdf",
         isFavorite: false
     },
     {
@@ -3039,7 +3039,7 @@ const SONGS_DATA = [
         title: "Kunjattin Rakthathilundenikkay",
         subtitle: "375",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=38",
+        pdfPath: "pdfs/hymns/h375.pdf",
         isFavorite: false
     },
     {
@@ -3047,7 +3047,7 @@ const SONGS_DATA = [
         title: "Enne Srushtichu Ma Daivam",
         subtitle: "376",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=40",
+        pdfPath: "pdfs/hymns/h376.pdf",
         isFavorite: false
     },
     {
@@ -3055,7 +3055,7 @@ const SONGS_DATA = [
         title: "Swargarajaputhrare",
         subtitle: "377",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=42",
+        pdfPath: "pdfs/hymns/h377.pdf",
         isFavorite: false
     },
     {
@@ -3063,7 +3063,7 @@ const SONGS_DATA = [
         title: "Pedi Venda Lesham",
         subtitle: "378",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=44",
+        pdfPath: "pdfs/hymns/h378.pdf",
         isFavorite: false
     },
     {
@@ -3071,7 +3071,7 @@ const SONGS_DATA = [
         title: "Ninnanthike Njan Parkkatte",
         subtitle: "379",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=46",
+        pdfPath: "pdfs/hymns/h379.pdf",
         isFavorite: false
     },
     {
@@ -3079,7 +3079,7 @@ const SONGS_DATA = [
         title: "En Vanajeevitham Ennu Theerum",
         subtitle: "380",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=48",
+        pdfPath: "pdfs/hymns/h380.pdf",
         isFavorite: false
     },
     {
@@ -3087,7 +3087,7 @@ const SONGS_DATA = [
         title: "Njanennum En",
         subtitle: "381",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=49",
+        pdfPath: "pdfs/hymns/h381.pdf",
         isFavorite: false
     },
     {
@@ -3095,7 +3095,7 @@ const SONGS_DATA = [
         title: "Ashishamariyundakum",
         subtitle: "382",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=52",
+        pdfPath: "pdfs/hymns/h382.pdf",
         isFavorite: false
     },
     {
@@ -3103,7 +3103,7 @@ const SONGS_DATA = [
         title: "Ente Idayan Yahova",
         subtitle: "383",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=53",
+        pdfPath: "pdfs/hymns/h383.pdf",
         isFavorite: false
     },
     {
@@ -3111,7 +3111,7 @@ const SONGS_DATA = [
         title: "En Rakshithavam Yeshuve",
         subtitle: "384",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=55",
+        pdfPath: "pdfs/hymns/h384.pdf",
         isFavorite: false
     },
     {
@@ -3119,7 +3119,7 @@ const SONGS_DATA = [
         title: "Yeshuve, Nin Sneham Imbam",
         subtitle: "385",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=57",
+        pdfPath: "pdfs/hymns/h385.pdf",
         isFavorite: false
     },
     {
@@ -3127,7 +3127,7 @@ const SONGS_DATA = [
         title: "Sathyamunthirivalliyam",
         subtitle: "386",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=58",
+        pdfPath: "pdfs/hymns/h386.pdf",
         isFavorite: false
     },
     {
@@ -3135,7 +3135,7 @@ const SONGS_DATA = [
         title: "En Athmave Chinthikkuka",
         subtitle: "387",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=60",
+        pdfPath: "pdfs/hymns/h387.pdf",
         isFavorite: false
     },
     {
@@ -3143,7 +3143,7 @@ const SONGS_DATA = [
         title: "Rakshakanam Yeshuchristhuvil",
         subtitle: "388",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=63",
+        pdfPath: "pdfs/hymns/h388.pdf",
         isFavorite: false
     },
     {
@@ -3151,7 +3151,7 @@ const SONGS_DATA = [
         title: "Ennathmave Daivajanathinu",
         subtitle: "389",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=65",
+        pdfPath: "pdfs/hymns/h389.pdf",
         isFavorite: false
     },
     {
@@ -3159,7 +3159,7 @@ const SONGS_DATA = [
         title: "En Nathane Ettucholvan",
         subtitle: "390",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=66",
+        pdfPath: "pdfs/hymns/h390.pdf",
         isFavorite: false
     },
     {
@@ -3167,7 +3167,7 @@ const SONGS_DATA = [
         title: "Yerushalem Yerushalem",
         subtitle: "391",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=67",
+        pdfPath: "pdfs/hymns/h391.pdf",
         isFavorite: false
     },
     {
@@ -3175,7 +3175,7 @@ const SONGS_DATA = [
         title: "Karthavu Vazhunnu",
         subtitle: "392",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=69",
+        pdfPath: "pdfs/hymns/h392.pdf",
         isFavorite: false
     },
     {
@@ -3183,7 +3183,7 @@ const SONGS_DATA = [
         title: "Patha Ariyathore",
         subtitle: "393",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=71",
+        pdfPath: "pdfs/hymns/h393.pdf",
         isFavorite: false
     },
     {
@@ -3191,7 +3191,7 @@ const SONGS_DATA = [
         title: "Innolam Ariyathulla",
         subtitle: "394",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=73",
+        pdfPath: "pdfs/hymns/h394.pdf",
         isFavorite: false
     },
     {
@@ -3199,7 +3199,7 @@ const SONGS_DATA = [
         title: "Jalashaye Padavonnu",
         subtitle: "395",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=75",
+        pdfPath: "pdfs/hymns/h395.pdf",
         isFavorite: false
     },
     {
@@ -3207,7 +3207,7 @@ const SONGS_DATA = [
         title: "Alpamayussum, Khedam",
         subtitle: "396",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=78",
+        pdfPath: "pdfs/hymns/h396.pdf",
         isFavorite: false
     },
     {
@@ -3215,7 +3215,7 @@ const SONGS_DATA = [
         title: "Lokashokasagare Nee",
         subtitle: "397",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=80",
+        pdfPath: "pdfs/hymns/h397.pdf",
         isFavorite: false
     },
     {
@@ -3223,7 +3223,7 @@ const SONGS_DATA = [
         title: "Swargathatha Agadhamam",
         subtitle: "398",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=82",
+        pdfPath: "pdfs/hymns/h398.pdf",
         isFavorite: false
     },
     {
@@ -3231,7 +3231,7 @@ const SONGS_DATA = [
         title: "Kure Varshangal Poy",
         subtitle: "399",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_350_399_8d229479.pdf#page=84",
+        pdfPath: "pdfs/hymns/h399.pdf",
         isFavorite: false
     },
     {
@@ -3239,7 +3239,7 @@ const SONGS_DATA = [
         title: "Daivapuramam Seeyone",
         subtitle: "400",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=2",
+        pdfPath: "pdfs/hymns/h400.pdf",
         isFavorite: false
     },
     {
@@ -3247,7 +3247,7 @@ const SONGS_DATA = [
         title: "Yeshuveppolundo",
         subtitle: "401",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=4",
+        pdfPath: "pdfs/hymns/h401.pdf",
         isFavorite: false
     },
     {
@@ -3255,7 +3255,7 @@ const SONGS_DATA = [
         title: "Venam Ninne Sada",
         subtitle: "402",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=7",
+        pdfPath: "pdfs/hymns/h402.pdf",
         isFavorite: false
     },
     {
@@ -3263,7 +3263,7 @@ const SONGS_DATA = [
         title: "Yeshukartha Njangal",
         subtitle: "403",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=8",
+        pdfPath: "pdfs/hymns/h403.pdf",
         isFavorite: false
     },
     {
@@ -3271,7 +3271,7 @@ const SONGS_DATA = [
         title: "Krobeem Srapheem Vazhchakale",
         subtitle: "404",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=10",
+        pdfPath: "pdfs/hymns/h404.pdf",
         isFavorite: false
     },
     {
@@ -3279,7 +3279,7 @@ const SONGS_DATA = [
         title: "Sarvalokathin Thathane",
         subtitle: "405",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=11",
+        pdfPath: "pdfs/hymns/h405.pdf",
         isFavorite: false
     },
     {
@@ -3287,7 +3287,7 @@ const SONGS_DATA = [
         title: "Daivathin Puthranam",
         subtitle: "406",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=14",
+        pdfPath: "pdfs/hymns/h406.pdf",
         isFavorite: false
     },
     {
@@ -3295,7 +3295,7 @@ const SONGS_DATA = [
         title: "Neethimanmarin Koodarangalil",
         subtitle: "407",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=15",
+        pdfPath: "pdfs/hymns/h407.pdf",
         isFavorite: false
     },
     {
@@ -3303,7 +3303,7 @@ const SONGS_DATA = [
         title: "Ennidayan Sneharajan",
         subtitle: "408",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=16",
+        pdfPath: "pdfs/hymns/h408.pdf",
         isFavorite: false
     },
     {
@@ -3311,7 +3311,7 @@ const SONGS_DATA = [
         title: "Ezhappetta Shishuvam",
         subtitle: "409",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=19",
+        pdfPath: "pdfs/hymns/h409.pdf",
         isFavorite: false
     },
     {
@@ -3319,7 +3319,7 @@ const SONGS_DATA = [
         title: "Yeshuvin Shabdam Njan Kettu",
         subtitle: "410",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=23",
+        pdfPath: "pdfs/hymns/h410.pdf",
         isFavorite: false
     },
     {
@@ -3327,7 +3327,7 @@ const SONGS_DATA = [
         title: "Kelkka Kelkka Kahalam",
         subtitle: "411",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=27",
+        pdfPath: "pdfs/hymns/h411.pdf",
         isFavorite: false
     },
     {
@@ -3335,7 +3335,7 @@ const SONGS_DATA = [
         title: "Ellarum Padi Sthuthippin",
         subtitle: "412",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=28",
+        pdfPath: "pdfs/hymns/h412.pdf",
         isFavorite: false
     },
     {
@@ -3343,7 +3343,7 @@ const SONGS_DATA = [
         title: "Thatha Sutha Shuddhathma",
         subtitle: "413",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=30",
+        pdfPath: "pdfs/hymns/h413.pdf",
         isFavorite: false
     },
     {
@@ -3351,7 +3351,7 @@ const SONGS_DATA = [
         title: "Daivathmave Vannuthuka",
         subtitle: "414",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=33",
+        pdfPath: "pdfs/hymns/h414.pdf",
         isFavorite: false
     },
     {
@@ -3359,7 +3359,7 @@ const SONGS_DATA = [
         title: "Athmave, Vannaveshikka",
         subtitle: "415",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=34",
+        pdfPath: "pdfs/hymns/h415.pdf",
         isFavorite: false
     },
     {
@@ -3367,7 +3367,7 @@ const SONGS_DATA = [
         title: "Sthuthi Vishuddhannunnathe",
         subtitle: "416",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=35",
+        pdfPath: "pdfs/hymns/h416.pdf",
         isFavorite: false
     },
     {
@@ -3375,7 +3375,7 @@ const SONGS_DATA = [
         title: "Modam Bhoomau, Rajan Vannu",
         subtitle: "417",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=37",
+        pdfPath: "pdfs/hymns/h417.pdf",
         isFavorite: false
     },
     {
@@ -3383,7 +3383,7 @@ const SONGS_DATA = [
         title: "Varenam Nin Rajyam",
         subtitle: "418",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=38",
+        pdfPath: "pdfs/hymns/h418.pdf",
         isFavorite: false
     },
     {
@@ -3391,7 +3391,7 @@ const SONGS_DATA = [
         title: "Entheekkazhcha, Ma Daivame",
         subtitle: "419",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=40",
+        pdfPath: "pdfs/hymns/h419.pdf",
         isFavorite: false
     },
     {
@@ -3399,7 +3399,7 @@ const SONGS_DATA = [
         title: "Mudikal Sarpeero",
         subtitle: "420",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=41",
+        pdfPath: "pdfs/hymns/h420.pdf",
         isFavorite: false
     },
     {
@@ -3407,7 +3407,7 @@ const SONGS_DATA = [
         title: "Cherum Nam Nadikkakkare",
         subtitle: "421",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=44",
+        pdfPath: "pdfs/hymns/h421.pdf",
         isFavorite: false
     },
     {
@@ -3415,7 +3415,7 @@ const SONGS_DATA = [
         title: "Krupapitha, Nin Vedathil",
         subtitle: "422",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=46",
+        pdfPath: "pdfs/hymns/h422.pdf",
         isFavorite: false
     },
     {
@@ -3423,7 +3423,7 @@ const SONGS_DATA = [
         title: "Ethra Vankattadichalum",
         subtitle: "423",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=48",
+        pdfPath: "pdfs/hymns/h423.pdf",
         isFavorite: false
     },
     {
@@ -3431,7 +3431,7 @@ const SONGS_DATA = [
         title: "Nadithulyam Shanthi Varatten Vazhi",
         subtitle: "424",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=51",
+        pdfPath: "pdfs/hymns/h424.pdf",
         isFavorite: false
     },
     {
@@ -3439,7 +3439,7 @@ const SONGS_DATA = [
         title: "Yuddhe Rajamudi Nedan",
         subtitle: "425",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=52",
+        pdfPath: "pdfs/hymns/h425.pdf",
         isFavorite: false
     },
     {
@@ -3447,7 +3447,7 @@ const SONGS_DATA = [
         title: "Divyasneham Sreshtathamam",
         subtitle: "426",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=55",
+        pdfPath: "pdfs/hymns/h426.pdf",
         isFavorite: false
     },
     {
@@ -3455,7 +3455,7 @@ const SONGS_DATA = [
         title: "Modamode Karthane",
         subtitle: "427",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=58",
+        pdfPath: "pdfs/hymns/h427.pdf",
         isFavorite: false
     },
     {
@@ -3463,7 +3463,7 @@ const SONGS_DATA = [
         title: "Ennamilla Krupadanam",
         subtitle: "428",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=60",
+        pdfPath: "pdfs/hymns/h428.pdf",
         isFavorite: false
     },
     {
@@ -3471,7 +3471,7 @@ const SONGS_DATA = [
         title: "Davidilum Vanputhran",
         subtitle: "429",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=62",
+        pdfPath: "pdfs/hymns/h429.pdf",
         isFavorite: false
     },
     {
@@ -3479,7 +3479,7 @@ const SONGS_DATA = [
         title: "Prathaputhrilojasithothama",
         subtitle: "430",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=64",
+        pdfPath: "pdfs/hymns/h430.pdf",
         isFavorite: false
     },
     {
@@ -3487,7 +3487,7 @@ const SONGS_DATA = [
         title: "Prarthana Kel Daivathma",
         subtitle: "431",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=66",
+        pdfPath: "pdfs/hymns/h431.pdf",
         isFavorite: false
     },
     {
@@ -3495,7 +3495,7 @@ const SONGS_DATA = [
         title: "Itthejathmakkalkkethrojassu",
         subtitle: "432",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=68",
+        pdfPath: "pdfs/hymns/h432.pdf",
         isFavorite: false
     },
     {
@@ -3503,7 +3503,7 @@ const SONGS_DATA = [
         title: "Theerunne Kalam Vegam",
         subtitle: "433",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=71",
+        pdfPath: "pdfs/hymns/h433.pdf",
         isFavorite: false
     },
     {
@@ -3511,7 +3511,7 @@ const SONGS_DATA = [
         title: "He Paradeese Swargame",
         subtitle: "434",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=69",
+        pdfPath: "pdfs/hymns/h434.pdf",
         isFavorite: false
     },
     {
@@ -3519,7 +3519,7 @@ const SONGS_DATA = [
         title: "Karthan Kalpicha Nalithu",
         subtitle: "435",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=76",
+        pdfPath: "pdfs/hymns/h435.pdf",
         isFavorite: false
     },
     {
@@ -3527,7 +3527,7 @@ const SONGS_DATA = [
         title: "Kalvarikrooshil Thatha",
         subtitle: "436",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=78",
+        pdfPath: "pdfs/hymns/h436.pdf",
         isFavorite: false
     },
     {
@@ -3535,7 +3535,7 @@ const SONGS_DATA = [
         title: "Isrel Natha, Meyikkenne",
         subtitle: "437",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=81",
+        pdfPath: "pdfs/hymns/h437.pdf",
         isFavorite: false
     },
     {
@@ -3543,7 +3543,7 @@ const SONGS_DATA = [
         title: "Nin Meshakkeezhappakshanangal",
         subtitle: "438",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=82",
+        pdfPath: "pdfs/hymns/h438.pdf",
         isFavorite: false
     },
     {
@@ -3551,7 +3551,7 @@ const SONGS_DATA = [
         title: "Daivasthuthikku Nenjam Tha",
         subtitle: "439",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=84",
+        pdfPath: "pdfs/hymns/h439.pdf",
         isFavorite: false
     },
     {
@@ -3559,7 +3559,7 @@ const SONGS_DATA = [
         title: "Meypan! Polen Karthan",
         subtitle: "440",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=86",
+        pdfPath: "pdfs/hymns/h440.pdf",
         isFavorite: false
     },
     {
@@ -3567,7 +3567,7 @@ const SONGS_DATA = [
         title: "Christhanamam Ettukol",
         subtitle: "441",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=88",
+        pdfPath: "pdfs/hymns/h441.pdf",
         isFavorite: false
     },
     {
@@ -3575,7 +3575,7 @@ const SONGS_DATA = [
         title: "Yeshunatha Poornasukham",
         subtitle: "442",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=89",
+        pdfPath: "pdfs/hymns/h442.pdf",
         isFavorite: false
     },
     {
@@ -3583,7 +3583,7 @@ const SONGS_DATA = [
         title: "Kashtangal Theevramakilum",
         subtitle: "443",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=90",
+        pdfPath: "pdfs/hymns/h443.pdf",
         isFavorite: false
     },
     {
@@ -3591,7 +3591,7 @@ const SONGS_DATA = [
         title: "Vyatha Thingi Krupadware",
         subtitle: "444",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=91",
+        pdfPath: "pdfs/hymns/h444.pdf",
         isFavorite: false
     },
     {
@@ -3599,7 +3599,7 @@ const SONGS_DATA = [
         title: "Mithram Kanden Yeshuvil",
         subtitle: "445",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=92",
+        pdfPath: "pdfs/hymns/h445.pdf",
         isFavorite: false
     },
     {
@@ -3607,7 +3607,7 @@ const SONGS_DATA = [
         title: "Kannal Nin Shobhakaram",
         subtitle: "446",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=94",
+        pdfPath: "pdfs/hymns/h446.pdf",
         isFavorite: false
     },
     {
@@ -3615,7 +3615,7 @@ const SONGS_DATA = [
         title: "Swargasoudhangalkken Dayam",
         subtitle: "447",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=96",
+        pdfPath: "pdfs/hymns/h447.pdf",
         isFavorite: false
     },
     {
@@ -3623,7 +3623,7 @@ const SONGS_DATA = [
         title: "Immayalokam Neengi",
         subtitle: "448",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=98",
+        pdfPath: "pdfs/hymns/h448.pdf",
         isFavorite: false
     },
     {
@@ -3631,7 +3631,7 @@ const SONGS_DATA = [
         title: "Yeshuve Njan Sthuthikkum",
         subtitle: "449",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_400_449_ad2609e9.pdf#page=99",
+        pdfPath: "pdfs/hymns/h449.pdf",
         isFavorite: false
     },
     {
@@ -3639,7 +3639,7 @@ const SONGS_DATA = [
         title: "Nin Krupa Sarvam Daivame",
         subtitle: "450",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=1",
+        pdfPath: "pdfs/hymns/h450.pdf",
         isFavorite: false
     },
     {
@@ -3647,7 +3647,7 @@ const SONGS_DATA = [
         title: "Koorirule Pedikka Njan",
         subtitle: "451",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=3",
+        pdfPath: "pdfs/hymns/h451.pdf",
         isFavorite: false
     },
     {
@@ -3655,7 +3655,7 @@ const SONGS_DATA = [
         title: "Khedashanka Ravilathre",
         subtitle: "452",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=5",
+        pdfPath: "pdfs/hymns/h452.pdf",
         isFavorite: false
     },
     {
@@ -3663,7 +3663,7 @@ const SONGS_DATA = [
         title: "Bhakthathmakkalkkum Swargeeya",
         subtitle: "453",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=7",
+        pdfPath: "pdfs/hymns/h453.pdf",
         isFavorite: false
     },
     {
@@ -3671,7 +3671,7 @@ const SONGS_DATA = [
         title: "Papi Va Nirbhagyapapi",
         subtitle: "454",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=9",
+        pdfPath: "pdfs/hymns/h454.pdf",
         isFavorite: false
     },
     {
@@ -3679,7 +3679,7 @@ const SONGS_DATA = [
         title: "Nithyathayil Nee Engu Pom",
         subtitle: "455",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=10",
+        pdfPath: "pdfs/hymns/h455.pdf",
         isFavorite: false
     },
     {
@@ -3687,7 +3687,7 @@ const SONGS_DATA = [
         title: "Yeshu Cherkkum Papiye",
         subtitle: "456",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=12",
+        pdfPath: "pdfs/hymns/h456.pdf",
         isFavorite: false
     },
     {
@@ -3695,7 +3695,7 @@ const SONGS_DATA = [
         title: "Kattalachu Bhayannu Njan",
         subtitle: "457",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=14",
+        pdfPath: "pdfs/hymns/h457.pdf",
         isFavorite: false
     },
     {
@@ -3703,7 +3703,7 @@ const SONGS_DATA = [
         title: "Ethra Shubham Divasantham",
         subtitle: "458",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=16",
+        pdfPath: "pdfs/hymns/h458.pdf",
         isFavorite: false
     },
     {
@@ -3711,7 +3711,7 @@ const SONGS_DATA = [
         title: "Vishtapam, Bhoomi, Azhi",
         subtitle: "459",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=17",
+        pdfPath: "pdfs/hymns/h459.pdf",
         isFavorite: false
     },
     {
@@ -3719,7 +3719,7 @@ const SONGS_DATA = [
         title: "Yeshu Snehipporkkanandam",
         subtitle: "460",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=19",
+        pdfPath: "pdfs/hymns/h460.pdf",
         isFavorite: false
     },
     {
@@ -3727,7 +3727,7 @@ const SONGS_DATA = [
         title: "Nin Dayakalpanapole",
         subtitle: "461",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=21",
+        pdfPath: "pdfs/hymns/h461.pdf",
         isFavorite: false
     },
     {
@@ -3735,7 +3735,7 @@ const SONGS_DATA = [
         title: "Inpame Nin Prakaram",
         subtitle: "462",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=23",
+        pdfPath: "pdfs/hymns/h462.pdf",
         isFavorite: false
     },
     {
@@ -3743,7 +3743,7 @@ const SONGS_DATA = [
         title: "Kartha Swarprabhasanastha",
         subtitle: "463",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=24",
+        pdfPath: "pdfs/hymns/h463.pdf",
         isFavorite: false
     },
     {
@@ -3751,7 +3751,7 @@ const SONGS_DATA = [
         title: "Bhoomiyin Bhangikkayum",
         subtitle: "464",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=27",
+        pdfPath: "pdfs/hymns/h464.pdf",
         isFavorite: false
     },
     {
@@ -3759,7 +3759,7 @@ const SONGS_DATA = [
         title: "Swargam, Bhoomi, Azhi Natha",
         subtitle: "465",
         category: "hymns",
-        pdfPath: "public/assets/aistudio/Hymns_450_465_435689a0.pdf#page=31",
+        pdfPath: "pdfs/hymns/h465.pdf",
         isFavorite: false
     }
 ];
