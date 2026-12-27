@@ -2,8 +2,7 @@ const STORAGE_KEYS = {
     theme: 'sheetup-theme',
     favorites: 'sheetup-favorites',
     recents: 'sheetup-recents',
-    setlists: 'sheetup-setlists',
-    invert: 'sheetup-invert-sheet'
+    setlists: 'sheetup-setlists'
 };
 
 const PDF_CACHE_NAME = 'sheetup-pdfs-v1';
@@ -18,30 +17,14 @@ class SheetUpApp {
         this.currentRange = 'all';
         this.currentSearch = '';
         this.activeSetlistId = null;
+        this.editingSetlistId = null;
+        this.pickerSongId = null;
 
         // Persistent data
         this.theme = this.loadString(STORAGE_KEYS.theme, 'light');
         this.favorites = new Set(this.loadJson(STORAGE_KEYS.favorites, []));
         this.recents = this.loadJson(STORAGE_KEYS.recents, []);
         this.setlists = this.loadJson(STORAGE_KEYS.setlists, []);
-        this.invertSheet = this.loadJson(STORAGE_KEYS.invert, false);
-
-        // Viewer state
-        this.viewerSong = null;
-        this.viewerQueue = [];
-        this.viewerQueueIndex = -1;
-        this.viewerContextLabel = '';
-        this.pdfCache = new Map();
-        this.pdfDoc = null;
-        this.pdfBasePath = '';
-        this.pdfPage = 1;
-        this.pdfTotalPages = 1;
-        this.zoomScale = 1; // multiplier relative to fit-width
-        this.renderTask = null;
-        this.wakeLock = null;
-        this.wakeLockWanted = false;
-        this.editingSetlistId = null;
-        this.pickerSongId = null;
 
         // PWA state
         this.deferredPrompt = null;
@@ -60,8 +43,6 @@ class SheetUpApp {
 
         this.toastTimer = null;
         this.isCaching = false;
-        this.touchStartX = 0;
-        this.touchStartY = 0;
 
         this.init();
     }
@@ -123,7 +104,6 @@ class SheetUpApp {
     phoneticKey(str) {
         let s = String(str || '').toLowerCase();
         s = s.replace(/[^a-z0-9]/g, '');
-        // Common Malayalam transliteration equivalences
         s = s
             .replace(/yesh|yeesh|jes/g, 'yes')
             .replace(/aa/g, 'a')
@@ -165,6 +145,12 @@ class SheetUpApp {
         el.classList.remove('hidden');
         clearTimeout(this.toastTimer);
         this.toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    openExternal(song) {
+        if (!song || !song.pdfPath) return;
+        this.recordRecent(song.id);
+        window.open(song.pdfPath, '_blank', 'noopener,noreferrer');
     }
 
     // ---------- Theme ----------
@@ -318,7 +304,6 @@ class SheetUpApp {
     async clearPdfCache() {
         if (!('caches' in window)) return;
         await caches.delete(PDF_CACHE_NAME);
-        this.pdfCache.clear();
         const wrap = document.getElementById('offlineProgressWrap');
         if (wrap) wrap.classList.add('hidden');
         await this.refreshOfflineStats();
@@ -373,7 +358,7 @@ class SheetUpApp {
                     const song = this.songById.get(parseInt(match[1], 10));
                     if (song) {
                         e.preventDefault();
-                        this.openViewer(song, this.getFilteredSongs());
+                        this.openExternal(song);
                         return;
                     }
                 }
@@ -472,77 +457,6 @@ class SheetUpApp {
             this.handleListClick(e);
         });
 
-        // Viewer controls
-        document.getElementById('closePdf').addEventListener('click', () => this.closeViewer());
-        document.getElementById('viewerFavBtn').addEventListener('click', () => {
-            if (this.viewerSong) this.toggleFavorite(this.viewerSong.id);
-        });
-        document.getElementById('viewerSetlistBtn').addEventListener('click', () => {
-            if (this.viewerSong) this.openAddToSetlist(this.viewerSong.id);
-        });
-        document.getElementById('invertToggle').addEventListener('click', () => this.toggleInvertSheet());
-        document.getElementById('wakeLockToggle').addEventListener('click', () => this.toggleWakeLock());
-        document.getElementById('zoomIn').addEventListener('click', () => this.changeZoom(0.2));
-        document.getElementById('zoomOut').addEventListener('click', () => this.changeZoom(-0.2));
-        document.getElementById('zoomReset').addEventListener('click', () => this.resetZoom());
-        document.getElementById('fullscreenToggle').addEventListener('click', () => this.toggleFullscreen());
-        document.getElementById('prevPage').addEventListener('click', () => this.goToPage(this.pdfPage - 1));
-        document.getElementById('nextPage').addEventListener('click', () => this.goToPage(this.pdfPage + 1));
-        document.getElementById('prevHymnBtn').addEventListener('click', () => this.stepHymn(-1));
-        document.getElementById('nextHymnBtn').addEventListener('click', () => this.stepHymn(1));
-
-        // Quick jump to hymn inside viewer
-        document.getElementById('jumpForm').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const input = document.getElementById('jumpInput');
-            const num = parseInt(input.value, 10);
-            const target = this.songById.get(num);
-            if (!target) {
-                this.showToast(`Hymn ${isNaN(num) ? '' : num} not found`);
-                return;
-            }
-            input.value = '';
-            input.blur();
-            this.openViewer(target, this.songs);
-        });
-
-        // Swipe page turn in viewer (when at fit-width)
-        const stage = document.getElementById('pdfStage');
-        stage.addEventListener('touchstart', (e) => {
-            if (e.touches.length !== 1) return;
-            this.touchStartX = e.touches[0].clientX;
-            this.touchStartY = e.touches[0].clientY;
-        }, { passive: true });
-        stage.addEventListener('touchend', (e) => {
-            if (e.changedTouches.length !== 1 || this.zoomScale > 1.05) return;
-            const dx = e.changedTouches[0].clientX - this.touchStartX;
-            const dy = e.changedTouches[0].clientY - this.touchStartY;
-            if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
-                if (dx < 0 && this.pdfPage < this.pdfTotalPages) {
-                    this.goToPage(this.pdfPage + 1);
-                } else if (dx > 0 && this.pdfPage > 1) {
-                    this.goToPage(this.pdfPage - 1);
-                }
-            }
-        }, { passive: true });
-
-        // Re-fit PDF on resize/orientation change
-        let resizeTimer;
-        window.addEventListener('resize', () => {
-            if (!this.viewerSong || !this.pdfDoc) return;
-            clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(() => {
-                if (this.zoomScale === 1) this.renderPdfPage();
-            }, 180);
-        });
-
-        // Re-acquire wake lock when returning to tab
-        document.addEventListener('visibilitychange', () => {
-            if (document.visibilityState === 'visible' && this.wakeLockWanted && !this.viewerModalHidden()) {
-                this.acquireWakeLock(true);
-            }
-        });
-
         // Global keyboard shortcuts
         document.addEventListener('keydown', (e) => this.handleKeydown(e));
 
@@ -561,10 +475,6 @@ class SheetUpApp {
         window.addEventListener('offline', () => this.updateOnlineStatus());
     }
 
-    viewerModalHidden() {
-        return document.getElementById('pdfModal').classList.contains('hidden');
-    }
-
     handleKeydown(e) {
         const tag = e.target.tagName;
         const inInput = tag === 'INPUT' || tag === 'TEXTAREA';
@@ -573,45 +483,6 @@ class SheetUpApp {
             const openDialog = document.querySelector('.dialog-backdrop:not(.hidden)');
             if (openDialog) {
                 openDialog.classList.add('hidden');
-                return;
-            }
-            if (!this.viewerModalHidden()) {
-                this.closeViewer();
-            }
-            return;
-        }
-
-        if (!this.viewerModalHidden() && !inInput) {
-            if (e.key === 'ArrowLeft') {
-                e.preventDefault();
-                this.goToPage(this.pdfPage - 1);
-            } else if (e.key === 'ArrowRight') {
-                e.preventDefault();
-                this.goToPage(this.pdfPage + 1);
-            } else if (e.key === '[') {
-                e.preventDefault();
-                this.stepHymn(-1);
-            } else if (e.key === ']') {
-                e.preventDefault();
-                this.stepHymn(1);
-            } else if (e.key === '+' || e.key === '=') {
-                e.preventDefault();
-                this.changeZoom(0.2);
-            } else if (e.key === '-') {
-                e.preventDefault();
-                this.changeZoom(-0.2);
-            } else if (e.key === '0') {
-                e.preventDefault();
-                this.resetZoom();
-            } else if (e.key.toLowerCase() === 'i') {
-                e.preventDefault();
-                this.toggleInvertSheet();
-            } else if (e.key.toLowerCase() === 's') {
-                e.preventDefault();
-                if (this.viewerSong) this.toggleFavorite(this.viewerSong.id);
-            } else if (e.key.toLowerCase() === 'f') {
-                e.preventDefault();
-                this.toggleFullscreen();
             }
             return;
         }
@@ -667,7 +538,6 @@ class SheetUpApp {
         const qPhon = this.phoneticKey(trimmed);
         if (qPhon && entry.phonetic.includes(qPhon)) return true;
 
-        // Multi-word matching
         const words = lower.split(/\s+/).filter(Boolean);
         return words.every((w) => {
             if (entry.raw.includes(w)) return true;
@@ -772,12 +642,14 @@ class SheetUpApp {
                     metaParts.push(this.formatRelativeTime(recentMap.get(song.id)));
                 }
                 return `
-                    <div class="song-row" data-action="open" data-song-id="${song.id}" role="button" tabindex="0">
-                        <span class="song-num">${song.id}</span>
-                        <div class="song-main">
-                            <span class="song-title">${this.escapeHtml(song.title)}</span>
-                            ${metaParts.length ? `<span class="song-meta">${metaParts.join(' · ')}</span>` : ''}
-                        </div>
+                    <div class="song-row">
+                        <a class="song-link" href="${this.escapeHtml(song.pdfPath)}" target="_blank" rel="noopener noreferrer" data-action="track-open" data-song-id="${song.id}">
+                            <span class="song-num">${song.id}</span>
+                            <div class="song-main">
+                                <span class="song-title">${this.escapeHtml(song.title)}</span>
+                                ${metaParts.length ? `<span class="song-meta">${metaParts.join(' · ')}</span>` : ''}
+                            </div>
+                        </a>
                         <div class="song-row-actions">
                             <button type="button" class="row-icon-btn ${isFav ? 'is-favorite' : ''}" data-action="fav" data-song-id="${song.id}" title="${isFav ? 'Remove from Favorites' : 'Save to Favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Save to favorites'}">
                                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -872,12 +744,7 @@ class SheetUpApp {
                             }
                         </div>
                         <div class="setlist-card-actions">
-                            ${
-                                songs.length
-                                    ? `<button type="button" class="primary-btn" data-action="play-setlist" data-setlist-id="${sl.id}">Start</button>`
-                                    : ''
-                            }
-                            <button type="button" class="secondary-btn" data-action="open-setlist" data-setlist-id="${sl.id}">Edit Order</button>
+                            <button type="button" class="primary-btn" data-action="open-setlist" data-setlist-id="${sl.id}">Open</button>
                             <button type="button" class="row-icon-btn" data-action="share-setlist" data-setlist-id="${sl.id}" title="Share setlist" aria-label="Share setlist">
                                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
                             </button>
@@ -898,17 +765,6 @@ class SheetUpApp {
         const songs = sl.songIds.map((id) => this.songById.get(id)).filter(Boolean);
         titleEl.textContent = sl.name;
         countEl.textContent = `${songs.length} hymn${songs.length !== 1 ? 's' : ''}`;
-
-        if (songs.length) {
-            const playBtn = document.createElement('button');
-            playBtn.type = 'button';
-            playBtn.className = 'primary-btn';
-            playBtn.textContent = 'Start Service';
-            playBtn.addEventListener('click', () => {
-                this.openViewer(songs[0], songs, sl.name);
-            });
-            viewActions.appendChild(playBtn);
-        }
 
         const barHtml = `
             <div class="setlist-detail-bar">
@@ -942,12 +798,14 @@ class SheetUpApp {
             `<div class="song-grid" style="grid-template-columns: 1fr;">${songs
                 .map(
                     (s, idx) => `
-                    <div class="song-row" data-action="open-in-setlist" data-setlist-id="${sl.id}" data-song-id="${s.id}" style="border-right: none;">
-                        <span class="song-num">${idx + 1}.</span>
-                        <div class="song-main">
-                            <span class="song-title">${this.escapeHtml(s.title)}</span>
-                            <span class="song-meta tabular-nums">Hymn ${s.id}</span>
-                        </div>
+                    <div class="song-row" style="border-right: none;">
+                        <a class="song-link" href="${this.escapeHtml(s.pdfPath)}" target="_blank" rel="noopener noreferrer" data-action="track-open" data-song-id="${s.id}">
+                            <span class="song-num">${idx + 1}.</span>
+                            <div class="song-main">
+                                <span class="song-title">${this.escapeHtml(s.title)}</span>
+                                <span class="song-meta tabular-nums">Hymn ${s.id}</span>
+                            </div>
+                        </a>
                         <div class="song-row-actions">
                             <button type="button" class="row-icon-btn" data-action="move-up" data-setlist-id="${sl.id}" data-index="${idx}" ${idx === 0 ? 'disabled' : ''} title="Move up" aria-label="Move up">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
@@ -970,22 +828,14 @@ class SheetUpApp {
         if (!target) return;
         const action = target.dataset.action;
 
-        if (action === 'fav') {
+        if (action === 'track-open') {
+            this.recordRecent(parseInt(target.dataset.songId, 10));
+        } else if (action === 'fav') {
             e.stopPropagation();
             this.toggleFavorite(parseInt(target.dataset.songId, 10));
         } else if (action === 'add-setlist') {
             e.stopPropagation();
             this.openAddToSetlist(parseInt(target.dataset.songId, 10));
-        } else if (action === 'open') {
-            const song = this.songById.get(parseInt(target.dataset.songId, 10));
-            if (song) this.openViewer(song, this.getFilteredSongs());
-        } else if (action === 'open-in-setlist') {
-            const sl = this.setlists.find((x) => x.id === target.dataset.setlistId);
-            const song = this.songById.get(parseInt(target.dataset.songId, 10));
-            if (sl && song) {
-                const queue = sl.songIds.map((id) => this.songById.get(id)).filter(Boolean);
-                this.openViewer(song, queue, sl.name);
-            }
         } else if (action === 'go-all') {
             this.switchView('all');
         } else if (action === 'reset-filters') {
@@ -1002,12 +852,6 @@ class SheetUpApp {
         } else if (action === 'back-setlists') {
             this.activeSetlistId = null;
             this.renderList();
-        } else if (action === 'play-setlist') {
-            const sl = this.setlists.find((x) => x.id === target.dataset.setlistId);
-            if (sl) {
-                const queue = sl.songIds.map((id) => this.songById.get(id)).filter(Boolean);
-                if (queue.length) this.openViewer(queue[0], queue, sl.name);
-            }
         } else if (action === 'rename-setlist') {
             this.openSetlistForm(target.dataset.setlistId);
         } else if (action === 'delete-setlist') {
@@ -1038,11 +882,11 @@ class SheetUpApp {
         }
         this.saveJson(STORAGE_KEYS.favorites, Array.from(this.favorites));
         this.renderCounts();
-        this.updateViewerFavButton();
         this.renderList();
     }
 
     recordRecent(songId) {
+        if (!songId) return;
         const now = Date.now();
         this.recents = [{ id: songId, at: now }, ...this.recents.filter((r) => r.id !== songId)].slice(0, 20);
         this.saveJson(STORAGE_KEYS.recents, this.recents);
@@ -1170,278 +1014,6 @@ class SheetUpApp {
 
     closeModal(id) {
         document.getElementById(id)?.classList.add('hidden');
-    }
-
-    // ---------- In-App PDF.js Viewer ----------
-    async openViewer(song, queue = [], contextLabel = '') {
-        this.viewerSong = song;
-        this.viewerQueue = queue.length ? queue : this.songs;
-        this.viewerQueueIndex = this.viewerQueue.findIndex((s) => s.id === song.id);
-        this.viewerContextLabel = contextLabel;
-        this.zoomScale = 1;
-        this.recordRecent(song.id);
-
-        const modal = document.getElementById('pdfModal');
-        modal.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-
-        this.applyInvertSheet();
-        this.updateViewerHeader();
-        this.updateViewerNavButtons();
-
-        const { basePath, page } = this.parsePdfPath(song.pdfPath);
-        await this.loadPdfDocument(basePath, page);
-    }
-
-    closeViewer() {
-        document.getElementById('pdfModal').classList.add('hidden');
-        document.body.style.overflow = '';
-        this.releaseWakeLock();
-        if (document.fullscreenElement) {
-            document.exitFullscreen().catch(() => {});
-        }
-        if (this.currentView === 'recents') {
-            this.renderList();
-        }
-    }
-
-    updateViewerHeader() {
-        if (!this.viewerSong) return;
-        document.getElementById('pdfNumber').textContent = this.viewerSong.id;
-        document.getElementById('pdfTitle').textContent = this.viewerSong.title;
-        document.getElementById('openExternalPdf').href = this.viewerSong.pdfPath;
-
-        const metaEl = document.getElementById('pdfMeta');
-        if (this.viewerContextLabel && this.viewerQueueIndex >= 0) {
-            metaEl.textContent = `${this.viewerQueueIndex + 1} of ${this.viewerQueue.length} · ${this.viewerContextLabel}`;
-        } else if (this.viewerSong.mlTitle) {
-            metaEl.textContent = this.viewerSong.mlTitle;
-        } else {
-            metaEl.textContent = '';
-        }
-        this.updateViewerFavButton();
-    }
-
-    updateViewerFavButton() {
-        const btn = document.getElementById('viewerFavBtn');
-        if (!btn || !this.viewerSong) return;
-        btn.classList.toggle('is-favorite', this.favorites.has(this.viewerSong.id));
-    }
-
-    updateViewerNavButtons() {
-        const prevHymn = document.getElementById('prevHymnBtn');
-        const nextHymn = document.getElementById('nextHymnBtn');
-        prevHymn.disabled = this.viewerQueueIndex <= 0;
-        nextHymn.disabled = this.viewerQueueIndex < 0 || this.viewerQueueIndex >= this.viewerQueue.length - 1;
-    }
-
-    stepHymn(delta) {
-        const nextIdx = this.viewerQueueIndex + delta;
-        if (nextIdx < 0 || nextIdx >= this.viewerQueue.length) return;
-        this.openViewer(this.viewerQueue[nextIdx], this.viewerQueue, this.viewerContextLabel);
-    }
-
-    async loadPdfDocument(basePath, startPage) {
-        const wrap = document.getElementById('pdfViewer');
-        const encodedUrl = encodeURI(basePath.startsWith('/') ? basePath : `/${basePath}`);
-
-        if (!window.pdfjsLib) {
-            wrap.innerHTML = `<div class="viewer-error"><p>PDF viewer library could not load. Check your connection or open the PDF directly.</p><a class="primary-btn" href="${this.escapeHtml(this.viewerSong.pdfPath)}" target="_blank" rel="noopener noreferrer">Open PDF</a></div>`;
-            return;
-        }
-
-        // Fast path: reuse cached document for multi-hymn PDFs
-        if (this.pdfBasePath === basePath && this.pdfDoc) {
-            this.pdfTotalPages = this.pdfDoc.numPages;
-            this.pdfPage = Math.min(Math.max(1, startPage), this.pdfTotalPages);
-            await this.renderPdfPage();
-            return;
-        }
-
-        wrap.innerHTML = `<div class="viewer-loading"><div class="spinner"></div><span>Loading sheet music...</span></div>`;
-        this.updatePageControls(startPage, '–');
-
-        try {
-            let doc = this.pdfCache.get(encodedUrl);
-            if (!doc) {
-                const task = pdfjsLib.getDocument(encodedUrl);
-                doc = await task.promise;
-                // Keep memory bounded on mobile (max 6 open PDFs cached)
-                if (this.pdfCache.size >= 6) {
-                    const firstKey = this.pdfCache.keys().next().value;
-                    const oldDoc = this.pdfCache.get(firstKey);
-                    this.pdfCache.delete(firstKey);
-                    oldDoc?.destroy?.();
-                }
-                this.pdfCache.set(encodedUrl, doc);
-            }
-            this.pdfBasePath = basePath;
-            this.pdfDoc = doc;
-            this.pdfTotalPages = doc.numPages;
-            this.pdfPage = Math.min(Math.max(1, startPage), this.pdfTotalPages);
-            await this.renderPdfPage();
-        } catch (err) {
-            console.error('Failed to load PDF:', basePath, err);
-            wrap.innerHTML = `
-                <div class="viewer-error">
-                    <p>Could not load this hymn. If you are offline, connect once to save it for offline use.</p>
-                    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-                        <button type="button" class="primary-btn" id="retryPdfBtn">Retry</button>
-                        <a class="secondary-btn" href="${this.escapeHtml(this.viewerSong.pdfPath)}" target="_blank" rel="noopener noreferrer">Open Original</a>
-                    </div>
-                </div>
-            `;
-            document.getElementById('retryPdfBtn')?.addEventListener('click', () => {
-                this.pdfCache.delete(encodedUrl);
-                this.loadPdfDocument(basePath, startPage);
-            });
-        }
-    }
-
-    async renderPdfPage() {
-        if (!this.pdfDoc) return;
-        const wrap = document.getElementById('pdfViewer');
-        const stage = document.getElementById('pdfStage');
-
-        if (this.renderTask) {
-            try {
-                this.renderTask.cancel();
-            } catch {
-                // ignore
-            }
-            this.renderTask = null;
-        }
-
-        const page = await this.pdfDoc.getPage(this.pdfPage);
-        const baseViewport = page.getViewport({ scale: 1 });
-        const stagePad = window.innerWidth < 768 ? 24 : 48;
-        const availWidth = Math.max(280, stage.clientWidth - stagePad);
-        const fitScale = Math.min(availWidth / baseViewport.width, 2.2);
-        const cssScale = fitScale * this.zoomScale;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        const renderViewport = page.getViewport({ scale: cssScale * dpr });
-        const displayViewport = page.getViewport({ scale: cssScale });
-
-        let canvas = wrap.querySelector('canvas.pdf-canvas');
-        if (!canvas) {
-            wrap.innerHTML = '';
-            canvas = document.createElement('canvas');
-            canvas.className = 'pdf-canvas';
-            wrap.appendChild(canvas);
-        }
-
-        canvas.width = Math.floor(renderViewport.width);
-        canvas.height = Math.floor(renderViewport.height);
-        canvas.style.width = `${Math.floor(displayViewport.width)}px`;
-        canvas.style.height = `${Math.floor(displayViewport.height)}px`;
-
-        const ctx = canvas.getContext('2d', { alpha: false });
-        this.renderTask = page.render({ canvasContext: ctx, viewport: renderViewport });
-
-        try {
-            await this.renderTask.promise;
-            this.renderTask = null;
-            stage.scrollTop = 0;
-        } catch (err) {
-            if (err?.name !== 'RenderingCancelledException') {
-                console.error('PDF render error:', err);
-            }
-        }
-
-        this.updatePageControls(this.pdfPage, this.pdfTotalPages);
-        document.getElementById('zoomReset').textContent =
-            this.zoomScale === 1 ? 'Fit' : `${Math.round(this.zoomScale * 100)}%`;
-    }
-
-    updatePageControls(page, total) {
-        document.getElementById('pageInfo').textContent = `${page} / ${total}`;
-        document.getElementById('prevPage').disabled = page <= 1;
-        document.getElementById('nextPage').disabled = typeof total === 'number' ? page >= total : true;
-    }
-
-    goToPage(nextPage) {
-        if (!this.pdfDoc) return;
-        const clamped = Math.min(Math.max(1, nextPage), this.pdfTotalPages);
-        if (clamped === this.pdfPage) return;
-        this.pdfPage = clamped;
-        this.renderPdfPage();
-    }
-
-    changeZoom(delta) {
-        const next = Math.min(Math.max(0.6, +(this.zoomScale + delta).toFixed(2)), 2.6);
-        if (next === this.zoomScale) return;
-        this.zoomScale = next;
-        this.renderPdfPage();
-    }
-
-    resetZoom() {
-        this.zoomScale = 1;
-        this.renderPdfPage();
-    }
-
-    // ---------- Stage Mode (Invert + Wake Lock + Fullscreen) ----------
-    applyInvertSheet() {
-        document.getElementById('pdfStage')?.classList.toggle('is-inverted', this.invertSheet);
-        document.getElementById('invertToggle')?.classList.toggle('is-active', this.invertSheet);
-    }
-
-    toggleInvertSheet() {
-        this.invertSheet = !this.invertSheet;
-        this.saveJson(STORAGE_KEYS.invert, this.invertSheet);
-        this.applyInvertSheet();
-        this.showToast(this.invertSheet ? 'Dark sheet mode on' : 'Light sheet mode on');
-    }
-
-    async toggleWakeLock() {
-        if (this.wakeLockWanted) {
-            this.wakeLockWanted = false;
-            await this.releaseWakeLock();
-            this.showToast('Screen sleep restored');
-            return;
-        }
-        this.wakeLockWanted = true;
-        const ok = await this.acquireWakeLock(false);
-        if (!ok) {
-            this.wakeLockWanted = false;
-            this.showToast('Keep awake is not supported here');
-        }
-    }
-
-    async acquireWakeLock(silent) {
-        if (!('wakeLock' in navigator)) return false;
-        try {
-            this.wakeLock = await navigator.wakeLock.request('screen');
-            document.getElementById('wakeLockToggle')?.classList.add('is-active');
-            this.wakeLock.addEventListener('release', () => {
-                this.wakeLock = null;
-                document.getElementById('wakeLockToggle')?.classList.remove('is-active');
-            });
-            if (!silent) this.showToast('Screen will stay awake');
-            return true;
-        } catch {
-            return false;
-        }
-    }
-
-    async releaseWakeLock() {
-        if (this.wakeLock) {
-            try {
-                await this.wakeLock.release();
-            } catch {
-                // ignore
-            }
-            this.wakeLock = null;
-        }
-        document.getElementById('wakeLockToggle')?.classList.remove('is-active');
-    }
-
-    toggleFullscreen() {
-        const modal = document.getElementById('pdfModal');
-        if (!document.fullscreenElement) {
-            modal.requestFullscreen?.().catch(() => {});
-        } else {
-            document.exitFullscreen?.().catch(() => {});
-        }
     }
 }
 

@@ -147,118 +147,6 @@
             </button>
         </nav>
 
-        <!-- In-App PDF Viewer Modal -->
-        <div id="pdfModal" class="viewer-modal hidden" role="dialog" aria-modal="true" aria-labelledby="pdfTitle">
-            <div class="viewer-shell">
-                <div class="viewer-header">
-                    <div class="viewer-title-group">
-                        <span id="pdfNumber" class="viewer-num tabular-nums">1</span>
-                        <div class="viewer-title-stack">
-                            <h2 id="pdfTitle">Hymn Title</h2>
-                            <div id="pdfMeta" class="viewer-meta"></div>
-                        </div>
-                    </div>
-
-                    <div class="viewer-controls">
-                        <button type="button" id="viewerFavBtn" class="icon-btn" title="Save to Favorites (S)" aria-label="Toggle favorite">
-                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                            </svg>
-                        </button>
-                        <button type="button" id="viewerSetlistBtn" class="icon-btn" title="Add to Setlist" aria-label="Add to setlist">
-                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M12 5v14M5 12h14"></path>
-                            </svg>
-                        </button>
-                        <span class="ctrl-divider" aria-hidden="true"></span>
-                        <button type="button" id="invertToggle" class="icon-btn" title="Dark sheet mode (I)" aria-label="Toggle inverted dark sheet mode">
-                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="12" cy="12" r="9"></circle>
-                                <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path>
-                            </svg>
-                        </button>
-                        <button type="button" id="wakeLockToggle" class="icon-btn" title="Keep screen awake" aria-label="Toggle keep screen awake">
-                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="12" cy="12" r="4"></circle>
-                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-                            </svg>
-                        </button>
-                        <span class="ctrl-divider hide-mobile" aria-hidden="true"></span>
-                        <button type="button" id="zoomOut" class="icon-btn hide-mobile" title="Zoom out (-)" aria-label="Zoom out">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                            </svg>
-                        </button>
-                        <button type="button" id="zoomReset" class="zoom-btn hide-mobile tabular-nums" title="Fit width (0)">Fit</button>
-                        <button type="button" id="zoomIn" class="icon-btn hide-mobile" title="Zoom in (+)" aria-label="Zoom in">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="12" y1="5" x2="12" y2="19"></line>
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                            </svg>
-                        </button>
-                        <button type="button" id="fullscreenToggle" class="icon-btn hide-mobile" title="Fullscreen (F)" aria-label="Toggle fullscreen">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
-                            </svg>
-                        </button>
-                        <a id="openExternalPdf" class="icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Open original PDF" aria-label="Open original PDF in new tab">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                        </a>
-                        <button type="button" id="closePdf" class="icon-btn" title="Close (Esc)" aria-label="Close viewer">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="18" y1="6" x2="6" y2="18"></line>
-                                <line x1="6" y1="6" x2="18" y2="18"></line>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-
-                <div id="pdfStage" class="viewer-stage">
-                    <div id="pdfViewer" class="viewer-canvas-wrap"></div>
-                </div>
-
-                <div class="viewer-footer">
-                    <div class="viewer-nav-group">
-                        <button type="button" id="prevHymnBtn" class="viewer-nav-btn" title="Previous hymn ([)">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="15 18 9 12 15 6"></polyline>
-                            </svg>
-                            <span>Prev Hymn</span>
-                        </button>
-                        <button type="button" id="nextHymnBtn" class="viewer-nav-btn" title="Next hymn (])">
-                            <span>Next Hymn</span>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <form id="jumpForm" class="jump-form" autocomplete="off">
-                        <label for="jumpInput" class="sr-only">Jump to hymn number</label>
-                        <input id="jumpInput" type="number" min="1" max="465" inputmode="numeric" placeholder="# Hymn" class="jump-input tabular-nums">
-                        <button type="submit" class="jump-btn">Go</button>
-                    </form>
-
-                    <div class="viewer-page-group">
-                        <button type="button" id="prevPage" class="icon-btn" title="Previous page (←)" aria-label="Previous page">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="15 18 9 12 15 6"></polyline>
-                            </svg>
-                        </button>
-                        <span id="pageInfo" class="page-info tabular-nums">1 / 1</span>
-                        <button type="button" id="nextPage" class="icon-btn" title="Next page (→)" aria-label="Next page">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
 
         <!-- Setlist Create/Rename Modal -->
         <div id="setlistModal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="setlistModalTitle">
@@ -360,13 +248,6 @@
         <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </div>
 
-    <!-- PDF.js Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-    <script>
-        if (window.pdfjsLib) {
-            pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-        }
-    </script>
 
     <!-- Songs Data -->
     <script src="songs.js"></script>

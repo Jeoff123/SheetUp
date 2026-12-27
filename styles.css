@@ -759,256 +759,23 @@ button, input, a {
   color: var(--accent);
 }
 
-/* In-App PDF Viewer Modal */
-.viewer-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  background-color: var(--bg);
-  display: flex;
-  flex-direction: column;
-}
-
-.viewer-shell {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  height: 100%;
-  height: 100dvh;
-  background-color: var(--bg);
-}
-
-.viewer-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 58px;
-  padding: calc(6px + var(--safe-top)) 10px 6px 14px;
-  background-color: var(--surface);
-  border-bottom: 1px solid var(--border);
-  flex-shrink: 0;
-}
-
-.viewer-title-group {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
+.song-link {
   flex: 1;
-}
-
-.viewer-num {
-  font-family: var(--font-mono);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--accent);
-  flex-shrink: 0;
-}
-
-.viewer-title-stack {
   min-width: 0;
-}
-
-.viewer-title-stack h2 {
-  font-size: 0.98rem;
-  font-weight: 700;
-  color: var(--text);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.viewer-meta {
-  font-size: 0.76rem;
-  color: var(--text-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.viewer-controls {
   display: flex;
-  align-items: center;
-  gap: 2px;
-  flex-shrink: 0;
-}
-
-.ctrl-divider {
-  width: 1px;
-  height: 22px;
-  background-color: var(--border);
-  margin: 0 4px;
-}
-
-.zoom-btn {
-  height: 36px;
-  min-width: 52px;
-  padding: 0 8px;
-  border: none;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.zoom-btn:hover {
-  background-color: var(--surface-hover);
-  color: var(--text);
-}
-
-.viewer-stage {
-  flex: 1;
-  overflow: auto;
-  background-color: var(--surface-subtle);
-  padding: 12px;
-  -webkit-overflow-scrolling: touch;
-}
-
-.viewer-stage.is-inverted {
-  background-color: #0b0d12;
-}
-
-.viewer-canvas-wrap {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 12px;
-}
-
-.pdf-canvas {
-  display: block;
-  max-width: none;
-  background-color: #ffffff;
-  border-radius: 4px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
-  transition: filter 180ms var(--ease);
-}
-
-.viewer-stage.is-inverted .pdf-canvas {
-  filter: invert(0.92) hue-rotate(180deg) contrast(1.06);
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
-}
-
-.viewer-loading,
-.viewer-error {
-  margin: auto;
-  padding: 32px 20px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
   align-items: center;
   gap: 12px;
-  color: var(--text-secondary);
-  max-width: 360px;
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 0 10px 14px;
 }
 
-.spinner {
-  width: 32px;
-  height: 32px;
-  border: 2.5px solid var(--border);
-  border-top-color: var(--accent);
-  border-radius: 50%;
-  animation: spin 0.75s linear infinite;
+.song-row {
+  padding: 0 10px 0 0;
 }
 
-@keyframes spin {
-  to { transform: rotate(360deg); }
-}
+/* Remove unused viewer styles */
 
-.viewer-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 8px 12px calc(8px + var(--safe-bottom));
-  background-color: var(--surface);
-  border-top: 1px solid var(--border);
-  flex-shrink: 0;
-  flex-wrap: wrap;
-}
-
-.viewer-nav-group {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.viewer-nav-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  height: 40px;
-  padding: 0 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background-color: var(--surface);
-  color: var(--text);
-  font-size: 0.84rem;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background-color 140ms var(--ease);
-}
-
-.viewer-nav-btn:hover:not(:disabled) {
-  background-color: var(--surface-hover);
-}
-
-.viewer-nav-btn:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
-}
-
-.jump-form {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.jump-input {
-  width: 78px;
-  height: 38px;
-  padding: 0 8px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background-color: var(--bg);
-  color: var(--text);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  text-align: center;
-}
-
-.jump-btn {
-  height: 38px;
-  padding: 0 12px;
-  border: none;
-  border-radius: var(--radius-sm);
-  background-color: var(--accent);
-  color: var(--accent-text);
-  font-size: 0.84rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.viewer-page-group {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-
-.page-info {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  min-width: 56px;
-  text-align: center;
-}
 
 /* Dialogs */
 .dialog-backdrop {
@@ -1245,10 +1012,6 @@ button, input, a {
   text-overflow: ellipsis;
 }
 
-.hide-mobile {
-  display: none;
-}
-
 /* Tablet & Desktop */
 @media (min-width: 768px) {
   .header-content {
@@ -1292,14 +1055,6 @@ button, input, a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .hide-mobile {
-    display: inline-flex;
-  }
-
-  .viewer-stage {
-    padding: 24px;
-  }
-
   .offline-banner,
   .toast {
     bottom: 24px;
@@ -1322,25 +1077,8 @@ button, input, a {
 @media print {
   .header,
   .bottom-nav,
-  .viewer-header,
-  .viewer-footer,
   .offline-banner,
   .toast {
     display: none !important;
-  }
-
-  .viewer-modal {
-    position: static;
-  }
-
-  .viewer-stage {
-    overflow: visible;
-    padding: 0;
-    background: #fff !important;
-  }
-
-  .viewer-stage.is-inverted .pdf-canvas {
-    filter: none !important;
-    box-shadow: none !important;
   }
 }

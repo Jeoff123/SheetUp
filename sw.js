@@ -1,4 +1,4 @@
-const APP_CACHE = 'sheetup-app-v2';
+const APP_CACHE = 'sheetup-app-v3';
 const PDF_CACHE = 'sheetup-pdfs-v1';
 const FONT_CACHE = 'sheetup-fonts-v1';
 
@@ -15,24 +15,11 @@ const APP_SHELL = [
     '/public/apple-touch-icon.png'
 ];
 
-const PDFJS_ASSETS = [
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'
-];
-
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(APP_CACHE).then(async (cache) => {
-            await cache.addAll(APP_SHELL);
-            // Best-effort cache PDF.js scripts so offline PDF rendering works
-            await Promise.allSettled(
-                PDFJS_ASSETS.map((url) =>
-                    fetch(url, { mode: 'cors' }).then((res) => {
-                        if (res.ok) return cache.put(url, res);
-                    })
-                )
-            );
-        }).then(() => self.skipWaiting())
+        caches.open(APP_CACHE)
+            .then((cache) => cache.addAll(APP_SHELL))
+            .then(() => self.skipWaiting())
     );
 });
 
@@ -57,22 +44,6 @@ self.addEventListener('fetch', (event) => {
     if (url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
         event.respondWith(
             caches.open(FONT_CACHE).then(async (cache) => {
-                const cached = await cache.match(req);
-                if (cached) return cached;
-                const res = await fetch(req);
-                if (res.ok || res.type === 'opaque') {
-                    cache.put(req, res.clone());
-                }
-                return res;
-            })
-        );
-        return;
-    }
-
-    // Cache PDF.js CDN (CacheFirst)
-    if (url.origin === 'https://cdnjs.cloudflare.com' && url.pathname.includes('pdf.js')) {
-        event.respondWith(
-            caches.open(APP_CACHE).then(async (cache) => {
                 const cached = await cache.match(req);
                 if (cached) return cached;
                 const res = await fetch(req);
