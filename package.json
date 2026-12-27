@@ -1,0 +1,12 @@
+{
+  "name": "sheet-up",
+  "version": "1.0.0",
+  "description": "Digital sheet music library for CSI choir members and worship musicians",
+  "private": true,
+  "scripts": {
+    "dev": "sh -c 'python3 -m http.server ${PORT:-3000} --bind 0.0.0.0'",
+    "build": "sh -c 'test -f index.html && test -f styles.css && test -f app.js && test -f songs.js'",
+    "start": "sh -c 'python3 -m http.server ${PORT:-3000} --bind 0.0.0.0'",
+    "lint": "sh -c 'test -f index.html && test -f styles.css && test -f app.js && test -f songs.js'"
+  }
+}
