@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Sheet Up",
+  "short_name": "Sheet Up",
+  "description": "Digital sheet music library and worship setlist companion for CSI choir members and musicians.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1E40AF",
+  "background_color": "#F7F8FA",
+  "icons": [
+    {
+      "src": "/public/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/public/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/public/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

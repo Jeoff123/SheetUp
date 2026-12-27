@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Open hymnbook / sheet outline -->
+  <path d="M132 146C132 134.954 140.954 126 152 126H360C371.046 126 380 134.954 380 146V366C380 377.046 371.046 386 360 386H152C140.954 386 132 377.046 132 366V146Z" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-width="14"/>
+  <!-- Staff lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="7" stroke-linecap="round">
+    <line x1="176" y1="196" x2="336" y2="196"/>
+    <line x1="176" y1="230" x2="336" y2="230"/>
+    <line x1="176" y1="264" x2="336" y2="264"/>
+    <line x1="176" y1="298" x2="336" y2="298"/>
+  </g>
+  <!-- Beamed eighth notes -->
+  <g fill="#FFFFFF">
+    <ellipse cx="222" cy="304" rx="26" ry="19" transform="rotate(-18 222 304)"/>
+    <ellipse cx="308" cy="276" rx="26" ry="19" transform="rotate(-18 308 276)"/>
+    <rect x="238" y="190" width="14" height="114" rx="7"/>
+    <rect x="324" y="162" width="14" height="114" rx="7"/>
+    <path d="M238 188 L338 158 L338 184 L238 214 Z"/>
+  </g>
+</svg>

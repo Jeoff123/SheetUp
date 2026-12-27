@@ -2,169 +2,375 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Sheet Up - Digital Sheet Music Library</title>
+    <meta name="description" content="A digital sheet music library designed for CSI choir members and worship musicians.">
+    <meta property="og:title" content="Sheet Up - Digital Sheet Music Library">
+    <meta property="og:description" content="A digital sheet music library designed for CSI choir members and worship musicians.">
+    <meta name="theme-color" content="#1E40AF" id="themeColorMeta">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Sheet Up">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/public/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="/public/icon.svg">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div id="app" class="app">
-        <!-- Header -->
+        <!-- Top Navigation Bar (3 zones) -->
         <header class="header">
             <div class="header-content">
-                <div class="logo">
-                    <h1>Sheet Up</h1>
-                    <span class="tagline">Easy Church Songs</span>
-                </div>
+                <a href="#" class="brand" id="brandLink">Sheet Up</a>
+
+                <nav class="top-nav" aria-label="Library sections">
+                    <button type="button" class="nav-tab active" data-view="all">All Hymns</button>
+                    <button type="button" class="nav-tab" data-view="favorites">Favorites <span class="tab-count" id="navFavCount">0</span></button>
+                    <button type="button" class="nav-tab" data-view="setlists">Setlists <span class="tab-count" id="navSetlistCount">0</span></button>
+                    <button type="button" class="nav-tab" data-view="recents">Recents</button>
+                </nav>
+
                 <div class="header-actions">
-                    <div class="search-box-container">
-                        <input type="text" id="headerSearchInput" class="header-search-input" placeholder="Search songs..." autocomplete="off">
-                        <button id="headerSearchBtn" class="header-search-btn" title="Search">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="11" cy="11" r="8"></circle>
-                                <path d="m21 21-4.35-4.35"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    <button id="themeToggle" class="icon-btn" title="Change Theme">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="5"></circle>
-                            <line x1="12" y1="1" x2="12" y2="3"></line>
-                            <line x1="12" y1="21" x2="12" y2="23"></line>
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                            <line x1="1" y1="12" x2="3" y2="12"></line>
-                            <line x1="21" y1="12" x2="23" y2="12"></line>
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    <button type="button" id="installAppBtn" class="install-btn hidden" title="Install Sheet Up">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        <span>Install</span>
+                    </button>
+                    <button type="button" id="themeToggle" class="icon-btn" title="Toggle theme" aria-label="Toggle light or dark theme">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                         </svg>
                     </button>
                 </div>
             </div>
         </header>
 
-        <!-- Search Bar -->
-        <div id="searchBar" class="search-bar hidden">
-            <div class="search-container">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="m21 21-4.35-4.35"></path>
-                </svg>
-                <input type="text" id="searchInput" placeholder="Search by song name or number..." autocomplete="off">
-                <button id="clearSearch" class="clear-btn" title="Clear search">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-
-        <!-- Main Content -->
+        <!-- Main Workspace -->
         <main class="main-content">
-            <!-- Song List -->
             <div class="content-area">
+                <!-- Search & Utility Toolbar -->
+                <div class="toolbar" id="searchToolbar">
+                    <div class="search-field">
+                        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input
+                            type="search"
+                            id="searchInput"
+                            class="search-input"
+                            placeholder="Search hymn number or title (e.g. 450, Yeshu, Daiva)..."
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" title="Clear search" aria-label="Clear search">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
+                        </button>
+                        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+                    </div>
+                    <button type="button" id="offlineBtn" class="secondary-btn" title="Save hymns for offline use">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3v12"></path>
+                            <path d="m7 10 5 5 5-5"></path>
+                            <path d="M5 20h14"></path>
+                        </svg>
+                        <span>Offline</span>
+                    </button>
+                </div>
+
+                <!-- Range Filter Tabs (All Hymns view) -->
+                <div class="range-bar" id="rangeBar" role="tablist" aria-label="Hymn number ranges">
+                    <button type="button" class="range-btn active" data-range="all" role="tab">All</button>
+                    <button type="button" class="range-btn" data-range="1-99" role="tab">1–99</button>
+                    <button type="button" class="range-btn" data-range="100-199" role="tab">100–199</button>
+                    <button type="button" class="range-btn" data-range="200-299" role="tab">200–299</button>
+                    <button type="button" class="range-btn" data-range="300-399" role="tab">300–399</button>
+                    <button type="button" class="range-btn" data-range="400-465" role="tab">400–465</button>
+                </div>
+
+                <!-- Section Header -->
                 <div class="content-header">
-                    <h2 id="currentCategoryTitle">All Songs</h2>
-                    <span id="songCount" class="song-count">0 songs</span>
+                    <div class="content-header-text">
+                        <h1 id="currentViewTitle">All Hymns</h1>
+                        <span id="songCount" class="song-count tabular-nums">463 hymns</span>
+                    </div>
+                    <div class="content-header-actions" id="viewActions"></div>
                 </div>
-                <div id="songList" class="song-list">
-                    <!-- Songs will be dynamically loaded here -->
-                </div>
+
+                <!-- Dynamic List Area -->
+                <div id="listContainer" class="list-container"></div>
             </div>
         </main>
 
-        <!-- PDF Viewer Modal -->
-        <div id="pdfModal" class="modal hidden">
-            <div class="modal-content pdf-viewer">
-                <div class="pdf-header">
-                    <div class="pdf-info">
-                        <h3 id="pdfTitle">Song Title</h3>
-                        <span id="pdfSubtitle" class="pdf-subtitle">Subtitle</span>
+        <!-- Mobile Bottom Navigation Bar -->
+        <nav class="bottom-nav" aria-label="Mobile navigation">
+            <button type="button" class="bottom-tab active" data-view="all">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Hymns</span>
+            </button>
+            <button type="button" class="bottom-tab" data-view="favorites">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span>Favorites</span>
+            </button>
+            <button type="button" class="bottom-tab" data-view="setlists">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                </svg>
+                <span>Setlists</span>
+            </button>
+            <button type="button" class="bottom-tab" data-view="recents">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span>Recents</span>
+            </button>
+        </nav>
+
+        <!-- In-App PDF Viewer Modal -->
+        <div id="pdfModal" class="viewer-modal hidden" role="dialog" aria-modal="true" aria-labelledby="pdfTitle">
+            <div class="viewer-shell">
+                <div class="viewer-header">
+                    <div class="viewer-title-group">
+                        <span id="pdfNumber" class="viewer-num tabular-nums">1</span>
+                        <div class="viewer-title-stack">
+                            <h2 id="pdfTitle">Hymn Title</h2>
+                            <div id="pdfMeta" class="viewer-meta"></div>
+                        </div>
                     </div>
-                    <div class="pdf-controls">
-                        <button id="zoomOut" class="icon-btn" title="Zoom Out">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="11" cy="11" r="8"></circle>
-                                <line x1="8" y1="11" x2="14" y2="11"></line>
+
+                    <div class="viewer-controls">
+                        <button type="button" id="viewerFavBtn" class="icon-btn" title="Save to Favorites (S)" aria-label="Toggle favorite">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                             </svg>
                         </button>
-                        <span id="zoomLevel" class="zoom-level">100%</span>
-                        <button id="zoomIn" class="icon-btn" title="Zoom In">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="11" cy="11" r="8"></circle>
-                                <line x1="11" y1="8" x2="11" y2="14"></line>
-                                <line x1="8" y1="11" x2="14" y2="11"></line>
+                        <button type="button" id="viewerSetlistBtn" class="icon-btn" title="Add to Setlist" aria-label="Add to setlist">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 5v14M5 12h14"></path>
                             </svg>
                         </button>
-                        <button id="fullscreenToggle" class="icon-btn" title="Fullscreen">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <span class="ctrl-divider" aria-hidden="true"></span>
+                        <button type="button" id="invertToggle" class="icon-btn" title="Dark sheet mode (I)" aria-label="Toggle inverted dark sheet mode">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path>
+                            </svg>
+                        </button>
+                        <button type="button" id="wakeLockToggle" class="icon-btn" title="Keep screen awake" aria-label="Toggle keep screen awake">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                            </svg>
+                        </button>
+                        <span class="ctrl-divider hide-mobile" aria-hidden="true"></span>
+                        <button type="button" id="zoomOut" class="icon-btn hide-mobile" title="Zoom out (-)" aria-label="Zoom out">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                        </button>
+                        <button type="button" id="zoomReset" class="zoom-btn hide-mobile tabular-nums" title="Fit width (0)">Fit</button>
+                        <button type="button" id="zoomIn" class="icon-btn hide-mobile" title="Zoom in (+)" aria-label="Zoom in">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                        </button>
+                        <button type="button" id="fullscreenToggle" class="icon-btn hide-mobile" title="Fullscreen (F)" aria-label="Toggle fullscreen">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
                             </svg>
                         </button>
-                        <button id="openFullscreen" class="icon-btn" title="Open in New Tab (Fullscreen)">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <a id="openExternalPdf" class="icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Open original PDF" aria-label="Open original PDF in new tab">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                 <polyline points="15 3 21 3 21 9"></polyline>
                                 <line x1="10" y1="14" x2="21" y2="3"></line>
                             </svg>
-                        </button>
-                        <button id="closePdf" class="icon-btn" title="Close">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        </a>
+                        <button type="button" id="closePdf" class="icon-btn" title="Close (Esc)" aria-label="Close viewer">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <line x1="18" y1="6" x2="6" y2="18"></line>
                                 <line x1="6" y1="6" x2="18" y2="18"></line>
                             </svg>
                         </button>
                     </div>
                 </div>
-                <div class="pdf-container">
-                    <div id="pdfViewer" class="pdf-viewer-content">
-                        <!-- PDF will be rendered here -->
-                    </div>
-                    <div class="pdf-navigation">
-                        <button id="prevPage" class="nav-btn" disabled>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <div id="pdfStage" class="viewer-stage">
+                    <div id="pdfViewer" class="viewer-canvas-wrap"></div>
+                </div>
+
+                <div class="viewer-footer">
+                    <div class="viewer-nav-group">
+                        <button type="button" id="prevHymnBtn" class="viewer-nav-btn" title="Previous hymn ([)">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <polyline points="15 18 9 12 15 6"></polyline>
                             </svg>
-                            Previous
+                            <span>Prev Hymn</span>
                         </button>
-                        <span id="pageInfo" class="page-info">Page 1 of 1</span>
-                        <button id="nextPage" class="nav-btn" disabled>
-                            Next
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <button type="button" id="nextHymnBtn" class="viewer-nav-btn" title="Next hymn (])">
+                            <span>Next Hymn</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <polyline points="9 18 15 12 9 6"></polyline>
                             </svg>
                         </button>
-                        <button id="mobileClosePdf" class="mobile-close-btn" onclick="app.closePdfModal()">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="18" y1="6" x2="6" y2="18"></line>
-                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </div>
+
+                    <form id="jumpForm" class="jump-form" autocomplete="off">
+                        <label for="jumpInput" class="sr-only">Jump to hymn number</label>
+                        <input id="jumpInput" type="number" min="1" max="465" inputmode="numeric" placeholder="# Hymn" class="jump-input tabular-nums">
+                        <button type="submit" class="jump-btn">Go</button>
+                    </form>
+
+                    <div class="viewer-page-group">
+                        <button type="button" id="prevPage" class="icon-btn" title="Previous page (←)" aria-label="Previous page">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="15 18 9 12 15 6"></polyline>
                             </svg>
-                            ❌ Close Song
+                        </button>
+                        <span id="pageInfo" class="page-info tabular-nums">1 / 1</span>
+                        <button type="button" id="nextPage" class="icon-btn" title="Next page (→)" aria-label="Next page">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
                         </button>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Loading Overlay -->
-        <div id="loadingOverlay" class="loading-overlay hidden">
-            <div class="loading-spinner"></div>
-            <p>Loading sheet music...</p>
+        <!-- Setlist Create/Rename Modal -->
+        <div id="setlistModal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="setlistModalTitle">
+            <div class="dialog-card">
+                <div class="dialog-header">
+                    <h2 id="setlistModalTitle">New Setlist</h2>
+                    <button type="button" class="icon-btn" data-close-modal="setlistModal" aria-label="Close">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                </div>
+                <form id="setlistForm" class="dialog-body">
+                    <label for="setlistNameInput" class="field-label">Setlist name</label>
+                    <input type="text" id="setlistNameInput" class="text-input" placeholder="e.g. Sunday Morning Service" maxlength="60" required>
+                    <div class="dialog-footer">
+                        <button type="button" class="secondary-btn" data-close-modal="setlistModal">Cancel</button>
+                        <button type="submit" class="primary-btn" id="setlistSaveBtn">Create</button>
+                    </div>
+                </form>
+            </div>
         </div>
+
+        <!-- Add Song to Setlist Modal -->
+        <div id="addToSetlistModal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="addToSetlistTitle">
+            <div class="dialog-card">
+                <div class="dialog-header">
+                    <div>
+                        <h2 id="addToSetlistTitle">Add to Setlist</h2>
+                        <p id="addToSetlistSong" class="dialog-subtitle"></p>
+                    </div>
+                    <button type="button" class="icon-btn" data-close-modal="addToSetlistModal" aria-label="Close">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                </div>
+                <div class="dialog-body">
+                    <div id="setlistPickerList" class="picker-list"></div>
+                    <form id="quickSetlistForm" class="quick-create-row">
+                        <input type="text" id="quickSetlistName" class="text-input" placeholder="Or create a new setlist..." maxlength="60">
+                        <button type="submit" class="primary-btn">Create & Add</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offline Downloads Modal -->
+        <div id="offlineModal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="offlineModalTitle">
+            <div class="dialog-card">
+                <div class="dialog-header">
+                    <h2 id="offlineModalTitle">Offline Sheet Music</h2>
+                    <button type="button" class="icon-btn" data-close-modal="offlineModal" aria-label="Close">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                </div>
+                <div class="dialog-body">
+                    <p class="dialog-text">Hymns you open are saved automatically for offline use. You can also download your saved hymns or the entire library ahead of a service.</p>
+                    <div class="offline-stat-row">
+                        <span>Cached PDF files</span>
+                        <span id="offlineCacheCount" class="tabular-nums strong">Checking...</span>
+                    </div>
+                    <div id="offlineProgressWrap" class="progress-wrap hidden">
+                        <div class="progress-track"><div id="offlineProgressBar" class="progress-bar"></div></div>
+                        <span id="offlineProgressText" class="progress-text tabular-nums"></span>
+                    </div>
+                    <div class="offline-actions">
+                        <button type="button" id="cacheSavedBtn" class="primary-btn">Save Favorites & Setlists</button>
+                        <button type="button" id="cacheAllBtn" class="secondary-btn">Save Entire Library</button>
+                        <button type="button" id="clearPdfCacheBtn" class="text-danger-btn">Clear Cached PDFs</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- iOS Install Guide Modal -->
+        <div id="iosInstallModal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="iosInstallTitle">
+            <div class="dialog-card">
+                <div class="dialog-header">
+                    <h2 id="iosInstallTitle">Install on iPhone or iPad</h2>
+                    <button type="button" class="icon-btn" data-close-modal="iosInstallModal" aria-label="Close">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                </div>
+                <div class="dialog-body">
+                    <ol class="ios-steps">
+                        <li>Tap the <strong>Share</strong> button in Safari's toolbar.</li>
+                        <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+                    </ol>
+                    <div class="dialog-footer">
+                        <button type="button" class="primary-btn" data-close-modal="iosInstallModal">Got it</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offline Connectivity Indicator -->
+        <div id="offlineBanner" class="offline-banner hidden" role="status" aria-live="polite">
+            Offline mode — showing saved hymns
+        </div>
+
+        <!-- Toast Feedback -->
+        <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </div>
 
     <!-- PDF.js Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script>
-        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        if (window.pdfjsLib) {
+            pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        }
     </script>
-    
+
     <!-- Songs Data -->
     <script src="songs.js"></script>
-    
+
     <!-- Main Application Script -->
     <script src="app.js"></script>
 </body>
