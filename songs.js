@@ -3761,6 +3761,1488 @@ const SONGS_DATA = [
         category: "hymns",
         pdfPath: "pdfs/hymns/h465.pdf",
         isFavorite: false
+    },
+    // CSI Malayalam Lyrics (1–49)
+    {
+        id: 1001,
+        number: 1,
+        title: "Kaathu Sookshichiduka",
+        mlTitle: "കാത്തു സൂക്ഷിച്ചിടുക",
+        subtitle: "1",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l1.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1002,
+        number: 2,
+        title: "Arunodaya Samayam",
+        mlTitle: "അരുണോദയ സമയം",
+        subtitle: "2",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l2.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1003,
+        number: 3,
+        title: "Ravilenne Rakshikka",
+        mlTitle: "രാവിലെന്നെ രക്ഷിക്ക",
+        subtitle: "3",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l3.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1004,
+        number: 4,
+        title: "Yeshu Nayakane",
+        mlTitle: "യേശു നായകനേ",
+        subtitle: "4",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l4.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1005,
+        number: 5,
+        title: "Akhilajagathinnudayavane",
+        mlTitle: "അഖിലജഗത്തിന്നുടയവനേ",
+        subtitle: "5",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l5.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1006,
+        number: 6,
+        title: "Deva Devannu Mangalam",
+        mlTitle: "ദേവ ദേവന്നു മംഗളം",
+        subtitle: "6",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l6.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1007,
+        number: 7,
+        title: "Athisaya Karunya Maha Daivamayone",
+        mlTitle: "അതിശയ കാരുണ്യ മഹാ ദൈവമായോനെ",
+        subtitle: "7",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l7.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1008,
+        number: 8,
+        title: "Nithyavandanam Ninakku",
+        mlTitle: "നിത്യവന്ദനം നിനക്ക്",
+        subtitle: "8",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l8.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1009,
+        number: 9,
+        title: "Karunakaranam Parane Sharanam",
+        mlTitle: "കരുണാകരനാം പരനേ ശരണം",
+        subtitle: "9",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l9.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1010,
+        number: 10,
+        title: "Paradeva Swarga Puradeva",
+        mlTitle: "പരദേവാ സ്വർഗ്ഗ പുരദേവാ",
+        subtitle: "10",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l10.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1011,
+        number: 11,
+        title: "Sthuthi Sthuthi Ninakkennum",
+        mlTitle: "സ്തുതി സ്തുതി നിനക്കെന്നും",
+        subtitle: "11",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l11.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1012,
+        number: 12,
+        title: "Adithya Chandradikale",
+        mlTitle: "ആദിത്യ ചന്ദ്രാദികളെ",
+        subtitle: "12",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l12.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1013,
+        number: 13,
+        title: "Nathane En Yeshuve",
+        mlTitle: "നാഥനേ എൻ യേശുവേ",
+        subtitle: "13",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l13.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1014,
+        number: 14,
+        title: "Vandanam Mahal Vandanam",
+        mlTitle: "വന്ദനം മഹൽ വന്ദനം",
+        subtitle: "14",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l14.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1015,
+        number: 15,
+        title: "Halleluyya Halleluyya",
+        mlTitle: "ഹാല്ലേലൂയ്യാ ഹാല്ലേലൂയ്യാ",
+        subtitle: "15",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l15.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1016,
+        number: 16,
+        title: "Senakalin Paran Yahova",
+        mlTitle: "സേനകളിൻ പരൻ യഹോവാ",
+        subtitle: "16",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l16.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1017,
+        number: 17,
+        title: "Adiparanakum",
+        mlTitle: "ആദിപരനാകും",
+        subtitle: "17",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l17.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1018,
+        number: 18,
+        title: "Samadhanam Ekum Yeshukristhu",
+        mlTitle: "സമാധാനം ഏകും യേശുക്രിസ്തു",
+        subtitle: "18",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l18.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1019,
+        number: 19,
+        title: "Sthuthichidunnen",
+        mlTitle: "സ്തുതിച്ചിടുന്നേൻ",
+        subtitle: "19",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l19.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1020,
+        number: 20,
+        title: "Yeshudeva Yeshudeva",
+        mlTitle: "യേശുദേവാ യേശുദേവാ",
+        subtitle: "20",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l20.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1021,
+        number: 21,
+        title: "Yeshumaheshane Njan",
+        mlTitle: "യേശുമഹേശനെ ഞാൻ",
+        subtitle: "21",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l21.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1022,
+        number: 22,
+        title: "Sreeyeshu Namame Thirunamam",
+        mlTitle: "ശ്രീയേശു നാമമേ തിരുനാമം",
+        subtitle: "22",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l22.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1023,
+        number: 23,
+        title: "Yeshuve Thirunamamethra Madhuram",
+        mlTitle: "യേശുവേ! തിരുനാമമെത്ര മധുരം",
+        subtitle: "23",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l23.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1024,
+        number: 24,
+        title: "Yeshu Ennulla Namame",
+        mlTitle: "യേശു എന്നുള്ള നാമമേ",
+        subtitle: "24",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l24.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1025,
+        number: 25,
+        title: "Sthuthippin Sthuthippin",
+        mlTitle: "സ്തുതിപ്പിൻ സ്തുതിപ്പിൻ",
+        subtitle: "25",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l25.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1026,
+        number: 26,
+        title: "Sthothram Cheythiduven",
+        mlTitle: "സ്തോത്രം ചെയ്തിടുവേൻ",
+        subtitle: "26",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l26.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1027,
+        number: 27,
+        title: "Sthuthi Thingiya",
+        mlTitle: "സ്തുതി തിങ്ങിയ",
+        subtitle: "27",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l27.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1028,
+        number: 28,
+        title: "Devanandana Vandanam",
+        mlTitle: "ദേവനന്ദനാ വന്ദനം",
+        subtitle: "28",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l28.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1029,
+        number: 29,
+        title: "Devadevane Namosthu",
+        mlTitle: "ദേവദേവനേ! നമോസ്തു",
+        subtitle: "29",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l29.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1030,
+        number: 30,
+        title: "Yeshuvine Sthuthi Nee",
+        mlTitle: "യേശുവിനെ സ്തുതി നീ",
+        subtitle: "30",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l30.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1031,
+        number: 31,
+        title: "Yeshuve Yeshuve Thrilokarajane",
+        mlTitle: "യേശുവേ! യേശുവേ ത്രിലോകരാജനേ",
+        subtitle: "31",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l31.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1032,
+        number: 32,
+        title: "Sreeyeshu Nathanennum",
+        mlTitle: "ശ്രീയേശു നാഥനെന്നും",
+        subtitle: "32",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l32.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1033,
+        number: 33,
+        title: "Ha Koodi Namellarum",
+        mlTitle: "ഹാ! കൂടി നാമെല്ലാരും",
+        subtitle: "33",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l33.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1034,
+        number: 34,
+        title: "Sthothram Yeshu Nathane",
+        mlTitle: "സ്തോത്രം യേശു നാഥനേ",
+        subtitle: "34",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l34.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1035,
+        number: 35,
+        title: "Sreeyeshu Deva",
+        mlTitle: "ശ്രീയേശു ദേവാ",
+        subtitle: "35",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l35.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1036,
+        number: 36,
+        title: "Manasame Sree Yeshuve Bhaja Nee",
+        mlTitle: "മാനസമേ ശ്രീ യേശുവേ ഭജ നീ",
+        subtitle: "36",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l36.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1037,
+        number: 37,
+        title: "Akhilesha Nandanane",
+        mlTitle: "അഖിലേശ നന്ദനനേ",
+        subtitle: "37",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l37.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1038,
+        number: 38,
+        title: "Innu Namukkekashishu Jathanayitha",
+        mlTitle: "ഇന്നു നമുക്കേകശിശു ജാതനായിതാ",
+        subtitle: "38",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l38.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1039,
+        number: 39,
+        title: "Moonnamparasuthanam Bharanayakan",
+        mlTitle: "മൂന്നാംപരസുതനാംഭരനായകൻ",
+        subtitle: "39",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l39.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1040,
+        number: 40,
+        title: "Aleluyya Aleluyya",
+        mlTitle: "ആലെലൂയ്യാ ആലെലൂയ്യാ",
+        subtitle: "40",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l40.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1041,
+        number: 41,
+        title: "Mattin Thozhuthil Piranninnal",
+        mlTitle: "മാട്ടിൻ തൊഴുത്തിൽ പിറന്നിന്നാൾ",
+        subtitle: "41",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l41.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1042,
+        number: 42,
+        title: "Rajaraja Daivajathan",
+        mlTitle: "രാജരാജ ദൈവജാതൻ",
+        subtitle: "42",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l42.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1043,
+        number: 43,
+        title: "Athimangala Karanane",
+        mlTitle: "അതിമംഗല കാരണനേ",
+        subtitle: "43",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l43.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1044,
+        number: 44,
+        title: "Narar Rakshappeduvan",
+        mlTitle: "നരർ രക്ഷപ്പെടുവാൻ",
+        subtitle: "44",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l44.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1045,
+        number: 45,
+        title: "Athbhuthanam Yeshu Natha",
+        mlTitle: "അത്ഭുതനാം യേശു നാഥാ",
+        subtitle: "45",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l45.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1046,
+        number: 46,
+        title: "Athbhutham Kel",
+        mlTitle: "അത്ഭുതം കേൾ",
+        subtitle: "46",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l46.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1047,
+        number: 47,
+        title: "Marudivasam",
+        mlTitle: "മറുദിവസം",
+        subtitle: "47",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l47.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1048,
+        number: 48,
+        title: "Paramathanayanakum",
+        mlTitle: "പരമതനയനാകും",
+        subtitle: "48",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l48.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1049,
+        number: 49,
+        title: "Ha Ennippadayyo",
+        mlTitle: "ഹാ! എന്നിപ്പാട്ടയ്യോ",
+        subtitle: "49",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l49.pdf",
+        isFavorite: false
+    },
+    // CSI Malayalam Lyrics (50–99)
+    {
+        id: 1050,
+        number: 50,
+        title: "Ayyayyo Maha Ashcharyam",
+        mlTitle: "അയ്യയ്യോ! മഹാ ആശ്ചര്യം",
+        subtitle: "50",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l50.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1051,
+        number: 51,
+        title: "Engo Chumannu Pokunnu",
+        mlTitle: "എങ്ങോ ചുമന്നു പോകുന്നു",
+        subtitle: "51",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l51.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1052,
+        number: 52,
+        title: "Deva Deva Nandanan",
+        mlTitle: "ദേവ ദേവ നന്ദനൻ",
+        subtitle: "52",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l52.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1053,
+        number: 53,
+        title: "Daivame En Daivame",
+        mlTitle: "ദൈവമേ എൻ ദൈവമേ",
+        subtitle: "53",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l53.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1054,
+        number: 54,
+        title: "Sathyaguro Yeshunatha",
+        mlTitle: "സത്യഗുരോ യേശുനാഥാ",
+        subtitle: "54",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l54.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1055,
+        number: 55,
+        title: "Kando Kurishumarathil",
+        mlTitle: "കണ്ടോ കുരിശുമരത്തിൽ",
+        subtitle: "55",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l55.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1056,
+        number: 56,
+        title: "Veenal Seeyonkumari",
+        mlTitle: "വീണാൾ സീയോൻകുമാരി",
+        subtitle: "56",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l56.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1057,
+        number: 57,
+        title: "Golgotha Malamel",
+        mlTitle: "ഗോൽഗോഥാ മലമേൽ",
+        subtitle: "57",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l57.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1058,
+        number: 58,
+        title: "Papi Golgotha Malamukalil",
+        mlTitle: "പാപി ഗോൽഗോഥാ മലമുകളിൽ",
+        subtitle: "58",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l58.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1059,
+        number: 59,
+        title: "Kalvari Malamel",
+        mlTitle: "കാൽവരി മലമേൽ",
+        subtitle: "59",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l59.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1060,
+        number: 60,
+        title: "Vannen Kalvari Kurishathil",
+        mlTitle: "വന്നേൻ കാൽവരി കുരിശതിൽ",
+        subtitle: "60",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l60.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1061,
+        number: 61,
+        title: "Sarveshwara Jeevanatha",
+        mlTitle: "സർവ്വേശ്വരാ ജീവനാഥാ",
+        subtitle: "61",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l61.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1062,
+        number: 62,
+        title: "Enthoranpithappane",
+        mlTitle: "എന്തോരൻപിതപ്പനേ",
+        subtitle: "62",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l62.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1063,
+        number: 63,
+        title: "Papi Njan Enthu Cheyyum",
+        mlTitle: "പാപി ഞാൻ എന്തുചെയ്യും",
+        subtitle: "63",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l63.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1064,
+        number: 64,
+        title: "Unarnnaruli Yeshuswami",
+        mlTitle: "ഉണർന്നരുളി യേശുസ്വാമി",
+        subtitle: "64",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l64.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1065,
+        number: 65,
+        title: "Hallelu Halleluyya",
+        mlTitle: "ഹല്ലേലു-ഹല്ലേലൂയ്യാ",
+        subtitle: "65",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l65.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1066,
+        number: 66,
+        title: "Inneshurajan Uyirthezhunnettu",
+        mlTitle: "ഇന്നേശുരാജൻ ഉയിർത്തെഴുന്നേറ്റു",
+        subtitle: "66",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l66.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1067,
+        number: 67,
+        title: "Jeevanayakane",
+        mlTitle: "ജീവനായകനേ",
+        subtitle: "67",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l67.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1068,
+        number: 68,
+        title: "Yeshuvin Sadrishyam",
+        mlTitle: "യേശുവിൻ സാദൃശ്യം",
+        subtitle: "68",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l68.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1069,
+        number: 69,
+        title: "Vanalokathezhunnellinan",
+        mlTitle: "വാനലോകത്തെഴുന്നെള്ളിനാൻ",
+        subtitle: "69",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l69.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1070,
+        number: 70,
+        title: "Njangalude Pradhanacharyane",
+        mlTitle: "ഞങ്ങളുടെ പ്രധാനാചാര്യനേ",
+        subtitle: "70",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l70.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1071,
+        number: 71,
+        title: "Mahimapathi Mashiha",
+        mlTitle: "മഹിമാപതി മശിഹാ",
+        subtitle: "71",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l71.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1072,
+        number: 72,
+        title: "Santhoshippin",
+        mlTitle: "സന്തോഷിപ്പിൻ",
+        subtitle: "72",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l72.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1073,
+        number: 73,
+        title: "Mulkireedathal",
+        mlTitle: "മുൾകിരീടത്താൽ",
+        subtitle: "73",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l73.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1074,
+        number: 74,
+        title: "He He Priyasnehitha",
+        mlTitle: "ഹേ ഹേ പ്രിയസ്നേഹിതാ",
+        subtitle: "74",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l74.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1075,
+        number: 75,
+        title: "Nalukal Poyeedunnu",
+        mlTitle: "നാളുകൾ പോയീടുന്നു",
+        subtitle: "75",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l75.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1076,
+        number: 76,
+        title: "Marannupokathe Nee Maname",
+        mlTitle: "മറന്നുപോകാതെ നീ മനമേ",
+        subtitle: "76",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l76.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1077,
+        number: 77,
+        title: "Mrithyuvannanayum Ninakku",
+        mlTitle: "മൃത്യുവന്നണയും നിനക്കു",
+        subtitle: "77",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l77.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1078,
+        number: 78,
+        title: "Kallum Alledo Kayam",
+        mlTitle: "കല്ലും അല്ലെടോ കായം",
+        subtitle: "78",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l78.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1079,
+        number: 79,
+        title: "Namba Venda Ulakam",
+        mlTitle: "നമ്പ വേണ്ട ഉലകം",
+        subtitle: "79",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l79.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1080,
+        number: 80,
+        title: "Papathilirippathu Mosham",
+        mlTitle: "പാപത്തിലിരിപ്പതു മോശം",
+        subtitle: "80",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l80.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1081,
+        number: 81,
+        title: "Varunnu Nashamayyo",
+        mlTitle: "വരുന്നു നാശമയ്യോ",
+        subtitle: "81",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l81.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1082,
+        number: 82,
+        title: "Oho Papamargam",
+        mlTitle: "ഓഹോ പാപമാർഗ്ഗം",
+        subtitle: "82",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l82.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1083,
+        number: 83,
+        title: "Nilkka Nilkka Papiye",
+        mlTitle: "നില്ക്ക നില്ക്ക പാപിയേ",
+        subtitle: "83",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l83.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1084,
+        number: 84,
+        title: "Rakshappedan Ithe Kalam",
+        mlTitle: "രക്ഷപെടാൻ ഇതേ കാലം",
+        subtitle: "84",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l84.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1085,
+        number: 85,
+        title: "Kalam Pazhil Pokkolla",
+        mlTitle: "കാലം പാഴിൽപോക്കൊല്ലാ",
+        subtitle: "85",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l85.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1086,
+        number: 86,
+        title: "Deham Mannakum Mumbe",
+        mlTitle: "ദേഹം മണ്ണാകും മുമ്പെ",
+        subtitle: "86",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l86.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1087,
+        number: 87,
+        title: "Munpe Munpe Nadakka",
+        mlTitle: "മുൻപേ മുൻപേ നടക്ക",
+        subtitle: "87",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l87.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1088,
+        number: 88,
+        title: "Va Varikeshu Ninne",
+        mlTitle: "വാ വരികേശു നിന്നെ",
+        subtitle: "88",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l88.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1089,
+        number: 89,
+        title: "Ha Varuvin Papikale",
+        mlTitle: "ഹാ വരുവിൻ പാപികളെ",
+        subtitle: "89",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l89.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1090,
+        number: 90,
+        title: "Nathaneshuvinnu Sthuthi",
+        mlTitle: "നാഥനേശുവിന്നു സ്തുതി",
+        subtitle: "90",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l90.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1091,
+        number: 91,
+        title: "Yeshuveppoloru Rakshakan",
+        mlTitle: "യേശുവേപ്പോലൊരു രക്ഷകൻ",
+        subtitle: "91",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l91.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1092,
+        number: 92,
+        title: "Varika Varika Yeshu",
+        mlTitle: "വരിക വരിക യേശു",
+        subtitle: "92",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l92.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1093,
+        number: 93,
+        title: "Yeshuvinnarikil Va Papi",
+        mlTitle: "യേശുവിന്നരികിൽ വാ പാപി",
+        subtitle: "93",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l93.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1094,
+        number: 94,
+        title: "Paramanandamanubhavippan",
+        mlTitle: "പരമാനന്ദമനുഭവിപ്പാൻ",
+        subtitle: "94",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l94.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1095,
+        number: 95,
+        title: "Nasarayyanakum Yeshunathan",
+        mlTitle: "നസറയ്യനാകും യേശുനാഥൻ",
+        subtitle: "95",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l95.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1096,
+        number: 96,
+        title: "Thanaya Ninnude Perkkayi",
+        mlTitle: "തനയാ നിന്നുടെ പേർക്കായി",
+        subtitle: "96",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l96.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1097,
+        number: 97,
+        title: "Vishwasa Heena Papi",
+        mlTitle: "വിശ്വാസ ഹീന പാപി",
+        subtitle: "97",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l97.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1098,
+        number: 98,
+        title: "Ayyo Papi Nee En Padu",
+        mlTitle: "അയ്യോ പാപി നീ എൻ പാടു",
+        subtitle: "98",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l98.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1099,
+        number: 99,
+        title: "Varika Nalvarangale",
+        mlTitle: "വരിക നൽവരങ്ങളെ",
+        subtitle: "99",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l99.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1100,
+        number: 100,
+        title: "Unnathasana Ninte",
+        mlTitle: "ഉന്നതാസനാ നിന്റെ",
+        subtitle: "100",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l100.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1101,
+        number: 101,
+        title: "Vannavasikka Deva",
+        mlTitle: "വന്നാവസിക്ക ദേവാ",
+        subtitle: "101",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l101.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1102,
+        number: 102,
+        title: "Athmave Vanneeduka",
+        mlTitle: "ആത്മാവേ വന്നീടുക",
+        subtitle: "102",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l102.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1103,
+        number: 103,
+        title: "Shudharoohaye Ezhunnarulkka",
+        mlTitle: "ശുദ്ധാറൂഹായേ എഴുന്നരുൾകാ",
+        subtitle: "103",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l103.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1104,
+        number: 104,
+        title: "Shudharoohaye Varika",
+        mlTitle: "ശുദ്ധാറൂഹായേ വരിക",
+        subtitle: "104",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l104.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1105,
+        number: 105,
+        title: "Chavathamennil Jeevan",
+        mlTitle: "ചാവതാമെന്നിൽ ജീവൻ",
+        subtitle: "105",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l105.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1106,
+        number: 106,
+        title: "Devathmave Ninakkennum",
+        mlTitle: "ദേവാത്മാവേ നിനക്കെന്നും",
+        subtitle: "106",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l106.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1107,
+        number: 107,
+        title: "Vishudhathmave Varika",
+        mlTitle: "വിശുദ്ധാത്മാവേ വരിക",
+        subtitle: "107",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l107.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1108,
+        number: 108,
+        title: "Maparishudhathmane",
+        mlTitle: "മാപരിശുദ്ധാത്മനേ",
+        subtitle: "108",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l108.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1109,
+        number: 109,
+        title: "Penthikosthin Vallabhane",
+        mlTitle: "പെന്തിക്കോസ്തിൻ വല്ലഭനേ",
+        subtitle: "109",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l109.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1110,
+        number: 110,
+        title: "Va Va Vishudhathma",
+        mlTitle: "വാ വാ വിശുദ്ധാത്മാ",
+        subtitle: "110",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l110.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1111,
+        number: 111,
+        title: "Shudha Shudha Kartha Deva",
+        mlTitle: "ശുദ്ധ ശുദ്ധ കർത്താ ദേവാ",
+        subtitle: "111",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l111.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1112,
+        number: 112,
+        title: "Daiva Ishtam Kattum",
+        mlTitle: "ദൈവ ഇഷ്ടം കാട്ടും",
+        subtitle: "112",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l112.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1113,
+        number: 113,
+        title: "Then Madhuramathilum",
+        mlTitle: "തേൻ മധുരമതിലും",
+        subtitle: "113",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l113.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1114,
+        number: 114,
+        title: "Ponninekkal Vilayeriyathakum",
+        mlTitle: "പൊന്നിനേക്കാൾ വിലയേറിയതാകും",
+        subtitle: "114",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l114.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1115,
+        number: 115,
+        title: "Paramathathane Ninte",
+        mlTitle: "പരമതാതനേ നിന്റെ",
+        subtitle: "115",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l115.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1116,
+        number: 116,
+        title: "Sathyaparishudhavedam",
+        mlTitle: "സത്യപരിശുദ്ധവേദം",
+        subtitle: "116",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l116.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1117,
+        number: 117,
+        title: "Deva Karunayillayo",
+        mlTitle: "ദേവാ കരുണയില്ലയോ",
+        subtitle: "117",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l117.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1118,
+        number: 118,
+        title: "Vasthupoye Budhi Varu",
+        mlTitle: "വസ്തുപോയേ ബുദ്ധി വരൂ",
+        subtitle: "118",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l118.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1119,
+        number: 119,
+        title: "Ayyo Njan Papi",
+        mlTitle: "അയ്യോ ഞാൻ പാപി",
+        subtitle: "119",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l119.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1120,
+        number: 120,
+        title: "Papi Njan Maha Papi",
+        mlTitle: "പാപി ഞാൻ മഹാ പാപി",
+        subtitle: "120",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l120.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1121,
+        number: 121,
+        title: "Parithapappedunnente",
+        mlTitle: "പരിതാപപ്പെടുന്നെന്റെ",
+        subtitle: "121",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l121.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1122,
+        number: 122,
+        title: "Parane Enneshunadha",
+        mlTitle: "പരനേ എന്നേശുനാഥാ",
+        subtitle: "122",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l122.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1123,
+        number: 123,
+        title: "Pahimam",
+        mlTitle: "പാഹിമാം",
+        subtitle: "123",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l123.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1124,
+        number: 124,
+        title: "Daivame Mahapapiyam",
+        mlTitle: "ദൈവമേ മഹാപാപിയാം",
+        subtitle: "124",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l124.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1125,
+        number: 125,
+        title: "Parane Thrikkadakkannal",
+        mlTitle: "പരനേ തൃക്കടക്കണ്ണാൽ",
+        subtitle: "125",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l125.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1126,
+        number: 126,
+        title: "Sree Devattin Kuttiye",
+        mlTitle: "ശ്രീ ദേവാട്ടിൻ കുട്ടിയേ",
+        subtitle: "126",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l126.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1127,
+        number: 127,
+        title: "Nashamakunne",
+        mlTitle: "നാശമാകുന്നേ",
+        subtitle: "127",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l127.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1128,
+        number: 128,
+        title: "Enthucheyyendu Njan",
+        mlTitle: "എന്തുചെയ്യേണ്ടു ഞാൻ",
+        subtitle: "128",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l128.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1129,
+        number: 129,
+        title: "Kumbidunnenen Jeevanadhanam",
+        mlTitle: "കുമ്പിടുന്നേനെൻ ജീവനാഥനാം",
+        subtitle: "129",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l129.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1130,
+        number: 130,
+        title: "Jeevanayakanakum",
+        mlTitle: "ജീവനായകനാകും",
+        subtitle: "130",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l130.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1131,
+        number: 131,
+        title: "Ayyo Njanoru Mahapapi",
+        mlTitle: "അയ്യോ ഞാനൊരു മഹാപാപി",
+        subtitle: "131",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l131.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1132,
+        number: 132,
+        title: "En Papam Ma Papam",
+        mlTitle: "എൻ പാപം മാ പാപം",
+        subtitle: "132",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l132.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1133,
+        number: 133,
+        title: "Adipithavin",
+        mlTitle: "ആദിപിതാവിൻ",
+        subtitle: "133",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l133.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1134,
+        number: 134,
+        title: "Enmel Kaninjeedename",
+        mlTitle: "എൻമേൽ കനിഞ്ഞീടേണമേ",
+        subtitle: "134",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l134.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1135,
+        number: 135,
+        title: "Jeevajalashayame Krupakara",
+        mlTitle: "ജീവജലാശയമേ കൃപാകരാ",
+        subtitle: "135",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l135.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1136,
+        number: 136,
+        title: "Verorashrayamilla Papikku",
+        mlTitle: "വേറൊരാശ്രയമില്ല പാപിക്കു",
+        subtitle: "136",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l136.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1137,
+        number: 137,
+        title: "Yeshuve Karunasanappathiye",
+        mlTitle: "യേശുവേ കരുണാസനപ്പതിയേ",
+        subtitle: "137",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l137.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1138,
+        number: 138,
+        title: "En Kanthanivan Thanne",
+        mlTitle: "എൻ കാന്തനിവൻ തന്നെ",
+        subtitle: "138",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l138.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1139,
+        number: 139,
+        title: "Yeshuvin Pakshathil",
+        mlTitle: "യേശുവിൻ പക്ഷത്തിൽ",
+        subtitle: "139",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l139.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1140,
+        number: 140,
+        title: "Innum Ennennekkum",
+        mlTitle: "ഇന്നും എന്നെന്നേക്കും",
+        subtitle: "140",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l140.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1141,
+        number: 141,
+        title: "Neeyozhike Neeyozhike",
+        mlTitle: "നീയൊഴികെ നീയൊഴികെ",
+        subtitle: "141",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l141.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1142,
+        number: 142,
+        title: "Snehamameshuve",
+        mlTitle: "സ്നേഹമാമേശുവേ",
+        subtitle: "142",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l142.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1143,
+        number: 143,
+        title: "Ente Jeevakalam Njan",
+        mlTitle: "എന്റെ ജീവകാലം ഞാൻ",
+        subtitle: "143",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l143.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1144,
+        number: 144,
+        title: "Yeshu Allathe",
+        mlTitle: "യേശു അല്ലാതെ",
+        subtitle: "144",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l144.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1145,
+        number: 145,
+        title: "Mahathwaprabhu Maricha",
+        mlTitle: "മഹത്വപ്രഭു മരിച്ച",
+        subtitle: "145",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l145.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1146,
+        number: 146,
+        title: "Adiyanil Vaneeduka",
+        mlTitle: "അടിയാനിൽ വാണീടുക",
+        subtitle: "146",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l146.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1147,
+        number: 147,
+        title: "Swantham Ninakkini Njan",
+        mlTitle: "സ്വന്തം നിനക്കിനി ഞാൻ",
+        subtitle: "147",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l147.pdf",
+        isFavorite: false
+    },
+    {
+        id: 1148,
+        number: 148,
+        title: "Marthyanayi Daivaputhran",
+        mlTitle: "മർത്യനായി ദൈവപുത്രൻ",
+        subtitle: "148",
+        category: "lyrics",
+        pdfPath: "pdfs/lyrics/l148.pdf",
+        isFavorite: false
     }
 ];
 

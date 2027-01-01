@@ -7,6 +7,17 @@ const STORAGE_KEYS = {
 
 const PDF_CACHE_NAME = 'sheetup-pdfs-v1';
 
+const CATEGORY_META = {
+    hymns: {
+        name: 'Hymns',
+        description: 'CSI Malayalam hymns (1–465)'
+    },
+    lyrics: {
+        name: 'Lyrics',
+        description: 'CSI Malayalam lyrics (1–148)'
+    }
+};
+
 class SheetUpApp {
     constructor() {
         this.songs = getSongsData();
@@ -16,6 +27,7 @@ class SheetUpApp {
         this.currentView = 'all';
         this.currentRange = 'all';
         this.currentSearch = '';
+        this.activeCategory = null;
         this.activeSetlistId = null;
         this.editingSetlistId = null;
         this.pickerSongId = null;
@@ -36,7 +48,7 @@ class SheetUpApp {
         // Precompute phonetic search keys
         this.searchIndex = new Map(
             this.songs.map((s) => [s.id, {
-                raw: `${s.id} ${s.title} ${s.mlTitle || ''}`.toLowerCase(),
+                raw: `${this.getDisplayNumber(s)} ${s.title} ${s.mlTitle || ''}`.toLowerCase(),
                 phonetic: this.phoneticKey(s.title)
             }])
         );
@@ -147,6 +159,43 @@ class SheetUpApp {
         this.toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
     }
 
+    getDisplayNumber(song) {
+        return song ? (song.number ?? song.id) : '';
+    }
+
+    formatCategoryName(slug) {
+        if (!slug) return 'Uncategorized';
+        if (CATEGORY_META[slug]?.name) return CATEGORY_META[slug].name;
+        return String(slug)
+            .replace(/[-_]+/g, ' ')
+            .replace(/\b\w/g, (ch) => ch.toUpperCase());
+    }
+
+    getCategories() {
+        const grouped = new Map();
+        for (const song of this.songs) {
+            const slug = String(song.category || 'uncategorized').trim().toLowerCase() || 'uncategorized';
+            if (!grouped.has(slug)) grouped.set(slug, []);
+            grouped.get(slug).push(song);
+        }
+        const metaOrder = Object.keys(CATEGORY_META);
+        return Array.from(grouped.entries())
+            .sort(([a], [b]) => {
+                const ia = metaOrder.indexOf(a);
+                const ib = metaOrder.indexOf(b);
+                if (ia !== -1 && ib !== -1) return ia - ib;
+                if (ia !== -1) return -1;
+                if (ib !== -1) return 1;
+                return a.localeCompare(b);
+            })
+            .map(([slug, songs]) => ({
+                slug,
+                name: this.formatCategoryName(slug),
+                description: CATEGORY_META[slug]?.description || '',
+                count: songs.length
+            }));
+    }
+
     openExternal(song) {
         if (!song || !song.pdfPath) return;
         this.recordRecent(song.id);
@@ -249,7 +298,7 @@ class SheetUpApp {
         }
         const paths = await this.getUniquePdfPaths(songs);
         if (paths.length === 0) {
-            this.showToast(`No hymns in ${label} to save`);
+            this.showToast(`No songs in ${label} to save`);
             return;
         }
 
@@ -355,7 +404,11 @@ class SheetUpApp {
             } else if (e.key === 'Enter') {
                 const match = this.currentSearch.trim().match(/^#?(\d+)$/);
                 if (match) {
-                    const song = this.songById.get(parseInt(match[1], 10));
+                    const num = parseInt(match[1], 10);
+                    const pool = this.activeCategory
+                        ? this.songs.filter((s) => (s.category || 'hymns') === this.activeCategory)
+                        : this.songs;
+                    const song = pool.find((s) => this.getDisplayNumber(s) === num);
                     if (song) {
                         e.preventDefault();
                         this.openExternal(song);
@@ -501,7 +554,18 @@ class SheetUpApp {
     switchView(view, opts = {}) {
         this.currentView = view;
         if (view !== 'setlists') this.activeSetlistId = null;
-        if (!opts.preserveSearch && view === 'setlists') {
+        if (view === 'all') {
+            this.activeCategory = opts.category || null;
+        } else {
+            this.activeCategory = null;
+        }
+        if (opts.resetRange) {
+            this.currentRange = 'all';
+            document.querySelectorAll('[data-range]').forEach((b) => {
+                b.classList.toggle('active', b.dataset.range === 'all');
+            });
+        }
+        if (!opts.preserveSearch && (view === 'setlists' || (view === 'all' && !this.activeCategory))) {
             this.currentSearch = '';
             document.getElementById('searchInput').value = '';
             document.getElementById('clearSearchBtn').classList.add('hidden');
@@ -520,7 +584,8 @@ class SheetUpApp {
     matchesRange(song) {
         if (this.currentRange === 'all') return true;
         const [min, max] = this.currentRange.split('-').map(Number);
-        return song.id >= min && song.id <= max;
+        const num = this.getDisplayNumber(song);
+        return num >= min && num <= max;
     }
 
     matchesSearch(song, query) {
@@ -529,7 +594,8 @@ class SheetUpApp {
         const numMatch = trimmed.match(/^#?(\d+)$/);
         if (numMatch) {
             const num = parseInt(numMatch[1], 10);
-            return song.id === num || String(song.id).startsWith(numMatch[1]);
+            const displayNum = this.getDisplayNumber(song);
+            return displayNum === num || String(displayNum).startsWith(numMatch[1]);
         }
         const lower = trimmed.toLowerCase();
         const entry = this.searchIndex.get(song.id);
@@ -548,7 +614,14 @@ class SheetUpApp {
 
     getFilteredSongs() {
         let base = this.songs;
-        if (this.currentView === 'favorites') {
+        if (this.currentView === 'all' && this.activeCategory) {
+            base = this.songs.filter(
+                (s) => (String(s.category || 'uncategorized').trim().toLowerCase() || 'uncategorized') === this.activeCategory
+            );
+            if (!this.currentSearch.trim() && this.activeCategory === 'hymns') {
+                base = base.filter((s) => this.matchesRange(s));
+            }
+        } else if (this.currentView === 'favorites') {
             base = this.songs.filter((s) => this.favorites.has(s.id));
         } else if (this.currentView === 'recents') {
             base = this.recents
@@ -563,7 +636,14 @@ class SheetUpApp {
             const numMatch = this.currentSearch.trim().match(/^#?(\d+)$/);
             if (numMatch) {
                 const exact = parseInt(numMatch[1], 10);
-                base.sort((a, b) => (a.id === exact ? -1 : b.id === exact ? 1 : a.id - b.id));
+                base.sort((a, b) => {
+                    const na = this.getDisplayNumber(a);
+                    const nb = this.getDisplayNumber(b);
+                    if (na === exact && nb !== exact) return -1;
+                    if (nb === exact && na !== exact) return 1;
+                    if (na !== nb) return na - nb;
+                    return a.id - b.id;
+                });
             }
         }
         return base;
@@ -592,7 +672,11 @@ class SheetUpApp {
         const viewActions = document.getElementById('viewActions');
 
         viewActions.innerHTML = '';
-        rangeBar.classList.toggle('hidden', this.currentView !== 'all' || !!this.currentSearch.trim());
+        const isSearching = !!this.currentSearch.trim();
+        const isFolderHome = this.currentView === 'all' && !this.activeCategory && !isSearching;
+        const isCategoryDetail = this.currentView === 'all' && this.activeCategory !== null;
+        const showRangeBar = isCategoryDetail && this.activeCategory === 'hymns' && !isSearching;
+        rangeBar.classList.toggle('hidden', !showRangeBar);
         searchToolbar.classList.toggle('hidden', this.currentView === 'setlists' && this.activeSetlistId !== null);
 
         if (this.currentView === 'setlists') {
@@ -604,14 +688,22 @@ class SheetUpApp {
             return;
         }
 
+        if (isFolderHome) {
+            this.renderCategoriesIndex(container, titleEl, countEl);
+            return;
+        }
+
         const songs = this.getFilteredSongs();
+        const categories = this.getCategories();
+        const showCategoryBadge = categories.length > 1 && !isCategoryDetail;
+        const activeCategoryName = isCategoryDetail ? this.formatCategoryName(this.activeCategory) : '';
         const viewTitles = {
-            all: this.currentSearch.trim() ? 'Search Results' : 'All Hymns',
+            all: isCategoryDetail ? activeCategoryName : 'Search Results',
             favorites: 'Favorites',
             recents: 'Recents'
         };
-        titleEl.textContent = viewTitles[this.currentView] || 'All Hymns';
-        countEl.textContent = `${songs.length} hymn${songs.length !== 1 ? 's' : ''}`;
+        titleEl.textContent = viewTitles[this.currentView] || 'All Songs';
+        countEl.textContent = `${songs.length} song${songs.length !== 1 ? 's' : ''}`;
 
         if (this.currentView === 'recents' && this.recents.length > 0) {
             const clearBtn = document.createElement('button');
@@ -627,44 +719,96 @@ class SheetUpApp {
             viewActions.appendChild(clearBtn);
         }
 
+        const backBarHtml = isCategoryDetail
+            ? `
+                <div class="folder-detail-bar">
+                    <button type="button" class="back-link" data-action="back-categories">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        All Songs
+                    </button>
+                </div>
+            `
+            : '';
+
         if (songs.length === 0) {
-            container.innerHTML = this.renderEmptyState();
+            container.innerHTML = backBarHtml + this.renderEmptyState();
             return;
         }
 
         const recentMap = new Map(this.recents.map((r) => [r.id, r.at]));
-        container.innerHTML = `<div class="song-grid">${songs
-            .map((song) => {
-                const isFav = this.favorites.has(song.id);
-                const metaParts = [];
-                if (song.mlTitle) metaParts.push(this.escapeHtml(song.mlTitle));
-                if (this.currentView === 'recents' && recentMap.has(song.id)) {
-                    metaParts.push(this.formatRelativeTime(recentMap.get(song.id)));
-                }
-                return `
-                    <div class="song-row">
-                        <a class="song-link" href="${this.escapeHtml(song.pdfPath)}" target="_blank" rel="noopener noreferrer" data-action="track-open" data-song-id="${song.id}">
-                            <span class="song-num">${song.id}</span>
-                            <div class="song-main">
-                                <span class="song-title">${this.escapeHtml(song.title)}</span>
-                                ${metaParts.length ? `<span class="song-meta">${metaParts.join(' · ')}</span>` : ''}
+        container.innerHTML =
+            backBarHtml +
+            `<div class="song-grid">${songs
+                .map((song) => {
+                    const isFav = this.favorites.has(song.id);
+                    const metaParts = [];
+                    if (song.mlTitle) metaParts.push(this.escapeHtml(song.mlTitle));
+                    if (showCategoryBadge && song.category) {
+                        metaParts.push(this.escapeHtml(this.formatCategoryName(song.category)));
+                    }
+                    if (this.currentView === 'recents' && recentMap.has(song.id)) {
+                        metaParts.push(this.formatRelativeTime(recentMap.get(song.id)));
+                    }
+                    return `
+                        <div class="song-row">
+                            <a class="song-link" href="${this.escapeHtml(song.pdfPath)}" target="_blank" rel="noopener noreferrer" data-action="track-open" data-song-id="${song.id}">
+                                <span class="song-num">${this.getDisplayNumber(song)}</span>
+                                <div class="song-main">
+                                    <span class="song-title">${this.escapeHtml(song.title)}</span>
+                                    ${metaParts.length ? `<span class="song-meta">${metaParts.join(' · ')}</span>` : ''}
+                                </div>
+                            </a>
+                            <div class="song-row-actions">
+                                <button type="button" class="row-icon-btn ${isFav ? 'is-favorite' : ''}" data-action="fav" data-song-id="${song.id}" title="${isFav ? 'Remove from Favorites' : 'Save to Favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Save to favorites'}">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                    </svg>
+                                </button>
+                                <button type="button" class="row-icon-btn" data-action="add-setlist" data-song-id="${song.id}" title="Add to Setlist" aria-label="Add to setlist">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M12 5v14M5 12h14"></path>
+                                    </svg>
+                                </button>
                             </div>
-                        </a>
-                        <div class="song-row-actions">
-                            <button type="button" class="row-icon-btn ${isFav ? 'is-favorite' : ''}" data-action="fav" data-song-id="${song.id}" title="${isFav ? 'Remove from Favorites' : 'Save to Favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Save to favorites'}">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                                </svg>
-                            </button>
-                            <button type="button" class="row-icon-btn" data-action="add-setlist" data-song-id="${song.id}" title="Add to Setlist" aria-label="Add to setlist">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M12 5v14M5 12h14"></path>
-                                </svg>
-                            </button>
                         </div>
-                    </div>
-                `;
-            })
+                    `;
+                })
+                .join('')}</div>`;
+    }
+
+    renderFolderCard(cat) {
+        return `
+            <button type="button" class="folder-card" data-action="open-category" data-category="${this.escapeHtml(cat.slug)}">
+                <span class="folder-icon-wrap" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                </span>
+                <span class="folder-info">
+                    <span class="folder-name">${this.escapeHtml(cat.name)}</span>
+                    <span class="folder-meta tabular-nums">${cat.count} song${cat.count !== 1 ? 's' : ''}</span>
+                </span>
+            </button>
+        `;
+    }
+
+    renderCategoriesIndex(container, titleEl, countEl) {
+        const categories = this.getCategories();
+        titleEl.textContent = 'All Songs';
+        countEl.textContent = `${this.songs.length} song${this.songs.length !== 1 ? 's' : ''}`;
+
+        if (categories.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <h3>No songs yet</h3>
+                    <p>Songs organized into folders will appear here.</p>
+                </div>
+            `;
+            return;
+        }
+
+        container.innerHTML = `<div class="categories-grid">${categories
+            .map((cat) => this.renderFolderCard(cat))
             .join('')}</div>`;
     }
 
@@ -673,25 +817,25 @@ class SheetUpApp {
             return `
                 <div class="empty-state">
                     <h3>No favorites saved yet</h3>
-                    <p>Tap the star next to any hymn to keep it handy for services and rehearsals.</p>
-                    <button type="button" class="primary-btn" data-action="go-all">Browse Hymns</button>
+                    <p>Tap the star next to any song to keep it handy for services and rehearsals.</p>
+                    <button type="button" class="primary-btn" data-action="go-all">Browse Songs</button>
                 </div>
             `;
         }
         if (this.currentView === 'recents') {
             return `
                 <div class="empty-state">
-                    <h3>No recently opened hymns</h3>
-                    <p>Hymns you open will appear here for quick access.</p>
-                    <button type="button" class="primary-btn" data-action="go-all">Browse Hymns</button>
+                    <h3>No recently opened songs</h3>
+                    <p>Songs you open will appear here for quick access.</p>
+                    <button type="button" class="primary-btn" data-action="go-all">Browse Songs</button>
                 </div>
             `;
         }
         return `
             <div class="empty-state">
-                <h3>No matching hymns</h3>
-                <p>Try a hymn number (like 450) or a simpler spelling of the title.</p>
-                <button type="button" class="secondary-btn" data-action="reset-filters">Show All Hymns</button>
+                <h3>No matching songs</h3>
+                <p>Try a song number (like 450) or a simpler spelling of the title.</p>
+                <button type="button" class="secondary-btn" data-action="reset-filters">Show All Songs</button>
             </div>
         `;
     }
@@ -711,7 +855,7 @@ class SheetUpApp {
             container.innerHTML = `
                 <div class="empty-state">
                     <h3>No service setlists yet</h3>
-                    <p>Group hymns in order for Sunday worship, rehearsals, or special services.</p>
+                    <p>Group songs in order for Sunday worship, rehearsals, or special services.</p>
                     <button type="button" class="primary-btn" data-action="new-setlist">Create First Setlist</button>
                 </div>
             `;
@@ -727,7 +871,7 @@ class SheetUpApp {
                         <div class="setlist-card-top">
                             <div>
                                 <div class="setlist-card-title">${this.escapeHtml(sl.name)}</div>
-                                <div class="setlist-card-meta tabular-nums">${songs.length} hymn${songs.length !== 1 ? 's' : ''}</div>
+                                <div class="setlist-card-meta tabular-nums">${songs.length} song${songs.length !== 1 ? 's' : ''}</div>
                             </div>
                         </div>
                         <div class="setlist-card-preview">
@@ -736,11 +880,11 @@ class SheetUpApp {
                                     ? preview
                                           .map(
                                               (s) =>
-                                                  `<div class="setlist-preview-line"><span class="setlist-preview-num">${s.id}</span>${this.escapeHtml(s.title)}</div>`
+                                                  `<div class="setlist-preview-line"><span class="setlist-preview-num">${this.getDisplayNumber(s)}</span>${this.escapeHtml(s.title)}</div>`
                                           )
                                           .join('') +
                                       (songs.length > 3 ? `<div class="setlist-card-meta">+${songs.length - 3} more</div>` : '')
-                                    : `<div class="setlist-card-meta">No hymns added yet</div>`
+                                    : `<div class="setlist-card-meta">No songs added yet</div>`
                             }
                         </div>
                         <div class="setlist-card-actions">
@@ -764,7 +908,7 @@ class SheetUpApp {
         }
         const songs = sl.songIds.map((id) => this.songById.get(id)).filter(Boolean);
         titleEl.textContent = sl.name;
-        countEl.textContent = `${songs.length} hymn${songs.length !== 1 ? 's' : ''}`;
+        countEl.textContent = `${songs.length} song${songs.length !== 1 ? 's' : ''}`;
 
         const barHtml = `
             <div class="setlist-detail-bar">
@@ -786,8 +930,8 @@ class SheetUpApp {
                 `
                 <div class="empty-state">
                     <h3>This setlist is empty</h3>
-                    <p>Open All Hymns and tap the + button on any song to add it here.</p>
-                    <button type="button" class="primary-btn" data-action="go-all">Add Hymns</button>
+                    <p>Open All Songs and tap the + button on any song to add it here.</p>
+                    <button type="button" class="primary-btn" data-action="go-all">Add Songs</button>
                 </div>
             `;
             return;
@@ -803,7 +947,7 @@ class SheetUpApp {
                             <span class="song-num">${idx + 1}.</span>
                             <div class="song-main">
                                 <span class="song-title">${this.escapeHtml(s.title)}</span>
-                                <span class="song-meta tabular-nums">Hymn ${s.id}</span>
+                                <span class="song-meta tabular-nums">${this.escapeHtml(this.formatCategoryName(s.category || 'hymns'))} · #${this.getDisplayNumber(s)}</span>
                             </div>
                         </a>
                         <div class="song-row-actions">
@@ -837,6 +981,10 @@ class SheetUpApp {
             e.stopPropagation();
             this.openAddToSetlist(parseInt(target.dataset.songId, 10));
         } else if (action === 'go-all') {
+            this.switchView('all');
+        } else if (action === 'open-category') {
+            this.switchView('all', { category: target.dataset.category, resetRange: true });
+        } else if (action === 'back-categories') {
             this.switchView('all');
         } else if (action === 'reset-filters') {
             this.currentRange = 'all';
@@ -873,12 +1021,14 @@ class SheetUpApp {
 
     // ---------- Favorites & Recents ----------
     toggleFavorite(songId) {
+        const song = this.songById.get(songId);
+        const label = song ? `${this.formatCategoryName(song.category || 'hymns')} #${this.getDisplayNumber(song)}` : `#${songId}`;
         if (this.favorites.has(songId)) {
             this.favorites.delete(songId);
-            this.showToast(`Removed hymn ${songId} from Favorites`);
+            this.showToast(`Removed ${label} from Favorites`);
         } else {
             this.favorites.add(songId);
-            this.showToast(`Saved hymn ${songId} to Favorites`);
+            this.showToast(`Saved ${label} to Favorites`);
         }
         this.saveJson(STORAGE_KEYS.favorites, Array.from(this.favorites));
         this.renderCounts();
@@ -915,7 +1065,9 @@ class SheetUpApp {
     openAddToSetlist(songId) {
         this.pickerSongId = songId;
         const song = this.songById.get(songId);
-        document.getElementById('addToSetlistSong').textContent = song ? `${song.id}. ${song.title}` : '';
+        document.getElementById('addToSetlistSong').textContent = song
+            ? `${this.formatCategoryName(song.category || 'hymns')} #${this.getDisplayNumber(song)}. ${song.title}`
+            : '';
         this.renderSetlistPicker();
         this.openModal('addToSetlistModal');
     }
@@ -986,7 +1138,7 @@ class SheetUpApp {
         const lines = sl.songIds
             .map((id, idx) => {
                 const s = this.songById.get(id);
-                return s ? `${idx + 1}. Hymn ${s.id} – ${s.title}` : null;
+                return s ? `${idx + 1}. ${this.formatCategoryName(s.category || 'hymns')} #${this.getDisplayNumber(s)} – ${s.title}` : null;
             })
             .filter(Boolean);
         const text = `${sl.name}\n${lines.join('\n')}`;

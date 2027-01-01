@@ -1,4 +1,4 @@
-const APP_CACHE = 'sheetup-app-v5';
+const APP_CACHE = 'sheetup-app-v10';
 const PDF_CACHE = 'sheetup-pdfs-v1';
 const FONT_CACHE = 'sheetup-fonts-v1';
 
